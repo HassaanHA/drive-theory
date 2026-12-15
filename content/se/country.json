@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "languages": ["sv", "en"],
+  "exam": {
+    "questions": 65,
+    "minutes": 50,
+    "passMark": 52,
+    "maxSignQuestions": 15
+  },
+  "categories": [
+    {"key": "signs", "name": {"sv": "Vägmärken", "en": "Road signs"}},
+    {"key": "right_of_way", "name": {"sv": "Väjningsregler och korsningar", "en": "Right of way and junctions"}},
+    {"key": "vulnerable", "name": {"sv": "Gående, cyklister och övergångsställen", "en": "Pedestrians, cyclists and crossings"}},
+    {"key": "speed", "name": {"sv": "Hastighet", "en": "Speed"}},
+    {"key": "placement", "name": {"sv": "Placering, omkörning och möte", "en": "Lane position, overtaking and meeting"}},
+    {"key": "parking", "name": {"sv": "Stanna och parkera", "en": "Stopping and parking"}},
+    {"key": "motorway", "name": {"sv": "Motorväg och motortrafikled", "en": "Motorways and expressways"}},
+    {"key": "lights", "name": {"sv": "Belysning och sikt", "en": "Lights and visibility"}},
+    {"key": "rail", "name": {"sv": "Järnväg och spårvagn", "en": "Railways and trams"}},
+    {"key": "alcohol", "name": {"sv": "Alkohol, droger och trötthet", "en": "Alcohol, drugs and fatigue"}},
+    {"key": "vehicle", "name": {"sv": "Fordonet: däck, last och utrustning", "en": "The vehicle: tyres, load and equipment"}},
+    {"key": "safety", "name": {"sv": "Trafiksäkerhet och risker", "en": "Road safety and risks"}},
+    {"key": "environment", "name": {"sv": "Miljö och sparsam körning", "en": "Environment and eco-driving"}},
+    {"key": "licence", "name": {"sv": "Körkortsregler", "en": "Licence rules"}},
+    {"key": "accidents", "name": {"sv": "Olyckor och nödsituationer", "en": "Accidents and emergencies"}},
+    {"key": "markings", "name": {"sv": "Vägmarkeringar och signaler", "en": "Road markings and signals"}}
+  ]
+}

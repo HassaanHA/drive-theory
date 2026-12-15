@@ -1,0 +1,167 @@
+# Swedish road signs used in the question bank.
+# Source of names and meanings: Vägmärkesförordningen (2007:90), 2 kap. (law text, free to reuse).
+# Images: Wikimedia Commons "Sweden road sign <file>.svg", public domain / CC0 only (see IMAGE_CREDITS.md).
+# Columns (tab separated): code	file	name_sv	name_en	meaning_sv	meaning_en
+# "file" is the Commons variant (e.g. A1-1); the code is the sign as the regulation names it.
+A1	A1-1	Varning för farlig kurva	Warning – dangerous bend	Anger en farlig kurva och kurvans riktning.	Shows a dangerous bend and its direction.
+A2	A2-1	Varning för flera farliga kurvor	Warning – several dangerous bends	Anger flera farliga kurvor och riktningen på den första.	Shows several dangerous bends and the direction of the first one.
+A3	A3	Varning för nedförslutning	Warning – steep descent	Anger brant nedförslutning. Siffran är lutningen i procent.	Shows a steep downhill slope. The number is the gradient in per cent.
+A4	A4	Varning för stigning	Warning – steep ascent	Anger kraftig stigning. Siffran är stigningen i procent.	Shows a steep uphill slope. The number is the gradient in per cent.
+A5	A5-1	Varning för avsmalnande väg	Warning – road narrows	Anger att vägen eller banan smalnar av.	Shows that the road narrows.
+A6	A6	Varning för bro	Warning – opening bridge	Anger en öppningsbar bro.	Shows a bridge that can be opened.
+A7	A7	Varning för kaj	Warning – quayside or river bank	Anger en plats där vägen slutar mot vatten.	Shows a place where the road ends at water.
+A8	A8	Varning för ojämn väg	Warning – uneven road	Anger ojämnheter eller skador i vägbanan som gör att du bör sänka hastigheten.	Shows bumps or damage in the road surface that call for a lower speed.
+A9	A9-1	Varning för farthinder	Warning – speed bump	Anger en upphöjning eller grop som byggts för att sänka hastigheten.	Shows a raised section or dip built to slow traffic down.
+A10	A10	Varning för slirig väg	Warning – slippery road	Anger att vägen kan vara slirig.	Shows that the road may be slippery.
+A11	A11	Varning för stenskott	Warning – loose chippings	Anger risk för stenskott.	Shows a risk of stones being thrown up by vehicles.
+A12	A12-1	Varning för stenras	Warning – falling rocks	Anger risk för stenras och stenar på vägen.	Shows a risk of falling rocks and stones on the road.
+A13	A13	Varning för övergångsställe	Warning – pedestrian crossing ahead	Varnar för ett övergångsställe längre fram.	Warns of a pedestrian crossing ahead.
+A14	A14	Varning för gående	Warning – pedestrians	Anger en sträcka där gående ofta korsar eller går på eller vid vägen.	Shows a stretch where pedestrians often cross or walk on or by the road.
+A15	A15	Varning för barn	Warning – children	Anger en sträcka där barn ofta korsar eller uppehåller sig på eller vid vägen.	Shows a stretch where children often cross or stay on or by the road.
+A16	A16	Varning för cyklande och mopedförare	Warning – cyclists and moped riders	Anger en sträcka där cyklister eller mopedförare ofta korsar eller kör in på vägen.	Shows a stretch where cyclists or moped riders often cross or enter the road.
+A17	A17	Varning för skidåkare	Warning – skiers	Anger en plats där skidåkare ofta korsar eller uppehåller sig på vägen.	Shows a place where skiers often cross or stay on the road.
+A18	A18	Varning för ridande	Warning – horse riders	Anger en sträcka där ridande ofta korsar eller uppehåller sig på vägen.	Shows a stretch where horse riders often cross or stay on the road.
+A19	A19-1	Varning för djur (älg)	Warning – animals (elk)	Anger en plats eller sträcka med särskild risk för djur på eller vid vägen, här älg.	Shows a place or stretch with a special risk of animals on or by the road – here elk (moose).
+A19b	A19-7	Varning för djur (vildsvin)	Warning – animals (wild boar)	Anger en plats eller sträcka med särskild risk för djur på eller vid vägen, här vildsvin.	Shows a place or stretch with a special risk of animals on or by the road – here wild boar.
+A20	A20	Varning för vägarbete	Warning – road works	Anger en sträcka där vägarbete eller liknande arbete pågår.	Shows a stretch where road works or similar work is going on.
+A21	A21	Slut på sträcka med vägarbete	End of road works	Anger var en sträcka med vägarbete (märke A20) slutar.	Shows where a stretch of road works (sign A20) ends.
+A22	A22	Varning för flerfärgssignal	Warning – traffic lights	Anger en plats där trafiken regleras med trafiksignal med tre ljus.	Shows a place where traffic is controlled by three-colour traffic lights.
+A23	A23-1	Varning för lågt flygande flygplan	Warning – low-flying aircraft	Varnar för flygplan som flyger lågt över vägen.	Warns of aircraft flying low over the road.
+A24	A24-1	Varning för sidvind	Warning – side wind	Anger en sträcka där det ofta blåser stark sidvind.	Shows a stretch where strong side winds are common.
+A25	A25	Varning för mötande trafik	Warning – two-way traffic	Anger att en enkelriktad körbana övergår i en körbana med trafik i båda riktningarna.	Shows that a one-way carriageway becomes a carriageway with traffic in both directions.
+A26	A26	Varning för tunnel	Warning – tunnel	Varnar för en tunnel längre fram.	Warns of a tunnel ahead.
+A27	A27	Varning för svag vägkant eller hög körbanekant	Warning – soft verge or high road edge	Varnar för en svag vägkant eller en hög kant vid körbanan.	Warns of a soft verge or a high edge along the carriageway.
+A28	A28	Varning för vägkorsning	Warning – crossroads (priority to the right)	Anger en korsning där högerregeln gäller.	Shows a junction where the right-hand rule applies.
+A29	A29-1	Varning för vägkorsning där trafikanter på anslutande väg har väjningsplikt eller stopplikt	Warning – junction where side roads must give way or stop	Anger en korsning där förare på anslutande vägar har väjningsplikt eller stopplikt mot dig.	Shows a junction where drivers on the side roads must give way or stop for you.
+A30	A30	Varning för cirkulationsplats	Warning – roundabout	Varnar för en cirkulationsplats längre fram.	Warns of a roundabout ahead.
+A31	A31	Varning för långsamtgående fordon	Warning – slow vehicles	Anger en plats där långsamma fordon ofta korsar eller kör in på vägen.	Shows a place where slow vehicles often cross or enter the road.
+A32	A32-1	Varning för fordon med förspänt dragdjur	Warning – horse-drawn vehicles	Anger en sträcka där fordon dragna av djur ofta korsar eller uppehåller sig på vägen.	Shows a stretch where animal-drawn vehicles often cross or stay on the road.
+A33	A33	Varning för terrängskotertrafik	Warning – snowmobiles	Anger en plats där snöskotrar ofta korsar eller kör in på vägen.	Shows a place where snowmobiles often cross or enter the road.
+A34	A34	Varning för kö	Warning – queues	Anger en sträcka där det finns risk för köbildning.	Shows a stretch where queues are likely.
+A35	A35	Varning för järnvägskorsning med bommar	Warning – level crossing with barriers	Anger en korsning med järnväg eller spårväg där det finns bommar.	Shows a level crossing with a railway or tramway that has barriers.
+A36	A36	Varning för järnvägskorsning utan bommar	Warning – level crossing without barriers	Anger en korsning med järnväg där det inte finns bommar.	Shows a level crossing with a railway that has no barriers.
+A37	A37	Varning för korsning med spårväg utan bommar	Warning – tram crossing without barriers	Anger en korsning med spårväg där det inte finns bommar.	Shows a crossing with a tramway that has no barriers.
+A38	A38-1	Avstånd till plankorsning	Distance to level crossing	Anger avståndet till en plankorsning i tredjedelar.	Shows the distance to a level crossing in thirds.
+A39	A39-1	Kryssmärke	Level crossing (St Andrew's cross)	Sitter omedelbart före en plankorsning med järnväg eller spårväg.	Placed immediately before a level crossing with a railway or tramway.
+A40	A40	Varning för annan fara	Warning – other danger	Anger en annan fara än de andra varningsmärkena. Faran anges på en tilläggstavla.	Shows a danger not covered by other warning signs. The danger is stated on a plate below.
+A41	A41	Varning för olycka	Warning – accident	Varnar för en trafikolycka längre fram.	Warns of a traffic accident ahead.
+B1	B1	Väjningsplikt	Give way	Du har väjningsplikt mot fordon på korsande väg eller led.	You must give way to vehicles on the crossing road.
+B2	B2	Stopplikt	Stop	Du måste stanna helt före korsande väg, led eller spår och sedan lämna företräde.	You must stop completely before the crossing road or track and then give way.
+B3	B3-1	Övergångsställe	Pedestrian crossing	Anger ett övergångsställe.	Shows a pedestrian crossing.
+B4	B4	Huvudled	Priority road	Anger att du kör på en huvudled. Trafik från anslutande vägar har väjningsplikt mot dig.	Shows that you are on a priority road. Traffic from side roads must give way to you.
+B5	B5	Huvudled upphör	End of priority road	Anger att huvudleden slutar.	Shows that the priority road ends.
+B6	B6	Väjningsplikt mot mötande trafik	Give way to oncoming traffic	Du får inte köra in på sträckan om du hindrar mötande fordon.	You may not enter the narrow stretch if that would obstruct oncoming vehicles.
+B7	B7	Mötande trafik har väjningsplikt	Oncoming traffic must give way	Mötande trafik har väjningsplikt mot dig på den smala sträckan.	Oncoming traffic must give way to you on the narrow stretch.
+B8	B8	Cykelöverfart	Cycle crossing	Anger en cykelöverfart.	Shows a cycle crossing.
+C1	C1	Förbud mot infart med fordon	No entry for vehicles	Du får inte köra in med fordon förbi märket.	You may not drive any vehicle past the sign.
+C2	C2	Förbud mot trafik med fordon	No vehicles	Förbud mot trafik med fordon i båda riktningarna.	No traffic with vehicles in either direction.
+C3	C3	Förbud mot trafik med annat motordrivet fordon än moped klass II	No motor vehicles except class II mopeds	Förbud mot trafik med motordrivna fordon, utom moped klass II.	No motor vehicles, except class II mopeds.
+C4	C4	Förbud mot trafik med motordrivet fordon med fler än två hjul	No motor vehicles with more than two wheels	Förbud mot motordrivna fordon med fler än två hjul.	No motor vehicles with more than two wheels.
+C5	C5	Förbud mot trafik med motorcykel och moped klass I	No motorcycles or class I mopeds	Förbud mot trafik med motorcykel och moped klass I.	No motorcycles or class I mopeds.
+C6	C6	Förbud mot trafik med motordrivet fordon med tillkopplad släpvagn	No motor vehicles towing a trailer	Förbud mot motordrivna fordon med tillkopplad släpvagn (andra än påhängsvagn eller släpkärra).	No motor vehicles towing a trailer (other than a semi-trailer or light trailer).
+C7	C7	Förbud mot trafik med tung lastbil	No heavy lorries	Förbud mot trafik med tung lastbil.	No heavy lorries.
+C8	C8	Förbud mot trafik med traktor a och motorredskap klass II	No class A tractors or class II motorised equipment	Förbud mot traktor a och motorredskap klass II.	No class A tractors or class II motorised equipment.
+C9	C9	Förbud mot trafik med fordon lastat med farligt gods	No vehicles carrying dangerous goods	Förbud mot fordon med last som ska märkas med orange skylt (farligt gods).	No vehicles with loads that must carry an orange dangerous-goods plate.
+C10	C10	Förbud mot trafik med cykel och moped klass II	No bicycles or class II mopeds	Förbud mot trafik med cykel och moped klass II.	No bicycles or class II mopeds.
+C11	C11	Förbud mot trafik med moped klass II	No class II mopeds	Förbud mot trafik med moped klass II.	No class II mopeds.
+C12	C12	Förbud mot trafik med fordon förspänt med dragdjur	No animal-drawn vehicles	Förbud mot fordon som dras av djur.	No vehicles drawn by animals.
+C13	C13	Förbud mot trafik med terrängmotorfordon och terrängsläp	No off-road vehicles	Förbud mot terrängmotorfordon och terrängsläp.	No off-road motor vehicles or off-road trailers.
+C14	C14	Förbud mot ridning	No horse riding	Förbud mot ridning.	No horse riding.
+C15	C15	Förbud mot gångtrafik	No pedestrians	Förbud mot gångtrafik.	No pedestrians.
+C16	C16	Begränsad fordonsbredd	Maximum vehicle width	Förbud mot fordon som är bredare än det angivna måttet.	No vehicles wider than the width shown.
+C17	C17	Begränsad fordonshöjd	Maximum vehicle height	Förbud mot fordon som är högre än det angivna måttet.	No vehicles taller than the height shown.
+C18	C18	Begränsad fordonslängd	Maximum vehicle length	Förbud mot fordon eller fordonståg som är längre än det angivna måttet.	No vehicles or vehicle combinations longer than the length shown.
+C19	C19	Minsta avstånd	Minimum distance	Förbud mot att hålla kortare avstånd till motordrivet fordon framför än det som anges.	You may not keep a shorter distance to the motor vehicle in front than shown.
+C20	C20	Begränsad bruttovikt på fordon	Maximum gross weight per vehicle	Högsta tillåtna bruttovikt för ett fordon anges på märket.	The sign shows the maximum gross weight of a vehicle.
+C21	C21	Begränsad bruttovikt på fordon och fordonståg	Maximum gross weight of vehicle or combination	Högsta tillåtna bruttovikt för fordon och fordonståg anges på märket.	The sign shows the maximum gross weight of a vehicle or vehicle combination.
+C22	C22-1	Bärighetsklass	Load-bearing class	Vägens bärighetsklass anges på märket.	The sign shows the road's load-bearing class.
+C23	C23	Begränsat axeltryck	Maximum axle load	Högsta tillåtna axeltryck anges på märket.	The sign shows the maximum axle load.
+C24	C24	Begränsat boggitryck	Maximum bogie load	Högsta tillåtna boggitryck anges på märket.	The sign shows the maximum bogie (tandem axle) load.
+C25	C25-1	Förbud mot sväng i korsning (vänster)	No left turn	Du får inte svänga vänster i korsningen.	You may not turn left at the junction.
+C25b	C25-2	Förbud mot sväng i korsning (höger)	No right turn	Du får inte svänga höger i korsningen.	You may not turn right at the junction.
+C26	C26	Förbud mot U-sväng	No U-turn	Du får inte göra U-sväng i korsningen.	You may not make a U-turn at the junction.
+C27	C27	Förbud mot omkörning	No overtaking	Förbud mot att köra om andra motordrivna fordon än tvåhjuliga mopeder och motorcyklar utan sidvagn.	No overtaking of motor vehicles other than two-wheeled mopeds and motorcycles without a sidecar.
+C28	C28	Slut på förbud mot omkörning	End of no-overtaking zone	Omkörningsförbudet upphör.	The overtaking ban ends.
+C29	C29	Förbud mot omkörning med tung lastbil	No overtaking by heavy lorries	Förare av tung lastbil får inte köra om andra motordrivna fordon än tvåhjuliga mopeder och motorcyklar utan sidvagn.	Drivers of heavy lorries may not overtake motor vehicles other than two-wheeled mopeds and motorcycles without a sidecar.
+C30	C30	Slut på förbud mot omkörning med tung lastbil	End of overtaking ban for heavy lorries	Omkörningsförbudet för tung lastbil upphör.	The overtaking ban for heavy lorries ends.
+C31	C31-5	Hastighetsbegränsning (50 km/h)	Speed limit (50 km/h)	Du får inte köra fortare än 50 km/h. Gäller tills en annan hastighet anges.	You may not drive faster than 50 km/h. Applies until another speed limit is shown.
+C32	C32-5	Tillfällig hastighetsbegränsning upphör	End of temporary speed limit	En tillfällig hastighetsbegränsning upphör.	A temporary speed limit ends.
+C33	C33-1	Stopp vid tull	Stop – customs	Du måste stanna för tullkontroll, vid stopplinjen eller vid märket.	You must stop for customs, at the stop line or at the sign.
+C35	C35	Förbud att parkera fordon	No parking	Förbud mot att parkera på den sida av vägen där märket står.	No parking on the side of the road where the sign stands.
+C36	C36	Förbud mot att parkera fordon på dag med udda datum	No parking on odd-numbered dates	Förbud mot att parkera på dagar med udda datum.	No parking on days with an odd date.
+C37	C37	Förbud mot att parkera fordon på dag med jämnt datum	No parking on even-numbered dates	Förbud mot att parkera på dagar med jämnt datum.	No parking on days with an even date.
+C38	C38	Datumparkering	Date-based parking	Jämna datum får du inte parkera på sidan med jämna adressnummer, udda datum inte på sidan med udda nummer.	On even dates no parking on the side with even house numbers; on odd dates no parking on the side with odd numbers.
+C39	C39	Förbud mot att stanna och parkera fordon	No stopping or parking	Förbud mot att stanna och parkera på den sida av vägen där märket står.	No stopping or parking on the side of the road where the sign stands.
+C42	C42-1	Vändplats	Turning place	Plats för vändning av fordon. Parkering är förbjuden.	A place for turning vehicles. Parking is not allowed.
+C44	C44	Förbud mot trafik med annat motordrivet fordon med dubbdäck än moped klass II	No studded tyres	Förbud mot motordrivna fordon med dubbdäck (utom moped klass II).	No motor vehicles with studded tyres (except class II mopeds).
+D1	D1-1	Påbjuden körriktning (vänster)	Mandatory direction – left	Du får bara köra åt vänster.	You may only drive to the left.
+D1b	D1-3	Påbjuden körriktning (rakt fram)	Mandatory direction – straight ahead	Du får bara köra rakt fram.	You may only drive straight ahead.
+D1c	D1-6	Påbjuden körriktning (rakt fram eller vänster)	Mandatory direction – straight ahead or left	Du får bara köra rakt fram eller svänga vänster.	You may only drive straight ahead or turn left.
+D2	D2-1	Påbjuden körbana (höger)	Keep right	Du får bara passera märket på höger sida.	You may only pass the sign on its right-hand side.
+D2b	D2-3	Påbjuden körbana (höger eller vänster)	Pass either side	Du får passera märket på höger eller vänster sida.	You may pass the sign on either side.
+D3	D3	Cirkulationsplats	Roundabout	Anger en cirkulationsplats. Kör i pilarnas riktning.	Shows a roundabout. Drive in the direction of the arrows.
+D4	D4	Påbjuden cykelbana	Mandatory cycle track	Bana endast för cykel och moped klass II.	A track only for bicycles and class II mopeds.
+D5	D5	Påbjuden gångbana	Mandatory footpath	Bana endast för gående.	A path only for pedestrians.
+D6	D6	Påbjuden gång- och cykelbana	Shared footpath and cycle track	Gemensam bana för gående och cyklande.	A shared path for pedestrians and cyclists.
+D7	D7-1	Påbjudna gång- och cykelbanor	Separate footpath and cycle track	Banan är delad i en del för gående och en del för cyklande.	The path is divided into a part for pedestrians and a part for cyclists.
+D8	D8	Påbjuden ridväg	Mandatory bridleway	Väg för ridande. Gående är också tillåtna.	A path for horse riders. Pedestrians are also allowed.
+D9	D9	Påbjuden led för terrängmotorfordon och terrängsläp	Mandatory route for off-road vehicles	Led för terrängmotorfordon och terrängsläp. Gående är också tillåtna.	A route for off-road vehicles and trailers. Pedestrians are also allowed.
+D10	D10	Påbjudet körfält eller körbana för fordon i linjetrafik m.fl.	Bus lane	Körfält eller körbana för bussar i linjetrafik och vissa andra fordon.	A lane or carriageway for scheduled buses and certain other vehicles.
+D11	D11-1	Slut på påbjuden bana, körfält, väg eller led	End of mandatory lane or path	Den påbjudna banan eller körfältet (här busskörfält) upphör.	The mandatory track or lane (here a bus lane) ends.
+D12	D12-1-1	Påbjuden körriktning för fordon lastat med farligt gods	Mandatory direction for dangerous goods	Fordon med farligt gods ska köra i pilens riktning.	Vehicles carrying dangerous goods must go in the direction of the arrow.
+E1	E1	Motorväg	Motorway	Anger att en motorväg börjar. Särskilda regler för motorväg gäller.	Shows the start of a motorway. Special motorway rules apply.
+E2	E2	Motorväg upphör	End of motorway	Anger att motorvägen slutar.	Shows that the motorway ends.
+E3	E3	Motortrafikled	Expressway (motortrafikled)	Anger att en motortrafikled börjar. Särskilda regler för motortrafikled gäller.	Shows the start of an expressway (motortrafikled). Special rules apply.
+E4	E4	Motortrafikled upphör	End of expressway	Anger att motortrafikleden slutar.	Shows that the expressway ends.
+E5	E5	Tättbebyggt område	Built-up area	Anger var tättbebyggt område börjar.	Shows where a built-up area begins.
+E6	E6	Tättbebyggt område upphör	End of built-up area	Anger var tättbebyggt område slutar.	Shows where a built-up area ends.
+E7	E7	Gågata	Pedestrian street	Anger en gågata. Fordon får bara köras där i undantagsfall och i gångfart.	Shows a pedestrian street. Vehicles may only be driven there in special cases and at walking pace.
+E8	E8	Gågata upphör	End of pedestrian street	Anger att gågatan slutar.	Shows that the pedestrian street ends.
+E9	E9	Gångfartsområde	Walking-pace zone	Fordon får inte köras fortare än gångfart och har väjningsplikt mot gående.	Vehicles may not go faster than walking pace and must give way to pedestrians.
+E10	E10	Gångfartsområde upphör	End of walking-pace zone	Anger att gångfartsområdet slutar.	Shows that the walking-pace zone ends.
+E11	E11-3	Rekommenderad lägre hastighet	Recommended lower speed	Rekommenderar en lägre hastighet än den högsta tillåtna på sträckan.	Recommends a lower speed than the maximum allowed on the stretch.
+E15	E15	Sammanvävning	Merge in turn (zip merge)	Två körfält löper samman. Förarna ska anpassa sig så att trafiken kan flyta, en från varje körfält.	Two lanes merge. Drivers must adapt so that traffic can flow, one from each lane.
+E16	E16-1	Enkelriktad trafik	One-way traffic	Fordonstrafiken på vägen är enkelriktad i pilens riktning.	Vehicle traffic on the road is one-way in the direction of the arrow.
+E17	E17-1	Återvändsväg	Dead end	Det går inte att köra igenom.	There is no through road.
+E18	E18	Mötesplats	Passing place	Anger en mötesplats på en smal väg.	Shows a passing place on a narrow road.
+E19	E19	Parkering	Parking	Parkering är tillåten här.	Parking is allowed here.
+E20	E20-1	Områdesmärke (parkeringsförbud)	Zone sign (no parking)	Ett område börjar där det infogade märket gäller, här förbud att parkera.	A zone begins where the sign shown inside applies – here no parking.
+E21	E21-1	Slut på område	End of zone	Området med förbud eller tillåtelser enligt områdesmärket upphör.	The zone with the restriction shown on the zone sign ends.
+E22	E22	Busshållplats	Bus stop	Anger en hållplats för linjetrafik och skolskjuts.	Shows a stop for scheduled buses and school transport.
+E23	E23	Taxi	Taxi rank	Anger en uppställningsplats för taxi.	Shows a taxi rank.
+E24	E24	Automatisk trafikövervakning	Automatic traffic surveillance	Anger att automatisk kameraövervakning kan ske, t.ex. hastighetskamera.	Shows that automatic camera surveillance may take place, e.g. a speed camera.
+E25	E25	Betalväg	Toll road	Avgift eller särskild skatt ska betalas på vägen eller i området.	A toll or special tax must be paid on the road or in the area.
+E26	E26	Tunnel	Tunnel	Anger en tunnel och dess längd.	Shows a tunnel and its length.
+E27	E27	Nöduppställningsplats	Emergency lay-by	Plats för att ställa upp fordon vid haveri, motorstopp eller liknande.	A place to stop a vehicle in case of breakdown, engine failure or similar.
+E28	E28-1	Nödutgång	Emergency exit	Anger en nödutgång för gående.	Shows an emergency exit for people on foot.
+E29	E29-1	Utrymningsväg	Escape route	Anger riktning och avstånd till närmaste nödutgång.	Shows the direction and distance to the nearest emergency exit.
+F5	F5	Vägvisare	Direction sign	Visar vägen till orter och mål.	Shows the way to places and destinations.
+F10	F10	Platsmärke	Place name sign	Anger namnet på en ort eller plats.	Shows the name of a place.
+F13	F13	Avståndstavla	Distance sign	Anger avståndet till orter längs vägen.	Shows the distance to places along the road.
+F14	F14-1	Vägnummer	Road number	Anger vägens nummer.	Shows the number of the road.
+F15	F15	Omledning	Diversion route	Anger en permanent omledningsväg för en numrerad väg.	Shows a permanent diversion route for a numbered road.
+F17	F17	Minskning av antal körfält	Reduction in number of lanes	Antalet körfält minskar längre fram.	The number of lanes decreases ahead.
+F25	F25-3	Körfält upphör	Lane closed – move to another lane	Ett körfält är tillfälligt avstängt och ett annat körfält i färdriktningen kan användas.	A lane is temporarily closed and another lane in your direction can be used.
+F26	F26-1	Körfält avstängt	Lane closed – no other lane	Ett körfält är tillfälligt avstängt och inget annat körfält i färdriktningen kan användas.	A lane is temporarily closed and no other lane in your direction can be used.
+F29	F29	Infartsparkering	Park and ride	Parkering där du kan byta till kollektivtrafik.	Parking where you can change to public transport.
+F38	F38	Cykelled	Cycle route	Anger en skyltad cykelled.	Shows a signposted cycle route.
+G2	G2	Hjälptelefon	Emergency telephone	Anger var det finns en hjälptelefon.	Shows where there is an emergency telephone.
+G4	G4	Akutsjukhus	Hospital with emergency department	Anger ett sjukhus med akutmottagning.	Shows a hospital with an emergency department.
+G9	G9	Brandsläckare	Fire extinguisher	Anger var det finns en brandsläckare.	Shows where there is a fire extinguisher.
+H1	H1	Informationsplats	Information point	Anger en plats med turist- och trafikinformation.	Shows a place with tourist and traffic information.
+H3	H3	Drivmedel	Fuel station	Anger en anläggning där det finns drivmedel.	Shows a place where fuel is available.
+H13	H13	Rastplats	Rest area	Anger en rastplats med toalett som även är tillgänglig för rörelsehindrade.	Shows a rest area with a toilet that is also accessible for people with reduced mobility.
+H27	H27	Laddstation	Charging station	Anger en laddstation för elfordon.	Shows a charging station for electric vehicles.
+J3	J3-1	Livsfarlig ledning	Danger – overhead power line	Det finns en elektrisk ledning över vägen som kan innebära fara.	There is an electric line over the road that can be dangerous.
+T2	T2	Avstånd	Distance	Anger avståndet till det som märket ovanför avser.	Shows the distance to what the sign above refers to.
+T3	T3	Avstånd till stopplikt	Distance to stop	Sitter under märke B1 och anger att det är stopplikt på angivet avstånd.	Placed under sign B1; shows that there is a stop obligation at the distance given.
+T4	T4	Fri bredd	Clear width	Anger den fria bredden.	Shows the clear width.
+T5	T5	Totalvikt	Total weight	Anger att märket ovanför gäller fordon med högre totalvikt än den angivna.	Shows that the sign above applies to vehicles with a higher total weight than stated.
+T6	T6	Tidsangivelse	Time period	Anger när märket gäller. Siffror utan parentes: vardagar utom dag före sön- och helgdag. Inom parentes: dag före sön- och helgdag. Röda: sön- och helgdagar.	Shows when the sign applies. Figures without brackets: weekdays except the day before a Sunday or public holiday. In brackets: the day before a Sunday or public holiday. Red: Sundays and public holidays.
+T9	T9	Nedsatt syn	Visually impaired people	Varnar för att personer med nedsatt syn ofta korsar eller går på vägen.	Warns that people with impaired vision often cross or walk on the road.
+T10	T10	Nedsatt hörsel	Hearing-impaired people	Varnar för att personer med nedsatt hörsel ofta korsar eller går på vägen.	Warns that people with impaired hearing often cross or walk on the road.
+T13	T13	Flervägsväjning	All-way give way	Alla förare i korsningen har väjningsplikt. Visar att väjningsplikten gäller samtliga tillfarter.	All drivers at the junction must give way. Shows that the give-way rule applies on every approach.
+T14	T14	Flervägsstopp	All-way stop	Alla förare i korsningen har stopplikt.	All drivers at the junction must stop.
+T24	T24	Laddplats	Charging space	Platsen är till för fordon som laddas.	The space is for vehicles that are charging.
+X4	X4	Avfartsskärm	Exit marker (gore sign)	Markerar platsen där en avfart skiljer sig från vägen.	Marks the point where an exit leaves the road.
+X6	X6-1	Särskild varningsanordning	Special warning device	Anger att framkomligheten är inskränkt på grund av ett tillfälligt hinder eller liknande.	Shows that the road is restricted because of a temporary obstacle or similar.

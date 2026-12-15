@@ -1,0 +1,134 @@
+# code	commons file	name_da	name_en	meaning_da	meaning_en
+# Source: Bekendtgørelse om vejafmærkning (BEK nr. 425 af 13/04/2023) §§ 13, 16, 19, 23, 27. Images: Wikimedia Commons "Denmark road sign <file>.svg" (public domain).
+A11	A11	Farligt vejkryds	Dangerous junction	Advarer om et farligt vejkryds, hvor den krydsende trafik har ubetinget vigepligt.	Warns of a dangerous junction where the crossing traffic must give way.
+A16	A16	Rundkørsel	Roundabout	Advarer om en rundkørsel.	Warns of a roundabout ahead.
+A17	A17	Fodgængerfelt	Pedestrian crossing ahead	Advarer om et fodgængerfelt.	Warns of a pedestrian crossing ahead.
+A18	A18	Modkørende færdsel	Oncoming traffic	Advarer om en strækning med modkørende færdsel.	Warns of a stretch with traffic coming the other way.
+A19	A19	Lyssignal	Traffic lights ahead	Advarer om et lyssignal.	Warns of traffic lights ahead.
+A20	A20	Kø	Queues	Angiver særlig risiko for kødannelse.	Shows a particular risk of queues.
+A21	A21	Cyklister	Cyclists	Angiver særlig fare, hvor cyklister og førere af lille knallert kører ud på kørebanen eller krydser den.	Shows a particular danger where cyclists and small mopeds come onto or cross the carriageway.
+A22	A22	Børn	Children	Angiver særlig fare, hvor børn færdes på eller ved vejen.	Shows a particular danger where children are on or near the road.
+A23	A23	Ridende	Horse riders	Advarer om ridende på eller ved vejen.	Warns of horse riders on or near the road.
+A26	A26	Dyrevildt	Wild animals	Advarer om vildt, der kan krydse vejen.	Warns of wild animals that may cross the road.
+A27	A27	Kreaturer	Cattle	Advarer om kreaturer på eller ved vejen.	Warns of cattle on or near the road.
+A31	A31	Glat vej	Slippery road	Angiver, at kørebanen kan være unormalt glat.	Shows that the carriageway may be unusually slippery.
+A33	A33	Løse sten	Loose chippings	Angiver særlig fare for stenslag.	Shows a particular risk of flying stones.
+A34	A34	Stenskred	Falling rocks	Angiver særlig fare for stenskred og nedfaldne sten.	Shows a particular risk of rock falls and fallen stones.
+A35	A35	Farlig rabat	Dangerous verge	Advarer om en farlig rabat, fx blød rabat eller høj kant.	Warns of a dangerous verge, e.g. soft verge or high edge.
+A36	A36	Bump	Speed bump	Angiver hastighedsdæmpende bump på vejen.	Shows speed-reducing bumps on the road.
+A37	A37	Ujævn vej	Uneven road	Angiver farlige ujævnheder på vejen.	Shows dangerous unevenness in the road.
+A39	A39	Vejarbejde	Road works	Advarer om vejarbejde.	Warns of road works.
+A41.1	A41.1	Højresving	Bend to the right	Advarer om et farligt sving til højre.	Warns of a dangerous bend to the right.
+A41.2	A41.2	Venstresving	Bend to the left	Advarer om et farligt sving til venstre.	Warns of a dangerous bend to the left.
+A42.1	A42.1	Flere sving, det første til højre	Double bend, first to the right	Advarer om flere farlige sving, hvor det første går til højre.	Warns of several dangerous bends, the first to the right.
+A42.2	A42.2	Flere sving, det første til venstre	Double bend, first to the left	Advarer om flere farlige sving, hvor det første går til venstre.	Warns of several dangerous bends, the first to the left.
+A43.1	A43.1	Indsnævret vej	Road narrows	Advarer om, at vejen bliver smallere.	Warns that the road narrows.
+A43.2	A43.2	Indsnævret vej i venstre side	Road narrows on the left	Advarer om, at vejen bliver smallere i venstre side.	Warns that the road narrows on the left.
+A43.3	A43.3	Indsnævret vej i højre side	Road narrows on the right	Advarer om, at vejen bliver smallere i højre side.	Warns that the road narrows on the right.
+A44	A44	Tunnel	Tunnel ahead	Advarer om en tunnel.	Warns of a tunnel ahead.
+A46.1	A46.1	Stejl nedkørsel	Steep descent	Advarer om stejl nedkørsel; tallet angiver den største hældning.	Warns of a steep descent; the figure shows the maximum gradient.
+A46.2	A46.2	Stejl stigning	Steep climb	Advarer om stejl stigning; tallet angiver den største hældning.	Warns of a steep climb; the figure shows the maximum gradient.
+A72	A72	Jernbaneoverkørsel uden bomme	Level crossing without barriers	Advarer om en jernbaneoverkørsel uden bomme.	Warns of a level crossing without barriers.
+A73	A73	Jernbaneoverkørsel med bomme	Level crossing with barriers	Advarer om en jernbaneoverkørsel med bomme.	Warns of a level crossing with barriers.
+A74.1	A74.1	Krydsmærke for enkeltsporet jernbaneoverkørsel	Cross for a single-track level crossing	Opsættes umiddelbart foran en jernbaneoverkørsel med ét spor.	Placed immediately in front of a level crossing with one track.
+A74.2	A74.2	Krydsmærke for flersporet jernbaneoverkørsel	Cross for a multi-track level crossing	Opsættes umiddelbart foran en jernbaneoverkørsel med flere spor.	Placed immediately in front of a level crossing with several tracks.
+A75	A75	Afstandsmærker	Countdown markers	Angiver afstanden til en jernbaneoverkørsel.	Show the distance to a level crossing.
+A91	A91	Oplukkelig bro	Opening bridge	Advarer om en bro, der kan lukkes op.	Warns of a bridge that can open.
+A92	A92	Havnekaj	Quayside	Advarer om færgeleje, kaj eller lignende.	Warns of a ferry berth, quay or similar.
+A95	A95	Sidevind	Crosswind	Advarer om kraftig sidevind.	Warns of strong crosswinds.
+A96	A96	Lavtgående fly	Low-flying aircraft	Advarer om lavtgående fly.	Warns of low-flying aircraft.
+A97	A97	Lavtgående helikopter	Low-flying helicopters	Advarer om lavtgående helikoptere.	Warns of low-flying helicopters.
+A99	A99	Anden fare	Other danger	Angiver en fare, hvis art står på en undertavle.	Shows a danger described on a plate below the sign.
+B11	B11	Ubetinget vigepligt	Give way	Du har vigepligt for den kørende færdsel fra begge sider, når du kører ind på eller over vejen.	You must give way to traffic from both sides when you drive onto or across the road.
+B13	B13	Stop	Stop	Du har ubetinget vigepligt og skal stoppe, før du kører frem i krydset eller over jernbanesporet.	You must give way and stop before you drive into the junction or across the track.
+B15	B15	Sammenfletning	Merging traffic (zip)	Kørebaner løber sammen; trafikanterne skal under gensidig hensyntagen lette sammenfletningen.	Lanes merge; road users must make merging easy, showing mutual consideration.
+B16	B16	Hovedvej	Main road	Færdsel fra sideveje har ubetinget vigepligt for dig. Uden for tættere bebygget område er parkering på kørebanen forbudt.	Traffic from side roads must give way to you. Outside built-up areas parking on the carriageway is forbidden.
+B17	B17	Hovedvej ophører	End of main road	Hovedvejen ophører; de almindelige vigepligtsregler gælder igen.	The main road ends; the normal give-way rules apply again.
+B18	B18	Hold tilbage for modkørende	Give way to oncoming traffic	Du må kun køre ind på strækningen, hvis du kan passere uden at tvinge modkørende til at standse.	You may only enter the narrow stretch if you can pass without forcing oncoming traffic to stop.
+B19	B19	Modkørende færdsel skal holde tilbage	Oncoming traffic must give way	Den modkørende færdsel skal holde tilbage for dig på den smalle strækning.	Oncoming traffic must give way to you on the narrow stretch.
+C11.1	C11.1	Højresving forbudt	No right turn	Det er forbudt at svinge til højre i krydset.	Turning right at the junction is forbidden.
+C11.2	C11.2	Venstresving forbudt	No left turn	Det er forbudt at svinge til venstre i krydset; det forbyder også vending.	Turning left at the junction is forbidden; this also forbids U-turns.
+C12	C12	Vending forbudt	No U-turn	Det er forbudt at vende i krydset eller ved indkørslen.	U-turns are forbidden at the junction or entry.
+C19	C19	Indkørsel forbudt	No entry	Indkørsel med ethvert køretøj er forbudt.	Entry with any vehicle is forbidden.
+C21	C21	Kørsel i begge retninger forbudt	No vehicles in either direction	Kørsel i begge retninger er forbudt.	Driving in either direction is forbidden.
+C22.1	C22.1	Motorkøretøj forbudt	No motor vehicles	Forbud mod motorkøretøj, stor knallert, traktor og motorredskab.	No motor vehicles, large mopeds, tractors or motorised implements.
+C22.2	C22.2	Motorcykel og stor knallert forbudt	No motorcycles or large mopeds	Forbud mod motorcykel og stor knallert.	No motorcycles or large mopeds.
+C23.1	C23.1	Lastbil forbudt	No lorries	Forbud mod lastbil, herunder lastbilvogntog.	No lorries, including lorry combinations.
+C23.2	C23.2	Bus forbudt	No buses	Forbud mod bus, herunder busvogntog.	No buses, including bus combinations.
+C23.3	C23.3	Kørsel med farligt gods forbudt	No dangerous goods	Forbud mod køretøjer, der medbringer farligt gods.	No vehicles carrying dangerous goods.
+C24.1	C24.1	Traktor og motorredskab forbudt	No tractors or motorised implements	Forbud mod traktor og motorredskab.	No tractors or motorised implements.
+C24.2	C24.2	Hestevogn og lignende forbudt	No horse-drawn vehicles	Forbud mod hestevogn og lignende.	No horse-drawn vehicles and similar.
+C25.1	C25.1	Cykel og lille knallert forbudt	No bicycles or small mopeds	Forbud mod cykel og lille knallert.	No bicycles or small mopeds.
+C25.2	C25.2	Lille knallert forbudt	No small mopeds	Forbud mod lille knallert.	No small mopeds.
+C26.1	C26.1	Ridning og føring af hest forbudt	No horse riding	Forbud mod ridning og føring af hest.	No riding or leading horses.
+C26.2	C26.2	Fodgængere forbudt	No pedestrians	Forbud mod fodgængere.	No pedestrians.
+C31	C31	Totalvægt	Maximum weight	Forbud mod køretøjer, hvis faktiske totalvægt er større end den angivne.	No vehicles whose actual total weight exceeds the figure shown.
+C32	C32	Totalvægt af vogntog	Maximum weight of combination	Forbud mod vogntog, hvis samlede faktiske totalvægt er større end den angivne.	No vehicle combinations whose actual total weight exceeds the figure shown.
+C35	C35	Akseltryk	Maximum axle load	Forbud mod køretøjer, hvis faktiske akseltryk er større end det angivne.	No vehicles whose actual axle load exceeds the figure shown.
+C36	C36	Bogietryk	Maximum bogie load	Forbud mod køretøjer, hvis tryk på en akselgruppe eller enkelt aksel er større end det angivne.	No vehicles whose load on an axle group or single axle exceeds the figure shown.
+C41	C41	Køretøjsbredde	Maximum width	Forbud mod køretøjer, hvis bredde inklusive læs er større end den angivne.	No vehicles wider (including load) than the figure shown.
+C42	C42	Køretøjshøjde	Maximum height	Forbud mod køretøjer, hvis højde inklusive læs er større end den angivne.	No vehicles higher (including load) than the figure shown.
+C43	C43	Køretøjslængde	Maximum length	Forbud mod køretøjer og vogntog, hvis længde inklusive læs er større end den angivne.	No vehicles or combinations longer (including load) than the figure shown.
+C51	C51	Overhaling forbudt	No overtaking	Overhaling er forbudt; det gælder dog ikke overhaling af tohjulet cykel og tohjulet lille knallert.	Overtaking is forbidden, except overtaking two-wheeled bicycles and small mopeds.
+C52	C52	Overhaling med lastbil forbudt	No overtaking by lorries	Lastbiler og lastbilvogntog må ikke overhale.	Lorries and lorry combinations may not overtake.
+C53	C53	Ophør af overhaling forbudt	End of no overtaking	Overhalingsforbuddet ophører.	The overtaking ban ends.
+C54	C54	Ophør af overhaling med lastbil forbudt	End of no overtaking by lorries	Overhalingsforbuddet for lastbiler ophører.	The overtaking ban for lorries ends.
+C55	C55	Lokal hastighedsbegrænsning	Speed limit	Fastsætter en lokal hastighedsbegrænsning for strækningen.	Sets a local speed limit for the stretch.
+C56	C56	Ophør af lokal hastighedsbegrænsning	End of speed limit	Den lokale hastighedsbegrænsning ophører.	The local speed limit ends.
+C59	C59	Ophør af forbud	End of all prohibitions	Ophæver alle forbudstavler på den forudgående strækning, bortset fra standsnings- og parkeringsforbud.	Ends all prohibition signs on the previous stretch, except stopping and parking bans.
+C61	C61	Standsning forbudt	No stopping	Standsning på kørebanen er forbudt, medmindre den sker af hensyn til den øvrige færdsel.	Stopping on the carriageway is forbidden, unless it is for the sake of other traffic.
+C62	C62	Parkering forbudt	No parking	Parkering på kørebanen er forbudt.	Parking on the carriageway is forbidden.
+C63	C63	Parkering forbudt for cykel og lille knallert	No parking for bicycles and small mopeds	Det er forbudt at parkere cykel og lille knallert.	Parking bicycles and small mopeds is forbidden.
+C92	C92	Passage uden stop forbudt	No passing without stopping	Du skal stoppe ved tavlen; årsagen står under tværstregen, fx »Told«.	You must stop at the sign; the reason is shown below the bar, e.g. "Told" (customs).
+D11	D11.1	Påbudt kørselsretning	Mandatory direction	Du skal køre i den retning, pilen viser.	You must drive in the direction of the arrow.
+D12	D12	Påbudt kørselsretning i rundkørsel	Roundabout – mandatory direction	Du skal køre rundt i rundkørslen i pilenes retning.	You must drive round the roundabout in the direction of the arrows.
+D16	D16	Valgfri passage	Pass either side	Motorkøretøjer og store knallerter kan passere tavlen på begge sider.	Motor vehicles and large mopeds may pass the sign on either side.
+D21	D21	Cykelsti	Cycle track	Banen skal benyttes af cyklister og lille knallert og må kun benyttes af disse; fodgængere må dog bruge den, hvis der ikke er fortov eller gangsti.	The track must be used by cyclists and small mopeds and only by them; pedestrians may use it if there is no pavement or footpath.
+D22	D22	Gangsti	Footpath	Banen skal benyttes af gående og må kun benyttes af disse.	The path must be used by pedestrians and only by them.
+D23	D23	Ridesti	Bridle path	Banen skal benyttes af ridende og må kun benyttes af disse.	The path must be used by riders and only by them.
+D26	D26	Delt sti	Split path	Sti med adskilte baner; hver bane må kun bruges af den færdselsart, symbolet viser.	A path with separate lanes; each lane may only be used by the road users shown.
+D27	D27	Fællessti	Shared path	Sti for flere færdselsarter, som skal vise gensidig hensynsfuldhed.	A path shared by several kinds of road user, who must show each other consideration.
+D55	D55	Mindste hastighed	Minimum speed	Kørende (undtagen cyklister og lille knallert) skal mindst køre den angivne hastighed.	Drivers (except cyclists and small mopeds) must drive at least the speed shown.
+D56	D56	Ophør af mindste hastighed	End of minimum speed	Påbuddet om mindste hastighed ophører.	The minimum speed requirement ends.
+E15	E15	Vognbaner ved kryds	Lanes at junction	Viser de kørselsretninger i krydset, som de enkelte vognbaner er beregnet for.	Shows which directions at the junction each lane is for.
+E17	E17	Fodgængerfelt	Pedestrian crossing	Angiver et fodgængerfelt.	Marks a pedestrian crossing.
+E18	E18	Blind vej	Dead end	Vejen er blind; en tynd hvid streg viser, at den fortsætter som sti.	The road is a dead end; a thin white line shows it continues as a path.
+E19	E19	Ensrettet færdsel	One-way traffic	Vejen er ensrettet i pilens retning.	The road is one-way in the direction of the arrow.
+E21.1	E21.1	Anbefalet rute for cyklister	Recommended route for cyclists	Viser en rute, der er velegnet for cyklister.	Shows a route that is suitable for cyclists.
+E21.2	E21.2	Anbefalet rute for vandrere	Recommended route for walkers	Viser en rute, der er velegnet for vandrere.	Shows a route that is suitable for walkers.
+E21.3	E21.3	Anbefalet rute for ridende	Recommended route for riders	Viser en rute, der er velegnet for ridende.	Shows a route that is suitable for horse riders.
+E21.4	E21.4	Anbefalet rute for lille knallert	Recommended route for small mopeds	Viser en rute, der er velegnet for lille knallert.	Shows a route that is suitable for small mopeds.
+E22.1	E22.1	Anbefalet rute for lastbiler	Recommended route for lorries	Viser en rute, der er velegnet for lastbiler.	Shows a route that is suitable for lorries.
+E23	E23	Vejledning for invalide	Disabled persons	Viser faciliteter for personer med handicap, fx en reserveret parkeringsbås.	Shows facilities for disabled people, e.g. a reserved parking bay.
+E24	E24	Vejledning for synshandicappede	Visually impaired persons	Viser vejledning for synshandicappede.	Shows guidance for visually impaired people.
+E26	E26.1	Fodgængertunnel eller fodgængerbro	Pedestrian underpass or footbridge	Viser en tunnel eller bro for fodgængere.	Shows a tunnel or bridge for pedestrians.
+E30	E30	Letbaneholdeplads	Light-rail stop	Plads, hvor letbanekøretøjer må standse; den må kun benyttes af letbanekøretøjer.	A place where light-rail vehicles may stop; only light-rail vehicles may use it.
+E31	E31	Busholdeplads	Bus stop	Plads, hvor busser må standse; reglerne om busstoppested gælder.	A place where buses may stop; the bus-stop rules apply.
+E32	E32	Taxiholdeplads	Taxi rank	Plads reserveret til taxier.	A place reserved for taxis.
+E33	E33.1	Parkering	Parking	Angiver et areal, der er beregnet til parkering.	Shows an area meant for parking.
+E34	E34	Nødplads	Emergency lay-by	Plads, der kan benyttes til nødstop.	A place that may be used for emergency stops.
+E35	E35	Tunnel	Tunnel	Angiver en tunnel; længde og navn står på undertavle.	Marks a tunnel; its length and name are on a plate.
+E37	E37	Krybespor	Crawler lane	Særlig vognbane for køretøjer, der kører langsommere end den øvrige trafik.	A special lane for vehicles driving slower than other traffic.
+E39	E39	Anbefalet hastighed	Recommended speed	Vejen er ikke egnet til kørsel med højere hastighed end den angivne.	The road is not suitable for speeds higher than the one shown.
+E40	E40	Anbefalet hastighed ophører	End of recommended speed	Den anbefalede hastighed ophører.	The recommended speed ends.
+E41	E41	Hastighedsangivelse for frakørsel	Exit speed	Viser den hastighed, et sving på frakørslen normalt kan gennemkøres med.	Shows the speed at which a bend on the exit can normally be taken.
+E42	E42	Motorvej	Motorway	Her gælder de særlige regler for kørsel på motorvej.	The special motorway rules apply here.
+E43	E43	Motortrafikvej	Expressway	Her gælder de særlige regler for kørsel på motortrafikvej.	The special expressway rules apply here.
+E44	E44	Motorvej ophører	End of motorway	Motorvejen ophører.	The motorway ends.
+E45	E45	Motortrafikvej ophører	End of expressway	Motortrafikvejen ophører.	The expressway ends.
+E47	E47	Cykelgade	Cycle street	Kørebanen er reserveret til cykel og lille knallert; tilladt kørsel skal ske med cyklisternes hastighed (normalt under 30 km/t).	The carriageway is reserved for bicycles and small mopeds; any permitted traffic must keep to cyclists' speed (normally under 30 km/h).
+E48	E48	Ophør af cykelgade	End of cycle street	Cykelgaden ophører.	The cycle street ends.
+E49	E49	Gågade	Pedestrian street	Området er reserveret til gående; tilladt kørsel må kun ske med meget lav hastighed (normalt under 15 km/t).	The area is reserved for pedestrians; any permitted driving must be very slow (normally under 15 km/h).
+E50	E50	Ophør af gågade	End of pedestrian street	Gågaden ophører.	The pedestrian street ends.
+E51	E51	Opholds- og legeområde	Play and residential area	Det er tilladt at opholde sig og lege på vejen i hele dens bredde; kørsel må kun ske med meget lav hastighed.	People may stay and play on the whole width of the road; vehicles may only drive very slowly.
+E52	E52	Ophør af opholds- og legeområde	End of play and residential area	Opholds- og legeområdet ophører.	The play and residential area ends.
+E53	E53	Område med fartdæmpning	Traffic-calmed zone	Kørebanen er indrettet, så den ikke egner sig til højere hastighed end den angivne.	The carriageway is designed so it is not suitable for speeds higher than shown.
+E54	E54	Ophør af område med fartdæmpning	End of traffic-calmed zone	Området med fartdæmpning ophører.	The traffic-calmed zone ends.
+E55	E55	Tættere bebygget område	Built-up area	Her gælder færdselslovens regler for tættere bebygget område, bl.a. 50 km/t.	The traffic act's rules for built-up areas apply here, including 50 km/h.
+E56	E56	Ophør af tættere bebygget område	End of built-up area	Det tættere bebyggede område ophører.	The built-up area ends.
+E68	E68	Zonetavle	Zone sign	Angiver et område, hvor de tavler, der vises som symbol, gælder.	Shows an area where the signs shown as symbols apply.
+E69	E69	Ophør af zone	End of zone	Zonen ophører.	The zone ends.
+E80	E80	Generelle hastighedsbegrænsninger	National speed limits	Viser de generelle hastighedsbegrænsninger, som gælder i Danmark.	Shows the general speed limits that apply in Denmark.
+E90	E90	Automatisk trafikkontrol	Speed camera	Angiver, at der kan være automatisk trafikkontrol (ATK).	Shows that there may be automatic speed enforcement (ATK).
+E91	E91	Fartviser	Speed display	Viser din hastighed; ved for høj fart aktiveres hvidt blink.	Shows your speed; a white flash comes on if you are too fast.
+E93	E93	Videoovervågning	Video surveillance	Angiver videoovervågning.	Shows video surveillance.

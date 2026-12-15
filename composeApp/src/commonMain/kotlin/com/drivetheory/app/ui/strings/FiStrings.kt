@@ -1,0 +1,139 @@
+package com.drivetheory.app.ui.strings
+
+import com.drivetheory.app.domain.model.Country
+import com.drivetheory.app.domain.model.ThemeMode
+import kotlinx.datetime.LocalDate
+
+object FiStrings : UiStrings {
+    override val languageCode = "fi"
+
+    override val appName = "Drive Theory"
+    override val chooseCountryTitle = "Missä maassa suoritat kokeen?"
+    override val chooseCountryBody = "Valitse maa. Voit vaihtaa maan kielten ja englannin välillä milloin tahansa."
+    override fun countryName(country: Country) = when (country) {
+        Country.SE -> "Ruotsi"
+        Country.DK -> "Tanska"
+        Country.FI -> "Suomi"
+    }
+    override fun languageName(code: String) = languageNameIn(code, sv = "Ruotsi", da = "Tanska", fi = "Suomi", en = "Englanti")
+    override val language = "Kieli"
+    override val country = "Maa"
+
+    override val homeGreeting = "Valmiina tielle"
+    override val yourProgress = "Edistymisesi"
+    override fun answeredOf(answered: Int, total: Int) = "$answered/$total kysymykseen vastattu"
+    override fun mistakesCount(count: Int) = if (count == 1) "1 virhe kerrattavana" else "$count virhettä kerrattavana"
+    override fun lastExam(score: Int, total: Int, passed: Boolean) =
+        "Viimeisin harjoituskoe: $score/$total – ${if (passed) "hyväksytty" else "hylätty"}"
+    override val noExamYet = "Ei vielä harjoituskoetta"
+    override val readyMeterLabel = "valmis"
+
+    override val practiceByTopic = "Harjoittele aiheittain"
+    override val practiceByTopicBody = "Liikennemerkit, väistäminen, nopeus, pysäköinti ja muuta"
+    override val mockExam = "Harjoituskoe"
+    override fun mockExamBody(questions: Int, minutes: Int, passMark: Int) =
+        "$questions kysymystä · $minutes min · hyväksytty $passMark oikealla"
+    override val myMistakes = "Virheeni"
+    override fun myMistakesBody(count: Int) = if (count == 0) "Ei kerrattavaa – hienoa!" else "$count yritettävänä uudelleen"
+    override val quickPractice = "Pikaharjoitus"
+    override fun quickPracticeBody(count: Int) = "$count satunnaista kysymystä"
+    override val roadSigns = "Liikennemerkit"
+    override val roadSignsBody = "Kaikki merkit ja niiden merkitys"
+    override val signQuiz = "Merkkivisa"
+    override val licenceSteps = "Näin saat ajokortin"
+    override val licenceStepsBody = "Vaihe vaiheelta lupahakemuksesta ajokorttiin"
+    override val settings = "Asetukset"
+
+    override val topics = "Aiheet"
+    override fun topicProgress(correct: Int, total: Int) = "$correct / $total oikein"
+
+    override fun questionOf(index: Int, total: Int) = "Kysymys $index/$total"
+    override val next = "Seuraava"
+    override val finish = "Valmis"
+    override val check = "Tarkista"
+    override val selectAll = "Valitse kaikki oikeat"
+    override val correct = "Oikein!"
+    override val wrong = "Ei aivan"
+    override val correctCheers = listOf("Oikein!", "Juuri niin!", "Hienoa!", "Täsmälleen!", "Hyvä!")
+    override val wrongNudges = listOf("Ei aivan", "Melkein – lue perustelu", "Parempi oppia nyt kuin kokeessa")
+    override val explanation = "Miksi"
+    override fun source(text: String) = "Lähde: $text"
+    override fun streak(count: Int) = "$count putkeen"
+    override val sessionDone = "Harjoitus valmis"
+    override fun sessionScore(correct: Int, total: Int) = "Sait $correct/$total oikein"
+    override val practiceAgain = "Harjoittele uudelleen"
+    override val backHome = "Takaisin etusivulle"
+    override val noMistakes = "Ei kerrattavia virheitä. Jatka harjoittelua!"
+    override val noQuestions = "Täällä ei ole vielä kysymyksiä."
+
+    override val examIntroTitle = "Teoriakokeen harjoitus"
+    override fun examIntroBody(questions: Int, minutes: Int, passMark: Int) =
+        "$questions kysymystä $minutes minuutissa. Hyväksyttyyn tarvitset $passMark oikeaa vastausta. " +
+            "Näet vastaukset lopussa."
+    override val startExam = "Aloita koe"
+    override fun timeLeft(time: String) = "$time jäljellä"
+    override val previous = "Edellinen"
+    override val submit = "Palauta"
+    override val submitConfirmTitle = "Palautetaanko koe?"
+    override fun submitConfirmBody(unanswered: Int) =
+        when (unanswered) {
+            0 -> "Olet vastannut kaikkiin kysymyksiin."
+            1 -> "1 kysymys on vastaamatta, ja se lasketaan vääräksi."
+            else -> "$unanswered kysymystä on vastaamatta, ja ne lasketaan vääriksi."
+        }
+    override val cancel = "Peruuta"
+    override val passed = "Hyväksytty!"
+    override val failed = "Ei tällä kertaa"
+    override fun examScore(score: Int, total: Int, passMark: Int) = "$score/$total oikein (raja $passMark)"
+    override val reviewMistakes = "Käy virheet läpi"
+    override val yourAnswer = "Vastauksesi"
+    override val rightAnswer = "Oikea vastaus"
+    override val notAnswered = "Ei vastattu"
+    override val timeUp = "Aika loppui"
+    override val questionGrid = "Kysymykset"
+
+    override val signsSearchHint = "Hae merkkiä"
+    override val signDetails = "Merkki"
+    override val close = "Sulje"
+
+    override val guideTitle = "Näin saat ajokortin"
+    override val guideIntro = "Viralliset vaiheet. Säännöt muuttuvat – tarkista aina viranomaisen sivu ennen varaamista."
+    override val openOfficialPage = "Avaa virallinen sivu"
+
+    override val resetProgress = "Nollaa edistyminen"
+    override val resetProgressBody = "Tämä poistaa tämän maan vastauksesi ja harjoituskokeiden tulokset tältä laitteelta."
+    override val reset = "Nollaa"
+    override val about = "Tietoa"
+    override val aboutBody = "Kysymykset on laadittu liikennelakien ja virallisten liikennemerkkisäännösten pohjalta. " +
+        "Sovellus ei ole minkään viranomaisen tekemä. Tarkista aina viralliset lähteet."
+    override val imageCredits = "Liikennemerkkien kuvat: Wikimedia Commons (public domain)."
+
+    override val loading = "Ladataan…"
+    override val contentMissing = "Tämän maan kysymykset eivät ole vielä saatavilla."
+
+    override val leaveExamTitle = "Keskeytetäänkö koe?"
+    override val leaveExamBody = "Vastauksesi menetetään, eikä koetta tallenneta."
+    override val leaveExam = "Keskeytä"
+
+    override val back = "Takaisin"
+
+    override val appearance = "Ulkoasu"
+    override fun themeName(theme: ThemeMode) = when (theme) {
+        ThemeMode.SYSTEM -> "Sama kuin puhelimessa"
+        ThemeMode.LIGHT -> "Vaalea"
+        ThemeMode.DARK -> "Tumma"
+    }
+
+    override val testDate = "Koepäivä"
+    override val testDateNotSet = "Ei valittu – lisää se, niin näet lähtölaskennan etusivulla ja widgetissä"
+    override val removeTestDate = "Poista päivä"
+    override val ok = "OK"
+    override fun daysToTest(days: Int) = when (days) {
+        0 -> "Koepäivä on tänään – onnea!"
+        1 -> "1 päivä kokeeseen"
+        else -> "$days päivää kokeeseen"
+    }
+    override fun formatDate(date: LocalDate) = "${date.day}.${date.month.ordinal + 1}.${date.year}"
+    override val widgetPickCountry = "Avaa sovellus ja valitse maa"
+    override val widgetSetTestDate = "Lisää koepäiväsi asetuksiin"
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "languages": ["da", "en"],
+  "exam": {
+    "questions": 25,
+    "minutes": 25,
+    "passMark": 20,
+    "maxSignQuestions": 6
+  },
+  "categories": [
+    {"key": "signs", "name": {"da": "Færdselstavler", "en": "Road signs"}},
+    {"key": "right_of_way", "name": {"da": "Vigepligt og vejkryds", "en": "Right of way and junctions"}},
+    {"key": "vulnerable", "name": {"da": "Gående, cyklister og fodgængerfelter", "en": "Pedestrians, cyclists and crossings"}},
+    {"key": "speed", "name": {"da": "Hastighed", "en": "Speed"}},
+    {"key": "placement", "name": {"da": "Placering, overhaling og møde", "en": "Lane position, overtaking and meeting"}},
+    {"key": "parking", "name": {"da": "Standsning og parkering", "en": "Stopping and parking"}},
+    {"key": "motorway", "name": {"da": "Motorvej og motortrafikvej", "en": "Motorways and expressways"}},
+    {"key": "lights", "name": {"da": "Lygter, signaler og tegngivning", "en": "Lights, signals and indicating"}},
+    {"key": "rail", "name": {"da": "Jernbane og letbane", "en": "Railways and light rail"}},
+    {"key": "alcohol", "name": {"da": "Spiritus, narkotika og træthed", "en": "Alcohol, drugs and fatigue"}},
+    {"key": "vehicle", "name": {"da": "Køretøjet: stand, last og påhæng", "en": "The vehicle: condition, load and trailers"}},
+    {"key": "safety", "name": {"da": "Sikkerhed: sele, børn og mobil", "en": "Safety: seat belts, children and phones"}},
+    {"key": "environment", "name": {"da": "Miljø og hensyn", "en": "Environment and consideration"}},
+    {"key": "licence", "name": {"da": "Kørekortregler og klip", "en": "Licence rules and penalty points"}},
+    {"key": "accidents", "name": {"da": "Uheld og nødsituationer", "en": "Accidents and emergencies"}},
+    {"key": "markings", "name": {"da": "Afmærkning og lyssignaler", "en": "Road markings and traffic lights"}}
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "languages": [
+    "fi",
+    "sv",
+    "en"
+  ],
+  "exam": {
+    "questions": 65,
+    "minutes": 30,
+    "passMark": 54,
+    "maxSignQuestions": 15
+  },
+  "categories": [
+    {
+      "key": "signs",
+      "name": {
+        "fi": "Liikennemerkit",
+        "sv": "Vägmärken",
+        "en": "Road signs"
+      }
+    },
+    {
+      "key": "right_of_way",
+      "name": {
+        "fi": "Väistäminen ja risteykset",
+        "sv": "Väjning och korsningar",
+        "en": "Right of way and junctions"
+      }
+    },
+    {
+      "key": "vulnerable",
+      "name": {
+        "fi": "Jalankulkijat, pyöräilijät ja suojatiet",
+        "sv": "Gående, cyklister och övergångsställen",
+        "en": "Pedestrians, cyclists and crossings"
+      }
+    },
+    {
+      "key": "speed",
+      "name": {
+        "fi": "Nopeus",
+        "sv": "Hastighet",
+        "en": "Speed"
+      }
+    },
+    {
+      "key": "placement",
+      "name": {
+        "fi": "Sijoittuminen, ohittaminen ja kohtaaminen",
+        "sv": "Placering, omkörning och möte",
+        "en": "Lane position, overtaking and meeting"
+      }
+    },
+    {
+      "key": "parking",
+      "name": {
+        "fi": "Pysäyttäminen ja pysäköinti",
+        "sv": "Stannande och parkering",
+        "en": "Stopping and parking"
+      }
+    },
+    {
+      "key": "motorway",
+      "name": {
+        "fi": "Moottoritie ja moottoriliikennetie",
+        "sv": "Motorväg och motortrafikled",
+        "en": "Motorways and motor roads"
+      }
+    },
+    {
+      "key": "lights",
+      "name": {
+        "fi": "Valot, merkinanto ja äänimerkki",
+        "sv": "Ljus, tecken och ljudsignal",
+        "en": "Lights, signalling and the horn"
+      }
+    },
+    {
+      "key": "rail",
+      "name": {
+        "fi": "Rautatie ja raitiovaunu",
+        "sv": "Järnväg och spårvagn",
+        "en": "Railways and trams"
+      }
+    },
+    {
+      "key": "alcohol",
+      "name": {
+        "fi": "Alkoholi, huumeet ja väsymys",
+        "sv": "Alkohol, droger och trötthet",
+        "en": "Alcohol, drugs and fatigue"
+      }
+    },
+    {
+      "key": "vehicle",
+      "name": {
+        "fi": "Ajoneuvo, kuorma ja perävaunu",
+        "sv": "Fordonet, last och släp",
+        "en": "The vehicle, load and trailers"
+      }
+    },
+    {
+      "key": "safety",
+      "name": {
+        "fi": "Turvavyöt, lapset ja keskittyminen",
+        "sv": "Bilbälte, barn och uppmärksamhet",
+        "en": "Seat belts, children and attention"
+      }
+    },
+    {
+      "key": "winter",
+      "name": {
+        "fi": "Talviajo, keli ja eläimet",
+        "sv": "Vinterkörning, väglag och djur",
+        "en": "Winter driving, road conditions and animals"
+      }
+    },
+    {
+      "key": "hazard",
+      "name": {
+        "fi": "Riskien tunnistaminen ja ennakointi",
+        "sv": "Riskmedvetenhet och förutseende",
+        "en": "Hazard awareness and anticipation"
+      }
+    },
+    {
+      "key": "environment",
+      "name": {
+        "fi": "Ympäristö ja taloudellinen ajo",
+        "sv": "Miljö och sparsam körning",
+        "en": "Environment and economical driving"
+      }
+    },
+    {
+      "key": "licence",
+      "name": {
+        "fi": "Ajokortti ja seuraamukset",
+        "sv": "Körkort och påföljder",
+        "en": "Licence rules and penalties"
+      }
+    },
+    {
+      "key": "accidents",
+      "name": {
+        "fi": "Onnettomuudet ja ensiapu",
+        "sv": "Olyckor och första hjälpen",
+        "en": "Accidents and first aid"
+      }
+    },
+    {
+      "key": "markings",
+      "name": {
+        "fi": "Tiemerkinnät",
+        "sv": "Vägmarkeringar",
+        "en": "Road markings"
+      }
+    }
+  ]
+}

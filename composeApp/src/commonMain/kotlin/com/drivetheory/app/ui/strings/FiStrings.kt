@@ -14,8 +14,9 @@ object FiStrings : UiStrings {
         Country.SE -> "Ruotsi"
         Country.DK -> "Tanska"
         Country.FI -> "Suomi"
+        Country.DE -> "Saksa"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Ruotsi", da = "Tanska", fi = "Suomi", en = "Englanti")
+    override fun languageName(code: String) = languageNameIn(code, sv = "Ruotsi", da = "Tanska", fi = "Suomi", de = "Saksa", en = "Englanti")
     override val language = "Kieli"
     override val country = "Maa"
 
@@ -33,6 +34,8 @@ object FiStrings : UiStrings {
     override val mockExam = "Harjoituskoe"
     override fun mockExamBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions kysymystä · $minutes min · hyväksytty $passMark oikealla"
+    override fun mockExamBodyPoints(questions: Int, maxErrorPoints: Int) =
+        "$questions kysymystä · enintään $maxErrorPoints virhepistettä"
     override val myMistakes = "Virheeni"
     override fun myMistakesBody(count: Int) = if (count == 0) "Ei kerrattavaa – hienoa!" else "$count yritettävänä uudelleen"
     override val quickPractice = "Pikaharjoitus"
@@ -48,6 +51,7 @@ object FiStrings : UiStrings {
     override fun topicProgress(correct: Int, total: Int) = "$correct / $total oikein"
 
     override fun questionOf(index: Int, total: Int) = "Kysymys $index/$total"
+    override fun questionPoints(points: Int) = "$points pistettä"
     override val next = "Seuraava"
     override val finish = "Valmis"
     override val check = "Tarkista"
@@ -70,6 +74,10 @@ object FiStrings : UiStrings {
     override fun examIntroBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions kysymystä $minutes minuutissa. Hyväksyttyyn tarvitset $passMark oikeaa vastausta. " +
             "Näet vastaukset lopussa."
+    override fun examIntroBodyPoints(questions: Int, minutes: Int, maxErrorPoints: Int) =
+        "$questions kysymystä, kuten oikeassa kokeessa. Jokainen kysymys on 2–5 pisteen arvoinen. Läpäiset enintään " +
+            "$maxErrorPoints virhepisteellä, mutta et, jos kaksi 5 pisteen kysymystä menee väärin. Oikeassa kokeessa ei ole " +
+            "kiinteää aikarajaa; tässä kello käy $minutes minuuttia. Vastaukset näet lopussa."
     override val startExam = "Aloita koe"
     override fun timeLeft(time: String) = "$time jäljellä"
     override val previous = "Edellinen"
@@ -85,6 +93,8 @@ object FiStrings : UiStrings {
     override val passed = "Hyväksytty!"
     override val failed = "Ei tällä kertaa"
     override fun examScore(score: Int, total: Int, passMark: Int) = "$score/$total oikein (raja $passMark)"
+    override fun examErrorPoints(errorPoints: Int, maxErrorPoints: Int) =
+        "$errorPoints virhepistettä (sallittu enintään $maxErrorPoints, eikä kahta väärää 5 pisteen kysymystä)"
     override val reviewMistakes = "Käy virheet läpi"
     override val yourAnswer = "Vastauksesi"
     override val rightAnswer = "Oikea vastaus"
@@ -136,4 +146,22 @@ object FiStrings : UiStrings {
     override fun formatDate(date: LocalDate) = "${date.day}.${date.month.ordinal + 1}.${date.year}"
     override val widgetPickCountry = "Avaa sovellus ja valitse maa"
     override val widgetSetTestDate = "Lisää koepäiväsi asetuksiin"
+
+    override val drives = "Ajotilanteet"
+    override val drivesBody = "Katso ajo ja vastaa jokaisella pysähdyksellä"
+    override val drivesIntro = "Istu kuljettajan paikalle. Ajo pysähtyy, kun tiellä tapahtuu jotain – vastaa ja jatka sitten matkaa."
+    override fun driveMeta(minutes: Int, stops: Int) = "Noin $minutes min · ${if (stops == 1) "1 pysähdys" else "$stops pysähdystä"}"
+    override fun driveRight(right: Int, total: Int) = "$right/$total kysymystä oikein"
+    override val driveWatch = "Seuraa tietä. Ajo pysähtyy, kun jotain tapahtuu."
+    override fun driveStop(index: Int, total: Int) = "Pysähdys $index/$total"
+    override val driveWhatNow = "Mitä teet nyt?"
+    override val driveOn = "Jatka ajoa"
+    override val driveDone = "Olet perillä"
+    override fun driveScore(right: Int, total: Int) = "$right/$total oikein tällä ajolla"
+    override val driveAgain = "Aja uudelleen"
+    override val play = "Toista"
+    override val pause = "Tauko"
+    override val restart = "Aloita alusta"
+    override val noDrives = "Tälle maalle ei ole vielä ajoja."
+    override val driveScene = "Tie edessäsi"
 }

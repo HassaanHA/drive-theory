@@ -40,6 +40,8 @@ fun flagOf(country: Country): String = when (country) {
     Country.SE -> "🇸🇪"
     Country.DK -> "🇩🇰"
     Country.FI -> "🇫🇮"
+    Country.DE -> "🇩🇪"
+    Country.NO -> "\uD83C\uDDF3\uD83C\uDDF4"
 }
 
 /** First launch: pick the country. A dashed road line drifts across the background while the member decides. */

@@ -19,6 +19,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Bolt
+import androidx.compose.material.icons.rounded.DirectionsCar
 import androidx.compose.material.icons.rounded.Replay
 import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Settings
@@ -57,6 +58,7 @@ import com.drivetheory.app.ui.theme.LocalQuizColors
 data class HomeActions(
     val onTopics: () -> Unit,
     val onExam: () -> Unit,
+    val onDrives: () -> Unit,
     val onMistakes: () -> Unit,
     val onQuick: () -> Unit,
     val onSigns: () -> Unit,
@@ -106,7 +108,8 @@ private fun HomeContent(data: ProgressOverview, daysToTest: Int?, actions: HomeA
     val scheme = MaterialTheme.colorScheme
     val cards = listOf(
         HomeCard(strings.practiceByTopic, strings.practiceByTopicBody, Icons.AutoMirrored.Rounded.MenuBook, scheme.primaryContainer, scheme.onPrimaryContainer, actions.onTopics),
-        HomeCard(strings.mockExam, strings.mockExamBody(data.exam.questions, data.exam.minutes, data.exam.passMark), Icons.Rounded.Timer, scheme.secondaryContainer, scheme.onSecondaryContainer, actions.onExam),
+        HomeCard(strings.drives, strings.drivesBody, Icons.Rounded.DirectionsCar, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onDrives),
+        HomeCard(strings.mockExam, data.exam.maxErrorPoints?.let { strings.mockExamBodyPoints(data.exam.questions, it) } ?: strings.mockExamBody(data.exam.questions, data.exam.minutes, data.exam.passMark), Icons.Rounded.Timer, scheme.secondaryContainer, scheme.onSecondaryContainer, actions.onExam),
         HomeCard(strings.quickPractice, strings.quickPracticeBody(GetPracticeQuestionsUseCase.QUICK_SIZE), Icons.Rounded.Bolt, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onQuick),
         HomeCard(strings.myMistakes, strings.myMistakesBody(data.mistakes), Icons.Rounded.Replay, scheme.errorContainer, scheme.onErrorContainer, actions.onMistakes),
         HomeCard(strings.roadSigns, strings.roadSignsBody, Icons.Rounded.Traffic, scheme.surfaceContainerHigh, scheme.onSurface, actions.onSigns),

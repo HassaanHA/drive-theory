@@ -20,12 +20,16 @@ fun BankDto.toDomain(country: Country): Bank = Bank(
         minutes = exam.minutes,
         passMark = exam.passMark,
         maxSignQuestions = exam.maxSignQuestions,
+        maxErrorPoints = exam.maxErrorPoints,
     ),
     categories = categories.map { Category(key = it.key, name = Localized(it.name)) },
     guide = guide.map { GuideStep(title = Localized(it.title), body = it.body, link = it.link) },
     // A question whose right answer points outside its options would be unanswerable: drop it rather than show it.
     questions = questions.mapNotNull { it.toDomainOrNull() },
-)
+).let { bank ->
+    val byId = bank.questions.associateBy { it.id }
+    bank.copy(drives = drives.mapNotNull { it.toDomainOrNull(byId) })
+}
 
 private fun QuestionDto.toDomainOrNull(): Question? {
     val correctSet = correct.toSet()
@@ -39,5 +43,6 @@ private fun QuestionDto.toDomainOrNull(): Question? {
         correct = correctSet,
         explanation = Localized(explanation),
         source = source,
+        points = points?.coerceIn(2, 5),
     )
 }

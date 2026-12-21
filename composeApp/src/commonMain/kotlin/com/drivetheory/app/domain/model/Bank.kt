@@ -8,9 +8,13 @@ enum class Country(
 ) {
     SE(code = "se", nativeLanguage = "sv"),
     DK(code = "dk", nativeLanguage = "da"),
+    NO(code = "no", nativeLanguage = "no"),
 
     /** Finland has two national languages, and the theory test is offered in both (and in English). */
     FI(code = "fi", nativeLanguage = "fi", otherNationalLanguages = listOf("sv")),
+
+    /** Germany scores its test in error points (Fahrerlaubnis-Verordnung, Anlage 7), see [ExamRules.maxErrorPoints]. */
+    DE(code = "de", nativeLanguage = "de"),
     ;
 
     /** The languages offered for this country: the national language(s) first, then English. */
@@ -39,6 +43,7 @@ data class Bank(
     val categories: List<Category>,
     val guide: List<GuideStep>,
     val questions: List<Question>,
+    val drives: List<Drive> = emptyList(),
 )
 
 /** The format of the official theory test, as described in the country's content file. */
@@ -47,7 +52,15 @@ data class ExamRules(
     val minutes: Int,
     val passMark: Int,
     val maxSignQuestions: Int,
-)
+    /**
+     * Set for a test scored in error points (Germany): every question is worth [Question.points], and the test is
+     * passed with at most this many points for wrong answers, unless two 5-point questions are wrong. Null: the test
+     * is passed with [passMark] right answers.
+     */
+    val maxErrorPoints: Int? = null,
+) {
+    val usesErrorPoints: Boolean get() = maxErrorPoints != null
+}
 
 data class Category(
     val key: String,
@@ -76,6 +89,8 @@ data class Question(
     val correct: Set<Int>,
     val explanation: Localized,
     val source: String,
+    /** What a wrong answer costs in a test scored in error points (2 to 5); null where the test has no points. */
+    val points: Int? = null,
 ) {
     val isSign: Boolean get() = category == Category.SIGNS
 

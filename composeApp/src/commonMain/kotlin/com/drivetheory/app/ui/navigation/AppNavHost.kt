@@ -17,6 +17,8 @@ import androidx.navigation.toRoute
 import com.drivetheory.app.domain.model.Country
 import com.drivetheory.app.domain.model.PracticeKind
 import com.drivetheory.app.ui.country.CountryScreen
+import com.drivetheory.app.ui.drive.DriveScreen
+import com.drivetheory.app.ui.drive.DrivesScreen
 import com.drivetheory.app.ui.exam.ExamScreen
 import com.drivetheory.app.ui.guide.GuideScreen
 import com.drivetheory.app.ui.home.HomeActions
@@ -38,6 +40,8 @@ import org.koin.core.parameter.parametersOf
 @Serializable data object SignsRoute
 @Serializable data object GuideRoute
 @Serializable data object SettingsRoute
+@Serializable data object DrivesRoute
+@Serializable data class DriveRoute(val id: String)
 
 private const val DURATION = 340
 
@@ -92,6 +96,7 @@ fun AppNavHost(
                 actions = HomeActions(
                     onTopics = { navController.open(TopicsRoute) },
                     onExam = { navController.open(ExamRoute) },
+                    onDrives = { navController.open(DrivesRoute) },
                     onMistakes = { navController.open(PracticeRoute(PracticeKind.MISTAKES.name)) },
                     onQuick = { navController.open(PracticeRoute(PracticeKind.QUICK.name)) },
                     onSigns = { navController.open(SignsRoute) },
@@ -130,6 +135,20 @@ fun AppNavHost(
         }
         composable<GuideRoute> {
             GuideScreen(viewModel = koinViewModel(), onBack = { navController.popBackStack() })
+        }
+        composable<DrivesRoute> {
+            DrivesScreen(
+                viewModel = koinViewModel(),
+                onDrive = { id -> navController.open(DriveRoute(id)) },
+                onBack = { navController.popBackStack() },
+            )
+        }
+        composable<DriveRoute> { entry ->
+            val route = entry.toRoute<DriveRoute>()
+            DriveScreen(
+                viewModel = koinViewModel(key = "drive:${route.id}") { parametersOf(route.id) },
+                onBack = { navController.popBackStack() },
+            )
         }
         composable<SettingsRoute> {
             SettingsScreen(viewModel = koinViewModel(), onBack = { navController.popBackStack() })

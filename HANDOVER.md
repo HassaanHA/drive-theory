@@ -1,6 +1,6 @@
 # Drive Theory — handover
 
-KMP app (Android + iOS, Compose Multiplatform) for practising the category B theory test in **Sweden (sv/en)**, **Denmark (da/en)** and **Finland (fi/sv/en)**. No login, no backend: each country's questions ship inside the app as `composeResources/files/<cc>/bank.json`.
+KMP app (Android + iOS, Compose Multiplatform) for practising the category B theory test in **Sweden (sv/en)**, **Denmark (da/en)**, **Finland (fi/sv/en)** and **Germany (de/en)**. No login, no backend: each country's questions ship inside the app as `composeResources/files/<cc>/bank.json`.
 
 ## §0.0 Work queue (asked 2026-12-13, in this order)
 
@@ -63,6 +63,43 @@ KMP app (Android + iOS, Compose Multiplatform) for practising the category B the
      - Full-colour home screens get a soft gradient. On Clear and Tinted home screens (iOS 18+) the system swaps it for see-through glass, which is the only way iOS lets a widget be transparent.
      - The % figure, the road and the car are `widgetAccentable`.
    - Not done: the Android widget picker preview still shows the app icon. A real preview image needs Glance 1.2 generated previews or a `previewLayout`.
+8. ✅ **Drives** (2026-12-19, UNCOMMITTED). Home → "Drive along" / "Kør med" / "Kör med" / "Ajotilanteet". Why: the real tests are built on traffic-scene pictures, and the app only had sign images.
+   - The user watches a drive from the driver's seat. It pauses at each stop and asks questions from the bank ("What now?"), then drives on. Answers count in progress like any other answer.
+   - Drawn in code, with no video and no photos: a pseudo-3D road on a Compose Canvas (`ui/drive/DriveRenderer.kt`), with country looks (yellow centre line in FI, forest in SE and FI, fields and hedges in DK) and day, dusk or snow.
+   - The drives are scripts in `content/<cc>/drives/*.md`, built into `bank.json` (`"drives"`). The format, the checks and staging tips are in **`content/DRIVES.md`**.
+   - Six drives, two per country:
+     - **DK**: town (7 stops); dusk country road, level crossing and motorway (7 stops).
+     - **SE**: town (7 stops); forest road with an elk, level crossing and motorway (8 stops).
+     - **FI**: town (6 stops); snowy Lapland road with reindeer, an oncoming ambulance and a level crossing (7 stops).
+     - 42 stops and 61 questions in all.
+   - Code: `domain/model/Drive.kt`, `domain/drive/DriveTimeline.kt` (the whole drive is simulated up front: our speed, actors, lights, barriers), `data/dto/DriveDto.kt`, `data/mapper/DriveMapper.kt`, `ui/drive/` (list, player, renderer, looks), `DrivesRoute`/`DriveRoute`.
+   - Tests: `BundledDrivesTest` drives every drive and fails on a collision, a red light, a barrier or a stop that is never reached. 55 unit tests pass, iOS Kotlin compiles, and the rest of each `bank.json` is byte-for-byte unchanged.
+   - Checked on the Pixel_9a emulator: all DK stops played through to the end screen, plus the main SE and FI scenes, in Danish and English. Not yet run on the A26 or an iPhone.
+   - Open: a native speaker should read the new drive titles and descriptions in Danish, Swedish and Finnish, and an instructor should review the scenes. More drives can be added as scripts without any code.
+   - The user commits and pushes this work themselves ("NO I WILL DO IT"). Don't commit or push it.
+   - **2026-12-20, the user: "WE WILL ADD MORE VIDEOS .. THEY ARE VERY LESS", then "make all types of videos ... so we can have a lot of content in all the countries and all types of preparations could be done by the users".** That second message is the go-ahead for the new drawing code as well.
+     - ✅ Round 1, script only, UNCOMMITTED: 12 new drives, 4 per country, so 6 per country and 18 in all.
+       - `03_junctions`: main/priority road, give way, the right-hand rule, a stop sign with edging forward, lights switched off (DK, FI) or flashing amber (SE).
+       - `04_tractor` / FI `04_dusk`: a cyclist with an oncoming car, a tractor, overtaking, an oncoming overtaker (SE, FI), a car pulling out (DK), deer (FI), a pedestrian and an ambulance from behind.
+       - `05_motorway_snow` (DK, SE) / FI `05_motorway`: a queue, an emergency corridor (DK, FI), the end of the motorway, a slide-out (DK), an oncoming lorry and ambulance (SE), following distance (FI).
+       - `06_school`: a pedestrian street (DK), a walking-pace zone (SE) or a living street (FI), children, a school bus, a play street (DK), an ice-cream van (FI).
+     - Checks: `check_content` exits 0 for all three, the rest of each `bank.json` is unchanged against HEAD, and 55 unit tests pass (BundledDrivesTest included).
+     - `tools/drive_sim.py <cc> [id]`: a Python copy of `DriveTimeline` plus the test's checks, for tuning a script in a second without Gradle. Gradle stays the final check.
+     - Content defect found, NOT fixed: DK `mw-37` says the E41 sign shows 60, but its picture shows 40 and a left bend.
+     - ✅ Round 2, 2026-12-20, UNCOMMITTED: new drawing code plus 16 drives that use it (DK 5, SE 6, FI 5), so 34 drives in all (DK 11, SE 12, FI 11; 251 stops, 293 questions).
+       - New in the drawing code: `W: night | rain | fog`, main/dipped beam (`beam`), road works with cones (`works`), tunnels (`tunnel`), tram rails and wires (`tramway`, `junction ... tram=yes`, actor `tram`), roundabouts as approach scenes before a `cut` (`roundabout`), actor flags `reflector` and `beacon`, and long vehicles drawn with their side wall. Old drives keep the same JSON; the long-vehicle side wall changes how oncoming buses and lorries look in them too. The syntax is in `content/DRIVES.md`.
+       - DK: `07_night`, `08_rain` (motorway and tunnel), `09_fog`, `10_roadworks` (and a works tractor on the motorway), `11_city` (light rail, roundabout).
+       - SE: `07_night` (elk, stop sign), `08_rain` (motorway), `09_fog` (queue), `10_roadworks`, `11_tunnel` (queue in the tunnel), `12_city` (trams, roundabout).
+       - FI: `07_night` (elk, lit village street), `08_rain` (motorway), `09_fog` (road works), `10_tunnel` (queue in the tunnel), `11_city` (trams, passengers at a stop, roundabout).
+       - Checks: `check_content` exits 0 for all three, `drive_sim.py` is clean for all three, the rest of each `bank.json` is unchanged against HEAD (only `"drives"` differs), 55 unit tests pass, iOS Kotlin compiles.
+       - Every stop was looked at as a still frame from `DriveFramesPreview` (an iOS test that draws the stops into PNGs on a simulator, no app; usage in `content/DRIVES.md`). Not played on a phone or an emulator.
+       - Content defects found, NOT fixed: FI `mk-01`/`mk-05` say the centre line is white, but FI drives draw it yellow; DK `C55.png` shows 60, so no 80 km/h sign could be shown with `sp-55`.
+     - Start with `content/DRIVES.md`: the format, events, actors, checks and staging tips.
+     - Copy an existing script in `content/<cc>/drives/` as the pattern.
+     - Pick questions that no drive uses yet: grep `content/<cc>/drives/` for question ids.
+     - For each new drive: `drive_sim.py <cc> <id>` while staging, then `check_content.py <cc>`, `build_content.py <cc>` and `./gradlew :composeApp:testDebugUnitTest --rerun`.
+     - Use the Pixel_9a emulator only if the user allows it again for that task.
+     - Ideas still open: bus lane, parking, a ferry queue (DK), a motorway exit, a turning tram (needs curved actor paths). The car itself can only drive straight on, so turns stay approach scenes before a `cut`.
 
 ## §0 State (2026-12-12)
 
@@ -115,6 +152,31 @@ KMP app (Android + iOS, Compose Multiplatform) for practising the category B the
 - **Settings read errors (fixed 2026-12-12):** if reading the settings file fails, the app keeps what it shows and keeps retrying (500 ms, growing to at most 30 s). Open screens update by themselves once the file reads again. A corrupt file starts over empty.
 - **Git:** the project is not a git repository yet. Create it yourself.
 
+9. ✅ **Germany** (2026-12-21, UNCOMMITTED). The user: "lets ccreate the german theory,,, videos... and everything.. in settings also... add fourth language preparation...". Written without helper agents.
+   - Languages: German and English only. The real test is also offered in foreign languages (FeV Anlage 7, Nr. 1.3); those are not included.
+   - Exam: 30 questions scored in error points. Each question is worth 2 to 5 points; you pass with at most 10, but two wrong 5-point questions fail.
+     - Code: `ExamRules.maxErrorPoints`, `Question.points`, and an error-point branch in `GradeExamUseCase`.
+     - Points come per topic from `content/de/country.json` (`points`), or per question from a `P:` line in the rule files. The values are our own; the official catalogue's points are not used.
+     - The practice clock is 45 minutes. The regulation sets no time limit.
+   - Bank: **1,017 questions**: 239 generated sign questions (177 signs, plus 62 reverse questions) and 778 rule questions in 18 topics (`content/de/rules/01…18_*.md`), plus a 10-step licence guide (`content/de/guide.md`).
+     - The checker reports 0 give-aways and 0 repeats. The right answer is the longest option in 23% of questions.
+     - Sign images: 177 from Wikimedia Commons, public domain (`content/de/IMAGE_CREDITS.md`). Dropped because no free image was found: 315, 394, 450, 620-40.
+     - Fixed on the way: the meaning of Zeichen 630 in `signs.tsv`. It is for trailers and vehicles over 3.5 t halting in town (StVO § 17 Abs. 4, § 43 Abs. 4), not outside town.
+   - Drives: 9 drives in `content/de/drives/`, with 63 stops and 71 questions.
+     - Town; junctions (306/205/206/307/102, flashing amber); country road (deer, Baken and barriers, joining the Autobahn).
+     - Autobahn (tunnel, queue, Rettungsgasse with an ambulance, exit); night; fog; rain; road works (208, an obstacle on our side).
+     - City (a tram stop without an island, overtaking a tram, a roundabout with 215 + 205).
+     - `drive_sim.py de` is clean. Every stop was looked at as a still frame from `DriveFramesPreview`; none was played on a phone.
+   - App: `Country.DE` 🇩🇪 in the country picker and in Settings, German UI texts (`DeStrings.kt`, drives = "Mitfahren"), and error points on the exam screen.
+   - Fixed during this work (the user's bug report): signs that a drive asks about were too small or blurry. They are now drawn 1.6× larger with high filter quality (`DriveRenderer.kt`, `FEATURED_SIGN`).
+   - Checks:
+     - `check_content.py de` exits 0.
+     - The se/dk/fi `bank.json` files are not changed by this work.
+     - 55 unit tests pass (`BundledBankContentTest` checks the 1,000 minimum and the points) and the iOS test binary links. Both were run in a scratch copy without the `Country.NO` lines (see the build note).
+   - **Build note:** at 10:12 on 2026-12-21 a `Country.NO` entry (`Bank.kt`) and a 🇳🇴 flag (`CountryScreen.kt`) appeared in the working tree. They are not part of this work. While they are there the build fails, because the `when (country)` in `SceneLook.kt` and in the five `*Strings.kt` files has no `NO` branch.
+   - Open: a native speaker and a driving instructor must review it. The review list is under "Open before any store release".
+   - The user commits and pushes this work themselves. Don't commit or push it.
+
 ## Open before any store release
 
 1. **Expert review.** A driving instructor in each country, plus native speakers, must review the questions. Claude wrote them from the law texts. Each one cites its source in `S:`. Native speakers should also check the app texts, including the new "Leave the test?" dialog (`leaveExam*` in `SvStrings.kt` and `DaStrings.kt`) and the `back` label.
@@ -134,6 +196,13 @@ KMP app (Android + iOS, Compose Multiplatform) for practising the category B the
      - 88 questions cite "Yleinen …" (general driving, technical or first-aid guidance, not law). List them with `grep -n "S: Yleinen" content/fi/rules/*.md`.
      - Every question needs a native check in both Finnish and Swedish; Claude wrote all three languages.
      - Left out because no reliable source was found: inspection (katsastus) intervals, the breath-test section of the Police Act, the 60 km/h limit for an unbraked trailer, whether the 2026 under-18 B-licence rules are in force, and the automatic-gearbox restriction (it changes in 2027).
+   - **Germany:**
+     - 27 questions cite "Faustformel der Fahrschulausbildung" (the driving-school rules of thumb for reaction and braking distance), not law. List them with `grep -n Faustformel content/de/rules/*.md`.
+     - 4 questions rest on case law, marked "(Rechtsprechung)": the 0.3, 1.1 and 1.6 per mille limits for StGB § 316, and Zeichen 325.1.
+     - 12 first-aid questions cite "FeV § 19 (Erste Hilfe)": general first-aid teaching, not law text.
+     - `sg-56` says "Anlieger frei" lets visitors in. That is the usual reading; check it.
+     - The point values (2 to 5) are our own choice per topic and question.
+     - Every question needs a native check in German, and the English needs a check too.
 
 ## Content pipeline
 
@@ -167,7 +236,8 @@ Rules that are no longer in force are **kept** as "General knowledge" questions 
 
 ## Legal basis
 
-- Law texts are free to reuse: Sweden under URL 9 §, Denmark under ophavsretsloven § 9, Finland under tekijänoikeuslaki 9 §.
+- Law texts are free to reuse: Sweden under URL 9 §, Denmark under ophavsretsloven § 9, Finland under tekijänoikeuslaki 9 §, Germany under UrhG § 5 Abs. 1 (amtliche Werke).
+- Germany's official question catalogue (amtlicher Fragenkatalog, TÜV | DEKRA arge tp 21) is protected. **Never copy it.** The German questions were written from the law texts.
 - Commercial question banks are protected by copyright and the database right. **Never copy or scrape them.**
 - Sign images come from Wikimedia Commons, public domain or CC0 only. See `content/<cc>/IMAGE_CREDITS.md`.
 
@@ -181,3 +251,12 @@ Danish sources:
 Finnish sources:
 - Tieliikennelaki (729/2018), with its annexes (liite 3 signs, liite 4 road markings), Finlex
 - Ajokorttilaki (386/2011), Finlex
+
+German sources (as published on gesetze-im-internet.de in December 2026):
+- Straßenverkehrs-Ordnung (StVO 2013) with Anlagen 1-4
+- Straßenverkehrsgesetz (StVG), including §§ 2a, 4, 24a, 24c, 29
+- Fahrerlaubnis-Verordnung (FeV), including Anlagen 7, 9 and 12
+- Bußgeldkatalog-Verordnung (BKatV)
+- Straßenverkehrs-Zulassungs-Ordnung (StVZO) §§ 29, 31, 31b, 35h, 36, 53a, 57
+- Strafgesetzbuch (StGB) §§ 44, 69, 142, 315c, 316, 323c
+- Fahrschüler-Ausbildungsordnung (FahrschAusbO) and Elektrokleinstfahrzeuge-Verordnung (eKFV)

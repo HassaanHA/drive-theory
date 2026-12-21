@@ -32,6 +32,8 @@ interface UiStrings {
     val practiceByTopicBody: String
     val mockExam: String
     fun mockExamBody(questions: Int, minutes: Int, passMark: Int): String
+    /** The mock-test card for a test scored in error points (Germany). */
+    fun mockExamBodyPoints(questions: Int, maxErrorPoints: Int): String
     val myMistakes: String
     fun myMistakesBody(count: Int): String
     val quickPractice: String
@@ -47,6 +49,8 @@ interface UiStrings {
     fun topicProgress(correct: Int, total: Int): String
 
     fun questionOf(index: Int, total: Int): String
+    /** What a question is worth, shown in a test scored in error points. */
+    fun questionPoints(points: Int): String
     val next: String
     val finish: String
     val check: String
@@ -67,6 +71,7 @@ interface UiStrings {
 
     val examIntroTitle: String
     fun examIntroBody(questions: Int, minutes: Int, passMark: Int): String
+    fun examIntroBodyPoints(questions: Int, minutes: Int, maxErrorPoints: Int): String
     val startExam: String
     fun timeLeft(time: String): String
     val previous: String
@@ -77,6 +82,7 @@ interface UiStrings {
     val passed: String
     val failed: String
     fun examScore(score: Int, total: Int, passMark: Int): String
+    fun examErrorPoints(errorPoints: Int, maxErrorPoints: Int): String
     val reviewMistakes: String
     val yourAnswer: String
     val rightAnswer: String
@@ -120,6 +126,25 @@ interface UiStrings {
     fun formatDate(date: LocalDate): String
     val widgetPickCountry: String
     val widgetSetTestDate: String
+
+    // Drive along: a drawn drive that stops and asks questions.
+    val drives: String
+    val drivesBody: String
+    val drivesIntro: String
+    fun driveMeta(minutes: Int, stops: Int): String
+    fun driveRight(right: Int, total: Int): String
+    val driveWatch: String
+    fun driveStop(index: Int, total: Int): String
+    val driveWhatNow: String
+    val driveOn: String
+    val driveDone: String
+    fun driveScore(right: Int, total: Int): String
+    val driveAgain: String
+    val play: String
+    val pause: String
+    val restart: String
+    val noDrives: String
+    val driveScene: String
 }
 
 val LocalStrings = staticCompositionLocalOf<UiStrings> { EnStrings }
@@ -128,5 +153,6 @@ fun stringsFor(language: String): UiStrings = when (language) {
     "sv" -> SvStrings
     "da" -> DaStrings
     "fi" -> FiStrings
+    "de" -> DeStrings
     else -> EnStrings
 }

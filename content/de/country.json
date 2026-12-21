@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "languages": [
+    "de",
+    "en"
+  ],
+  "exam": {
+    "questions": 30,
+    "minutes": 45,
+    "passMark": 0,
+    "maxSignQuestions": 6,
+    "maxErrorPoints": 10
+  },
+  "categories": [
+    {
+      "key": "signs",
+      "points": 3,
+      "name": {
+        "de": "Verkehrszeichen",
+        "en": "Road signs"
+      }
+    },
+    {
+      "key": "right_of_way",
+      "points": 5,
+      "name": {
+        "de": "Vorfahrt, Vorrang und Kreuzungen",
+        "en": "Right of way and junctions"
+      }
+    },
+    {
+      "key": "vulnerable",
+      "points": 4,
+      "name": {
+        "de": "Fußgänger, Radfahrer und Kinder",
+        "en": "Pedestrians, cyclists and children"
+      }
+    },
+    {
+      "key": "speed",
+      "points": 4,
+      "name": {
+        "de": "Geschwindigkeit, Abstand und Anhalteweg",
+        "en": "Speed, distance and stopping"
+      }
+    },
+    {
+      "key": "placement",
+      "points": 4,
+      "name": {
+        "de": "Fahrstreifen, Abbiegen und Überholen",
+        "en": "Lanes, turning and overtaking"
+      }
+    },
+    {
+      "key": "parking",
+      "points": 3,
+      "name": {
+        "de": "Halten und Parken",
+        "en": "Stopping and parking"
+      }
+    },
+    {
+      "key": "motorway",
+      "points": 4,
+      "name": {
+        "de": "Autobahn und Kraftfahrstraße",
+        "en": "Motorways and expressways"
+      }
+    },
+    {
+      "key": "lights",
+      "points": 3,
+      "name": {
+        "de": "Beleuchtung, Zeichen und Hupe",
+        "en": "Lights, signalling and the horn"
+      }
+    },
+    {
+      "key": "rail",
+      "points": 5,
+      "name": {
+        "de": "Bahnübergänge und Straßenbahnen",
+        "en": "Level crossings and trams"
+      }
+    },
+    {
+      "key": "alcohol",
+      "points": 4,
+      "name": {
+        "de": "Alkohol, Drogen und Müdigkeit",
+        "en": "Alcohol, drugs and fatigue"
+      }
+    },
+    {
+      "key": "vehicle",
+      "points": 3,
+      "name": {
+        "de": "Fahrzeugtechnik, Ladung und Anhänger",
+        "en": "The vehicle, load and trailers"
+      }
+    },
+    {
+      "key": "safety",
+      "points": 3,
+      "name": {
+        "de": "Gurt, Kinder und Ablenkung",
+        "en": "Seat belts, children and distraction"
+      }
+    },
+    {
+      "key": "winter",
+      "points": 4,
+      "name": {
+        "de": "Wetter, Dunkelheit und Wild",
+        "en": "Weather, darkness and wild animals"
+      }
+    },
+    {
+      "key": "hazard",
+      "points": 4,
+      "name": {
+        "de": "Gefahrenlehre",
+        "en": "Hazard awareness"
+      }
+    },
+    {
+      "key": "environment",
+      "points": 2,
+      "name": {
+        "de": "Umweltschutz und sparsames Fahren",
+        "en": "Environment and economical driving"
+      }
+    },
+    {
+      "key": "licence",
+      "points": 3,
+      "name": {
+        "de": "Führerschein, Probezeit und Punkte",
+        "en": "Licence, probation and points"
+      }
+    },
+    {
+      "key": "accidents",
+      "points": 4,
+      "name": {
+        "de": "Unfall, Panne und Erste Hilfe",
+        "en": "Accidents, breakdowns and first aid"
+      }
+    },
+    {
+      "key": "markings",
+      "points": 3,
+      "name": {
+        "de": "Markierungen und Verkehrseinrichtungen",
+        "en": "Road markings and traffic devices"
+      }
+    }
+  ]
+}

@@ -14,8 +14,9 @@ object DaStrings : UiStrings {
         Country.SE -> "Sverige"
         Country.DK -> "Danmark"
         Country.FI -> "Finland"
+        Country.DE -> "Tyskland"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Svensk", da = "Dansk", fi = "Finsk", en = "Engelsk")
+    override fun languageName(code: String) = languageNameIn(code, sv = "Svensk", da = "Dansk", fi = "Finsk", de = "Tysk", en = "Engelsk")
     override val language = "Sprog"
     override val country = "Land"
 
@@ -33,6 +34,8 @@ object DaStrings : UiStrings {
     override val mockExam = "Prøveeksamen"
     override fun mockExamBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions spørgsmål · $minutes min · bestået med $passMark"
+    override fun mockExamBodyPoints(questions: Int, maxErrorPoints: Int) =
+        "$questions spørgsmål · højst $maxErrorPoints fejlpoint"
     override val myMistakes = "Mine fejl"
     override fun myMistakesBody(count: Int) = if (count == 0) "Intet at gennemgå – flot!" else "$count at prøve igen"
     override val quickPractice = "Hurtig øvelse"
@@ -48,6 +51,7 @@ object DaStrings : UiStrings {
     override fun topicProgress(correct: Int, total: Int) = "$correct / $total rigtige"
 
     override fun questionOf(index: Int, total: Int) = "Spørgsmål $index af $total"
+    override fun questionPoints(points: Int) = "$points point"
     override val next = "Næste"
     override val finish = "Færdig"
     override val check = "Tjek"
@@ -70,6 +74,10 @@ object DaStrings : UiStrings {
     override fun examIntroBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions spørgsmål på $minutes minutter, som den rigtige prøve. Du skal have $passMark rigtige for at bestå. " +
             "Du får svarene til sidst."
+    override fun examIntroBodyPoints(questions: Int, minutes: Int, maxErrorPoints: Int) =
+        "$questions spørgsmål, som i den rigtige prøve. Hvert spørgsmål er værd 2 til 5 point. Du består med højst " +
+            "$maxErrorPoints fejlpoint, men ikke med to forkerte 5-point-spørgsmål. Den rigtige prøve har ingen fast tidsgrænse; " +
+            "her kører uret i $minutes minutter. Svarene får du til sidst."
     override val startExam = "Start prøven"
     override fun timeLeft(time: String) = "$time tilbage"
     override val previous = "Forrige"
@@ -85,6 +93,8 @@ object DaStrings : UiStrings {
     override val passed = "Bestået!"
     override val failed = "Ikke bestået denne gang"
     override fun examScore(score: Int, total: Int, passMark: Int) = "$score af $total rigtige (grænse $passMark)"
+    override fun examErrorPoints(errorPoints: Int, maxErrorPoints: Int) =
+        "$errorPoints fejlpoint (tilladt: højst $maxErrorPoints og ikke to forkerte 5-point-spørgsmål)"
     override val reviewMistakes = "Gennemgå dine fejl"
     override val yourAnswer = "Dit svar"
     override val rightAnswer = "Rigtigt svar"
@@ -136,4 +146,22 @@ object DaStrings : UiStrings {
     override fun formatDate(date: LocalDate) = "${date.day}. ${listOf("januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december")[date.month.ordinal]} ${date.year}"
     override val widgetPickCountry = "Åbn appen og vælg dit land"
     override val widgetSetTestDate = "Tilføj din prøvedato under Indstillinger"
+
+    override val drives = "Kør med"
+    override val drivesBody = "Se en køretur og svar ved hvert stop"
+    override val drivesIntro = "Sæt dig bag rattet. Turen stopper, når der sker noget på vejen – svar, og kør så videre."
+    override fun driveMeta(minutes: Int, stops: Int) = "Ca. $minutes min · $stops stop"
+    override fun driveRight(right: Int, total: Int) = "$right af $total spørgsmål rigtige"
+    override val driveWatch = "Hold øje med vejen. Turen stopper, når der sker noget."
+    override fun driveStop(index: Int, total: Int) = "Stop $index af $total"
+    override val driveWhatNow = "Hvad nu?"
+    override val driveOn = "Kør videre"
+    override val driveDone = "Du er fremme"
+    override fun driveScore(right: Int, total: Int) = "$right af $total rigtige på turen"
+    override val driveAgain = "Kør igen"
+    override val play = "Afspil"
+    override val pause = "Pause"
+    override val restart = "Start forfra"
+    override val noDrives = "Der er endnu ingen køreture for dette land."
+    override val driveScene = "Vejen foran dig"
 }

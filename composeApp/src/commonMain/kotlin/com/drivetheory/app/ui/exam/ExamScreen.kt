@@ -213,7 +213,8 @@ private fun ExamIntro(state: ExamUiState, onStart: () -> Unit) {
         Text(strings.examIntroTitle, style = MaterialTheme.typography.headlineMedium, modifier = Modifier.staggeredEntrance(0))
         VSpace(12.dp)
         Text(
-            text = strings.examIntroBody(state.questions.size, rules.minutes, rules.passMark),
+            text = rules.maxErrorPoints?.let { strings.examIntroBodyPoints(state.questions.size, rules.minutes, it) }
+                ?: strings.examIntroBody(state.questions.size, rules.minutes, rules.passMark),
             style = MaterialTheme.typography.bodyLarge,
             textAlign = TextAlign.Center,
             modifier = Modifier.staggeredEntrance(1),
@@ -260,6 +261,15 @@ private fun ExamRunning(state: ExamUiState, viewModel: ExamViewModel, onSubmitRe
             modifier = Modifier.weight(1f),
         ) { shown ->
             Column(modifier = Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp)) {
+                // A test scored in error points shows what each question is worth, as the real one does.
+                shown.points?.let { points ->
+                    Text(
+                        text = strings.questionPoints(points),
+                        style = MaterialTheme.typography.labelLarge,
+                        color = MaterialTheme.colorScheme.primary,
+                    )
+                    VSpace(8.dp)
+                }
                 QuestionCard(
                     question = shown,
                     language = strings.languageCode,
@@ -451,7 +461,8 @@ private fun ResultHeader(outcome: ExamOutcome, timeUp: Boolean) {
         }
         VSpace(6.dp)
         Text(
-            text = strings.examScore(outcome.score, outcome.total, outcome.passMark),
+            text = outcome.errorPoints?.let { strings.examErrorPoints(it, outcome.maxErrorPoints ?: 0) }
+                ?: strings.examScore(outcome.score, outcome.total, outcome.passMark),
             style = MaterialTheme.typography.bodyLarge,
             color = MaterialTheme.colorScheme.onSurfaceVariant,
         )

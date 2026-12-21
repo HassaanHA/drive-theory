@@ -12,6 +12,7 @@ data class BankDto(
     val categories: List<CategoryDto>,
     val guide: List<GuideStepDto> = emptyList(),
     val questions: List<QuestionDto>,
+    val drives: List<DriveDto> = emptyList(),
 )
 
 @Serializable
@@ -20,6 +21,7 @@ data class ExamDto(
     val minutes: Int,
     val passMark: Int,
     val maxSignQuestions: Int = 0,
+    val maxErrorPoints: Int? = null,
 )
 
 @Serializable
@@ -45,6 +47,7 @@ data class QuestionDto(
     val correct: List<Int>,
     val explanation: Map<String, String>,
     val source: String,
+    val points: Int? = null,
 )
 
 @Serializable

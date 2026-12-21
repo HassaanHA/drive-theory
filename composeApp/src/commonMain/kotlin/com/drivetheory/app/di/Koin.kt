@@ -11,6 +11,7 @@ import com.drivetheory.app.domain.repository.SettingsRepository
 import com.drivetheory.app.domain.usecase.bank.GetBankUseCase
 import com.drivetheory.app.domain.usecase.bank.GetGuideUseCase
 import com.drivetheory.app.domain.usecase.bank.GetSignsUseCase
+import com.drivetheory.app.domain.usecase.drive.GetDrivesUseCase
 import com.drivetheory.app.domain.usecase.exam.BuildMockExamUseCase
 import com.drivetheory.app.domain.usecase.exam.GradeExamUseCase
 import com.drivetheory.app.domain.usecase.exam.SaveExamResultUseCase
@@ -25,6 +26,8 @@ import com.drivetheory.app.domain.usecase.settings.SetTestDateUseCase
 import com.drivetheory.app.domain.usecase.settings.SetThemeUseCase
 import com.drivetheory.app.domain.usecase.progress.GetTodayUseCase
 import com.drivetheory.app.domain.usecase.progress.ObserveStudySummaryUseCase
+import com.drivetheory.app.ui.drive.DriveViewModel
+import com.drivetheory.app.ui.drive.DrivesViewModel
 import com.drivetheory.app.ui.exam.ExamViewModel
 import com.drivetheory.app.ui.guide.GuideViewModel
 import com.drivetheory.app.ui.home.HomeViewModel
@@ -69,6 +72,7 @@ val appModule = module {
     factory { SaveExamResultUseCase(get()) }
     factory { ObserveProgressOverviewUseCase(get(), get()) }
     factory { ResetProgressUseCase(get()) }
+    factory { GetDrivesUseCase(get()) }
 
     // ViewModels
     viewModel { RootViewModel(get(), get(), get()) }
@@ -77,5 +81,7 @@ val appModule = module {
     viewModel { ExamViewModel(get(), get(), get(), get()) }
     viewModel { SignsViewModel(get(), get()) }
     viewModel { GuideViewModel(get(), get()) }
+    viewModel { DrivesViewModel(get(), get(), get()) }
+    viewModel { (id: String) -> DriveViewModel(id, get(), get(), get()) }
     viewModel { SettingsViewModel(get(), get(), get(), get(), get(), get(), get()) }
 }

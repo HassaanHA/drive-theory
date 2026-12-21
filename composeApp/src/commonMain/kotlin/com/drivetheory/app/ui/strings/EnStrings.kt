@@ -14,8 +14,9 @@ object EnStrings : UiStrings {
         Country.SE -> "Sweden"
         Country.DK -> "Denmark"
         Country.FI -> "Finland"
+        Country.DE -> "Germany"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Swedish", da = "Danish", fi = "Finnish", en = "English")
+    override fun languageName(code: String) = languageNameIn(code, sv = "Swedish", da = "Danish", fi = "Finnish", de = "German", en = "English")
     override val language = "Language"
     override val country = "Country"
 
@@ -33,6 +34,8 @@ object EnStrings : UiStrings {
     override val mockExam = "Mock test"
     override fun mockExamBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions questions · $minutes min · pass with $passMark"
+    override fun mockExamBodyPoints(questions: Int, maxErrorPoints: Int) =
+        "$questions questions · at most $maxErrorPoints error points"
     override val myMistakes = "My mistakes"
     override fun myMistakesBody(count: Int) = if (count == 0) "Nothing to review – nice!" else "$count to try again"
     override val quickPractice = "Quick practice"
@@ -48,6 +51,7 @@ object EnStrings : UiStrings {
     override fun topicProgress(correct: Int, total: Int) = "$correct / $total correct"
 
     override fun questionOf(index: Int, total: Int) = "Question $index of $total"
+    override fun questionPoints(points: Int) = "$points points"
     override val next = "Next"
     override val finish = "Finish"
     override val check = "Check"
@@ -70,6 +74,10 @@ object EnStrings : UiStrings {
     override fun examIntroBody(questions: Int, minutes: Int, passMark: Int) =
         "$questions questions in $minutes minutes, like the real test. You need $passMark correct to pass. " +
             "You get the answers at the end."
+    override fun examIntroBodyPoints(questions: Int, minutes: Int, maxErrorPoints: Int) =
+        "$questions questions, like the real test. Each question is worth 2 to 5 points. You pass with at most " +
+            "$maxErrorPoints error points, but not with two wrong 5-point questions. The real test has no fixed time limit; " +
+            "here the clock runs for $minutes minutes. You get the answers at the end."
     override val startExam = "Start test"
     override fun timeLeft(time: String) = "$time left"
     override val previous = "Previous"
@@ -85,6 +93,8 @@ object EnStrings : UiStrings {
     override val passed = "Passed!"
     override val failed = "Not passed this time"
     override fun examScore(score: Int, total: Int, passMark: Int) = "$score of $total correct (pass mark $passMark)"
+    override fun examErrorPoints(errorPoints: Int, maxErrorPoints: Int) =
+        "$errorPoints error points (allowed: at most $maxErrorPoints, and no two wrong 5-point questions)"
     override val reviewMistakes = "Review your mistakes"
     override val yourAnswer = "Your answer"
     override val rightAnswer = "Right answer"
@@ -136,11 +146,30 @@ object EnStrings : UiStrings {
     override fun formatDate(date: LocalDate) = "${date.day} ${listOf("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")[date.month.ordinal]} ${date.year}"
     override val widgetPickCountry = "Open the app and pick your country"
     override val widgetSetTestDate = "Add your test date in Settings"
+
+    override val drives = "Drive along"
+    override val drivesBody = "Watch a drive and answer at every stop"
+    override val drivesIntro = "Sit in the driver's seat. The drive stops when something happens on the road – answer, then drive on."
+    override fun driveMeta(minutes: Int, stops: Int) = "About $minutes min · ${if (stops == 1) "1 stop" else "$stops stops"}"
+    override fun driveRight(right: Int, total: Int) = "$right of $total questions right"
+    override val driveWatch = "Watch the road. The drive stops when something happens."
+    override fun driveStop(index: Int, total: Int) = "Stop $index of $total"
+    override val driveWhatNow = "What now?"
+    override val driveOn = "Drive on"
+    override val driveDone = "You've arrived"
+    override fun driveScore(right: Int, total: Int) = "$right of $total right on this drive"
+    override val driveAgain = "Drive again"
+    override val play = "Play"
+    override val pause = "Pause"
+    override val restart = "Start again"
+    override val noDrives = "There are no drives for this country yet."
+    override val driveScene = "The road ahead"
 }
 
-internal fun languageNameIn(code: String, sv: String, da: String, fi: String, en: String) = when (code) {
+internal fun languageNameIn(code: String, sv: String, da: String, fi: String, de: String, en: String) = when (code) {
     "sv" -> sv
     "da" -> da
     "fi" -> fi
+    "de" -> de
     else -> en
 }

@@ -129,7 +129,15 @@ class BundledBankContentTest {
             assertNoProblems("${country.code} empty categories", empty)
             with(bank.exam) {
                 assertTrue(questions > 0 && minutes > 0, "${country.code}: exam format")
-                assertTrue(passMark in 1..questions, "${country.code}: pass mark $passMark of $questions")
+                // A test scored in error points (Germany) has no pass mark: the error-point limit decides instead.
+                val limit = maxErrorPoints
+                if (limit == null) {
+                    assertTrue(passMark in 1..questions, "${country.code}: pass mark $passMark of $questions")
+                } else {
+                    assertTrue(limit in 0 until questions * 5, "${country.code}: error-point limit $limit")
+                    val unscored = bank.questions.filter { it.points == null }.map { it.id }
+                    assertNoProblems("${country.code} questions without error points", unscored)
+                }
                 assertTrue(maxSignQuestions in 0..questions, "${country.code}: sign cap $maxSignQuestions")
             }
         }

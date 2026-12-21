@@ -52,6 +52,9 @@ data class ExamOutcome(
     val passMark: Int,
     val passed: Boolean,
     val wrongQuestionIds: List<String>,
+    /** In a test scored in error points: the points lost and the most that may be lost. Null otherwise. */
+    val errorPoints: Int? = null,
+    val maxErrorPoints: Int? = null,
 )
 
 data class AppSettings(

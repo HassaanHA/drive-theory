@@ -26,6 +26,7 @@ object DaStrings : UiStrings {
         else -> code.uppercase()
     }
     override val comingSoon = "Kommer snart"
+    override val yourCountry = "Dit land"
     override fun languageName(code: String) = languageNameIn(code, sv = "Svensk", da = "Dansk", fi = "Finsk", de = "Tysk", nb = "Norsk", fr = "Fransk", en = "Engelsk")
     override val language = "Sprog"
     override val country = "Land"

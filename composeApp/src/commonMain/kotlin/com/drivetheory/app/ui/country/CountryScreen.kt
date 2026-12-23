@@ -12,6 +12,7 @@ import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -28,6 +29,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.KeyboardArrowRight
+import androidx.compose.material.icons.rounded.Place
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -78,6 +80,8 @@ fun flagOf(country: Country): String = when (country) {
 fun CountryScreen(onCountry: (Country) -> Unit) {
     val strings = LocalStrings.current
     var picked by remember { mutableStateOf<Country?>(null) }
+    val phoneCodes = rememberPhoneCountryCodes()
+    val phoneCountry = remember(phoneCodes) { orderedForPhone(phoneCodes).first().code.takeIf { it in phoneCodes } }
     val latestOnCountry by rememberUpdatedState(onCountry)
     val headerExit by animateFloatAsState(
         targetValue = if (picked != null) 1f else 0f,
@@ -121,16 +125,18 @@ fun CountryScreen(onCountry: (Country) -> Unit) {
                         )
                     }
                     VSpace(28.dp)
-                    Country.entries.forEachIndexed { index, country ->
-                        CountryCard(
-                            country = country,
-                            index = index,
-                            picked = picked,
-                            onClick = { if (picked == null) picked = country },
-                        )
-                    }
-                    UpcomingCountries.forEachIndexed { i, upcoming ->
-                        UpcomingCard(upcoming, index = Country.entries.size + i, shatter = picked != null)
+                    orderedForPhone(phoneCodes).forEachIndexed { index, entry ->
+                        val yours = entry.code == phoneCountry
+                        when (entry) {
+                            is Entry.Available -> CountryCard(
+                                country = entry.country,
+                                index = index,
+                                yours = yours,
+                                picked = picked,
+                                onClick = { if (picked == null) picked = entry.country },
+                            )
+                            is Entry.Soon -> UpcomingCard(entry.upcoming, index = index, yours = yours, shatter = picked != null)
+                        }
                     }
                 }
             }
@@ -148,26 +154,60 @@ private val UpcomingCountries = listOf(
     Upcoming("it", "🇮🇹"),
 )
 
+/** One card on the first screen: a country in the app, or one coming soon. */
+private sealed interface Entry {
+    val code: String
+    data class Available(val country: Country) : Entry { override val code get() = country.code }
+    data class Soon(val upcoming: Upcoming) : Entry { override val code get() = upcoming.code }
+}
+
+/**
+ * The countries in the app, then the ones coming soon; the first of [phoneCodes] that is on the list (the country the
+ * phone points to) moves to the top. Country codes in the app are ISO codes, so they compare directly.
+ */
+private fun orderedForPhone(phoneCodes: List<String>): List<Entry> {
+    val all = Country.entries.map { Entry.Available(it) } + UpcomingCountries.map { Entry.Soon(it) }
+    val yours = phoneCodes.firstNotNullOfOrNull { code -> all.firstOrNull { it.code == code } } ?: return all
+    return listOf(yours) + (all - yours)
+}
+
+/** "📍 Your country", over the card of the country the phone points to. */
 @Composable
-private fun CountryCard(country: Country, index: Int, picked: Country?, onClick: () -> Unit) {
+private fun YourCountryLabel() {
+    Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.padding(start = 16.dp, top = 12.dp, end = 16.dp)) {
+        Icon(Icons.Rounded.Place, contentDescription = null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(16.dp))
+        Text(
+            text = LocalStrings.current.yourCountry,
+            style = MaterialTheme.typography.labelLarge,
+            color = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.padding(start = 4.dp),
+        )
+    }
+}
+
+@Composable
+private fun CountryCard(country: Country, index: Int, yours: Boolean, picked: Country?, onClick: () -> Unit) {
     val strings = LocalStrings.current
     val scheme = MaterialTheme.colorScheme
-    ShardCard(index = index, chosen = picked == country, shatter = picked != null && picked != country, onClick = onClick) {
-        Row(modifier = Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
-            Surface(shape = CircleShape, color = scheme.primaryContainer, modifier = Modifier.size(60.dp)) {
-                Box(contentAlignment = Alignment.Center) { Text(flagOf(country), fontSize = 34.sp) }
-            }
-            Column(modifier = Modifier.padding(start = 16.dp).weight(1f)) {
-                Text(strings.countryName(country), style = MaterialTheme.typography.titleLarge)
-                Text(
-                    text = country.languages.joinToString(" · ") { strings.languageName(it) },
-                    style = MaterialTheme.typography.bodyMedium,
-                    color = scheme.onSurfaceVariant,
-                )
-            }
-            Surface(shape = CircleShape, color = scheme.primary.copy(alpha = 0.12f), modifier = Modifier.size(36.dp)) {
-                Box(contentAlignment = Alignment.Center) {
-                    Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, contentDescription = null, tint = scheme.primary)
+    ShardCard(index = index, chosen = picked == country, shatter = picked != null && picked != country, highlight = yours, onClick = onClick) {
+        Column {
+            if (yours) YourCountryLabel()
+            Row(modifier = Modifier.padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
+                Surface(shape = CircleShape, color = scheme.primaryContainer, modifier = Modifier.size(60.dp)) {
+                    Box(contentAlignment = Alignment.Center) { Text(flagOf(country), fontSize = 34.sp) }
+                }
+                Column(modifier = Modifier.padding(start = 16.dp).weight(1f)) {
+                    Text(strings.countryName(country), style = MaterialTheme.typography.titleLarge)
+                    Text(
+                        text = country.languages.joinToString(" · ") { strings.languageName(it) },
+                        style = MaterialTheme.typography.bodyMedium,
+                        color = scheme.onSurfaceVariant,
+                    )
+                }
+                Surface(shape = CircleShape, color = scheme.primary.copy(alpha = 0.12f), modifier = Modifier.size(36.dp)) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(Icons.AutoMirrored.Rounded.KeyboardArrowRight, contentDescription = null, tint = scheme.primary)
+                    }
                 }
             }
         }
@@ -175,30 +215,33 @@ private fun CountryCard(country: Country, index: Int, picked: Country?, onClick:
 }
 
 @Composable
-private fun UpcomingCard(upcoming: Upcoming, index: Int, shatter: Boolean) {
+private fun UpcomingCard(upcoming: Upcoming, index: Int, yours: Boolean, shatter: Boolean) {
     val strings = LocalStrings.current
     val scheme = MaterialTheme.colorScheme
-    ShardCard(index = index, chosen = false, shatter = shatter, onClick = null) {
-        Row(
-            modifier = Modifier.padding(16.dp).graphicsLayer { alpha = 0.5f },
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Surface(shape = CircleShape, color = scheme.surfaceContainerHighest, modifier = Modifier.size(60.dp)) {
-                Box(contentAlignment = Alignment.Center) { Text(upcoming.flag, fontSize = 34.sp) }
-            }
-            Text(
-                text = strings.upcomingCountryName(upcoming.code),
-                style = MaterialTheme.typography.titleLarge,
-                color = scheme.onSurfaceVariant,
-                modifier = Modifier.padding(start = 16.dp).weight(1f),
-            )
-            Surface(shape = CircleShape, color = scheme.tertiaryContainer) {
+    ShardCard(index = index, chosen = false, shatter = shatter, highlight = yours, onClick = null) {
+        Column {
+            if (yours) YourCountryLabel()
+            Row(
+                modifier = Modifier.padding(16.dp).graphicsLayer { alpha = 0.5f },
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Surface(shape = CircleShape, color = scheme.surfaceContainerHighest, modifier = Modifier.size(60.dp)) {
+                    Box(contentAlignment = Alignment.Center) { Text(upcoming.flag, fontSize = 34.sp) }
+                }
                 Text(
-                    text = strings.comingSoon,
-                    style = MaterialTheme.typography.labelMedium,
-                    color = scheme.onTertiaryContainer,
-                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    text = strings.upcomingCountryName(upcoming.code),
+                    style = MaterialTheme.typography.titleLarge,
+                    color = scheme.onSurfaceVariant,
+                    modifier = Modifier.padding(start = 16.dp).weight(1f),
                 )
+                Surface(shape = CircleShape, color = scheme.tertiaryContainer) {
+                    Text(
+                        text = strings.comingSoon,
+                        style = MaterialTheme.typography.labelMedium,
+                        color = scheme.onTertiaryContainer,
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp),
+                    )
+                }
             }
         }
     }
@@ -207,10 +250,17 @@ private fun UpcomingCard(upcoming: Upcoming, index: Int, shatter: Boolean) {
 /**
  * A card that assembles in from a scattered spot (its own direction and tilt per [index]) and, when another
  * country is picked, shatters away: it flies off, spins and fades. The [chosen] card pops instead.
- * Without [onClick] the card is not tappable.
+ * Without [onClick] the card is not tappable. [highlight] outlines it (the country the phone points to).
  */
 @Composable
-private fun ShardCard(index: Int, chosen: Boolean, shatter: Boolean, onClick: (() -> Unit)?, content: @Composable () -> Unit) {
+private fun ShardCard(
+    index: Int,
+    chosen: Boolean,
+    shatter: Boolean,
+    highlight: Boolean,
+    onClick: (() -> Unit)?,
+    content: @Composable () -> Unit,
+) {
     val scheme = MaterialTheme.colorScheme
     val angle = remember(index) { index * 2.4f + 0.7f }
     val tilt = if (index % 2 == 0) 26f else -22f
@@ -246,6 +296,7 @@ private fun ShardCard(index: Int, chosen: Boolean, shatter: Boolean, onClick: ((
             scaleY = scale
             alpha = fade.value * (1f - o)
         }
+        .then(if (highlight) Modifier.border(2.dp, scheme.primary, MaterialTheme.shapes.extraLarge) else Modifier)
     if (onClick != null) {
         PressableSurface(onClick = onClick, color = scheme.surfaceContainer, shape = MaterialTheme.shapes.extraLarge, modifier = motion) { content() }
     } else {

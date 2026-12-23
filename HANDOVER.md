@@ -220,6 +220,7 @@ KMP app (Android + iOS, Compose Multiplatform) for practising the category B the
      - Every top bar shows a colour-changing car driving across it (`ui/common/DrivingCarTitle.kt`); the screen title is its screen-reader label.
      - Settings redesigned in `ui/settings/SettingsComponents.kt`: header, section cards, country tiles, a sliding language selector, theme tiles, a test-date card and a reset card.
      - First screen (country picker): it scrolls; cards fly in one by one and shatter when one is picked; Poland, the Netherlands, Spain and Italy show as faded "coming soon" cards (`UpcomingCountries` in `CountryScreen.kt`, names via `upcomingCountryName`, label `comingSoon`).
+     - The first screen puts the country the phone points to on top, with "📍 Your country" and an outline (`rememberPhoneCountryCodes()` in `ui/country/PhoneCountry*.kt`). Android reads the SIM's country, then the network's, then the region setting; iOS reads the region setting. There's no location permission and nothing is chosen for the user. A phone from a coming-soon country (Poland, the Netherlands, Spain, Italy) gets that card on top.
      - Fonts: Baloo 2 for headings and Nunito for the rest (`ui/theme/Theme.kt`), static weights cut to Latin (Nordic, German, French and Polish letters) in `composeResources/font/`, SIL OFL licences in `composeResources/files/licenses/`.
 
 ## Open before any store release

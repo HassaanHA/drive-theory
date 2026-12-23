@@ -20,6 +20,8 @@ interface UiStrings {
     /** A country that is not in the app yet, shown as "coming soon" on the first screen; by code: pl, nl, es, it. */
     fun upcomingCountryName(code: String): String
     val comingSoon: String
+    /** Over the card of the country the phone points to (from its SIM or region setting). */
+    val yourCountry: String
     fun languageName(code: String): String
     val language: String
     val country: String

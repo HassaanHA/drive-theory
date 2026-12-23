@@ -1,0 +1,153 @@
+# French road signs used in the question bank.
+# Source of names and meanings: Arrêté du 24 novembre 1967 relatif à la signalisation des routes et autoroutes and the
+# Instruction interministérielle sur la signalisation routière (IISR), parts 2-5 and 8, as published in December 2026
+# (official texts, free to reuse). The questions are written from these texts, never copied from an ETG question bank.
+# Images: Wikimedia Commons; most French sign drawings there are CC BY-SA, used under that licence with the author named
+# (see IMAGE_CREDITS.md). Column 2 is the full Commons file name.
+# A variant that shows a number keeps it in the code (B14-50 = speed limit 50 km/h).
+# code	commons file	name_fr	name_en	meaning_fr	meaning_en
+A1a	France road sign A1a.svg	Virage à droite	Bend to the right	Annonce un virage dangereux à droite : ralentir avant le virage.	Warns of a dangerous bend to the right: slow down before it.
+A1b	France road sign A1b.svg	Virage à gauche	Bend to the left	Annonce un virage dangereux à gauche : ralentir avant le virage.	Warns of a dangerous bend to the left: slow down before it.
+A1c	France road sign A1c.svg	Succession de virages, le premier à droite	Series of bends, the first to the right	Annonce deux ou trois virages dont le premier est à droite.	Warns of two or three bends, the first one to the right.
+A1d	France road sign A1d.svg	Succession de virages, le premier à gauche	Series of bends, the first to the left	Annonce deux ou trois virages dont le premier est à gauche.	Warns of two or three bends, the first one to the left.
+A2a	France road sign A2a.svg	Cassis ou dos-d'âne	Dip or hump in the road	Annonce un cassis ou un dos-d'âne qui peut secouer le véhicule.	Warns of a dip or a hump that can jolt the vehicle.
+A2b	France road sign A2b.svg	Ralentisseur de type dos-d'âne	Speed hump	Annonce un ralentisseur : franchissez-le lentement.	Warns of a speed hump: cross it slowly.
+A3	France road sign A3.svg	Chaussée rétrécie	Road narrows	La chaussée devient plus étroite des deux côtés.	The carriageway becomes narrower on both sides.
+A3a	France road sign A3a.svg	Chaussée rétrécie par la droite	Road narrows on the right	La chaussée se rétrécit du côté droit.	The carriageway narrows on the right-hand side.
+A3b	France road sign A3b.svg	Chaussée rétrécie par la gauche	Road narrows on the left	La chaussée se rétrécit du côté gauche.	The carriageway narrows on the left-hand side.
+A4	France road sign A4.svg	Chaussée particulièrement glissante	Slippery road	La chaussée peut être très glissante, par exemple mouillée ou boueuse.	The road may be very slippery, for example when wet or muddy.
+A6	France road sign A6.svg	Pont mobile	Movable bridge	Annonce un pont qui peut se lever ou tourner pour laisser passer les bateaux.	Warns of a bridge that can lift or swing to let boats through.
+A7	France road sign A7.svg	Passage à niveau avec barrières	Level crossing with barriers	Annonce un passage à niveau muni de barrières ou de demi-barrières.	Warns of a level crossing with full or half barriers.
+A8	France road sign A8.svg	Passage à niveau sans barrière	Level crossing without barriers	Annonce un passage à niveau sans barrière ni demi-barrière.	Warns of a level crossing with no barriers.
+A13a	France road sign A13a.svg	Endroit fréquenté par les enfants	Children	Annonce un lieu où des enfants peuvent traverser, comme une école ou un terrain de jeux.	Warns of a place where children may cross, such as a school or a playground.
+A13b	France road sign A13b.svg	Annonce de passage pour piétons	Pedestrian crossing ahead	Annonce un passage pour piétons.	Warns of a pedestrian crossing ahead.
+A14	France road sign A14.svg	Autres dangers	Other danger	Annonce un danger dont la nature peut être précisée sur un panonceau.	Warns of a danger, which a plate below may describe.
+A15a1	France road sign A15a1.svg	Passage d'animaux domestiques	Farm animals	Des animaux domestiques peuvent se trouver sur la route.	Farm animals may be on the road.
+A15b	France road sign A15b.svg	Passage d'animaux sauvages	Wild animals	Des animaux sauvages, comme des cerfs, peuvent traverser.	Wild animals such as deer may cross.
+A15c	France road sign A15c.svg	Passage de cavaliers	Horse riders	Des cavaliers peuvent se trouver sur la route ou la traverser.	Horse riders may be on or crossing the road.
+A16	France road sign A16.svg	Descente dangereuse	Steep descent	Annonce une forte descente ; le pourcentage indique la pente.	Warns of a steep descent; the percentage gives the gradient.
+A17	France road sign A17.svg	Annonce de feux tricolores	Traffic lights ahead	Annonce des feux tricolores que l'on ne voit pas encore assez tôt.	Warns of traffic lights you may not see early enough.
+A18	France road sign A18.svg	Circulation dans les deux sens	Two-way traffic	Après une section à sens unique, la circulation se fait de nouveau dans les deux sens.	After a one-way section, traffic runs in both directions again.
+A19	France road sign A19.svg	Risque de chute de pierres	Falling rocks	Des pierres peuvent tomber ou se trouver sur la chaussée.	Rocks may fall or lie on the road.
+A20	France road sign A20.svg	Débouché sur un quai ou une berge	Quayside or river bank	La route débouche sur un quai ou une berge : risque de tomber à l'eau.	The road leads onto a quay or a river bank: risk of going into the water.
+A21	France road sign A21.svg	Débouché de cyclistes	Cyclists entering	Des cyclistes peuvent arriver de droite ou de gauche.	Cyclists may come out from the right or the left.
+A23	France road sign A23.svg	Traversée d'une aire de danger aérien	Low-flying aircraft	Des avions peuvent passer à basse altitude au-dessus de la route.	Aircraft may fly low over the road.
+A24	France road sign A24.svg	Vent latéral	Side wind	Annonce un endroit où un fort vent latéral peut pousser le véhicule.	Warns of a place where a strong side wind can push the vehicle.
+AB1	France road sign AB1.svg	Intersection avec priorité à droite	Junction: give way to the right	À la prochaine intersection, cédez le passage aux véhicules venant de droite.	At the next junction, give way to vehicles coming from the right.
+AB2	France road sign AB2.svg	Intersection où vous êtes prioritaire	Junction where you have priority	À la prochaine intersection, les usagers des routes latérales doivent vous céder le passage.	At the next junction, traffic on the side roads must give way to you.
+AB3a	France road sign AB3a.svg	Cédez le passage	Give way	Cédez le passage aux usagers de la route que vous allez aborder ; arrêtez-vous si nécessaire.	Give way to traffic on the road you are entering; stop if necessary.
+AB3b	France road sign AB3b.svg	Annonce de cédez le passage	Give way ahead	Annonce un « cédez le passage » à la distance indiquée.	Warns of a give-way sign at the distance shown.
+AB4	France road sign AB4.svg	Arrêt à l'intersection (stop)	Stop	Arrêt obligatoire à la limite de la chaussée abordée, puis cédez le passage.	You must stop at the edge of the road you are entering, then give way.
+AB5	France road sign AB5.svg	Annonce de stop	Stop sign ahead	Annonce un panneau stop à la distance indiquée.	Warns of a stop sign at the distance shown.
+AB6	France road sign AB6.svg	Route prioritaire	Priority road	Vous êtes prioritaire aux intersections de cette route.	You have priority at the junctions along this road.
+AB7	France road sign AB7.svg	Fin de route prioritaire	End of priority road	Fin du caractère prioritaire de la route : les règles générales s'appliquent de nouveau.	The road is no longer a priority road: the general rules apply again.
+AB25	France road sign AB25.svg	Carrefour à sens giratoire	Roundabout ahead	Annonce un carrefour giratoire ; avec le cédez-le-passage à l'entrée, on cède aux véhicules déjà sur l'anneau.	Warns of a roundabout; with the give-way sign at the entry, you give way to vehicles already on the ring.
+B0	France road sign B0.svg	Circulation interdite à tout véhicule	No vehicles	Interdit à tout véhicule dans les deux sens.	No vehicles in either direction.
+B1	France road sign B1.svg	Sens interdit	No entry	Entrée interdite à tout véhicule dans ce sens.	No vehicle may enter in this direction.
+B2a	France road sign B2a.svg	Interdiction de tourner à gauche	No left turn	Interdit de tourner à gauche à la prochaine intersection.	No left turn at the next junction.
+B2b	France road sign B2b.svg	Interdiction de tourner à droite	No right turn	Interdit de tourner à droite à la prochaine intersection.	No right turn at the next junction.
+B2c	France road sign B2c.svg	Interdiction de faire demi-tour	No U-turn	Interdit de faire demi-tour jusqu'à la prochaine intersection incluse.	No U-turn up to and including the next junction.
+B3	France road sign B3.svg	Interdiction de dépasser	No overtaking	Interdit de dépasser les véhicules à moteur, sauf les deux-roues sans side-car.	No overtaking of motor vehicles, except two-wheelers without a sidecar.
+B3a	France road sign B3a.svg	Interdiction de dépasser pour les poids lourds	No overtaking for lorries	Interdit aux véhicules de marchandises de plus de 3,5 t de dépasser les véhicules à moteur, sauf les deux-roues.	Goods vehicles over 3.5 t may not overtake motor vehicles, except two-wheelers.
+B5c	France road sign B5c.svg	Arrêt au poste de péage	Stop at the toll	Arrêt obligatoire au poste de péage.	You must stop at the toll booth.
+B6a1	France road sign B6a1.svg	Stationnement interdit	No parking	Stationnement interdit ; l'arrêt reste permis.	No parking; stopping is still allowed.
+B6a2	France road sign B6a2.svg	Stationnement interdit du 1er au 15 du mois	No parking from the 1st to the 15th	Stationnement interdit de ce côté du 1er au 15 du mois.	No parking on this side from the 1st to the 15th of the month.
+B6a3	France road sign B6a3.svg	Stationnement interdit du 16 à la fin du mois	No parking from the 16th to the month's end	Stationnement interdit de ce côté du 16 à la fin du mois.	No parking on this side from the 16th to the end of the month.
+B6d	France road sign B6d.svg	Arrêt et stationnement interdits	No stopping or parking	Arrêt et stationnement interdits.	No stopping and no parking.
+B7a	France road sign B7a.svg	Accès interdit aux véhicules à moteur sauf cyclomoteurs	No motor vehicles except mopeds	Accès interdit aux véhicules à moteur, à l'exception des cyclomoteurs.	No motor vehicles, except mopeds.
+B7b	France road sign B7b.svg	Accès interdit à tous les véhicules à moteur	No motor vehicles	Accès interdit à tous les véhicules à moteur.	No motor vehicles at all.
+B8	France road sign B8.svg	Accès interdit aux véhicules de marchandises	No goods vehicles	Accès interdit aux véhicules affectés au transport de marchandises.	No vehicles carrying goods.
+B9a	France road sign B9a.svg	Accès interdit aux piétons	No pedestrians	Accès interdit aux piétons.	No pedestrians.
+B9b	France road sign B9b.svg	Accès interdit aux cycles	No cycles	Accès interdit aux cycles.	No cycles.
+B9c	France road sign B9c.svg	Accès interdit aux véhicules à traction animale	No horse-drawn vehicles	Accès interdit aux véhicules à traction animale.	No horse-drawn vehicles.
+B9d	France road sign B9d.svg	Accès interdit aux véhicules agricoles à moteur	No tractors	Accès interdit aux véhicules agricoles à moteur.	No motor agricultural vehicles.
+B9g	France road sign B9g.svg	Accès interdit aux cyclomoteurs	No mopeds	Accès interdit aux cyclomoteurs.	No mopeds.
+B9h	France road sign B9h.svg	Accès interdit aux motocyclettes	No motorcycles	Accès interdit aux motocyclettes et motocyclettes légères.	No motorcycles or light motorcycles.
+B9i	France road sign B9i.svg	Accès interdit aux véhicules tractant une caravane	No vehicles towing a caravan	Accès interdit aux véhicules tractant une caravane ou une remorque de plus de 250 kg.	No vehicles towing a caravan or a trailer over 250 kg.
+B10a	France road sign B10a.svg	Longueur limitée à 10 m	Length limit 10 m	Accès interdit aux véhicules ou ensembles de plus de 10 m de long.	No vehicles or combinations longer than 10 m.
+B11	France road sign B11.svg	Largeur limitée à 2,5 m	Width limit 2.5 m	Accès interdit aux véhicules de plus de 2,5 m de large, chargement compris.	No vehicles wider than 2.5 m, load included.
+B12	France road sign B12.svg	Hauteur limitée à 3,5 m	Height limit 3.5 m	Accès interdit aux véhicules de plus de 3,5 m de haut, chargement compris.	No vehicles higher than 3.5 m, load included.
+B13	France road sign B13.svg	Poids total limité à 5,5 t	Weight limit 5.5 t	Accès interdit aux véhicules dont le poids total autorisé en charge dépasse 5,5 t.	No vehicles with a maximum laden weight over 5.5 t.
+B13a	France road sign B13a.svg	Poids par essieu limité à 2 t	Axle weight limit 2 t	Accès interdit aux véhicules qui pèsent plus de 2 t sur un essieu.	No vehicles with more than 2 t on any one axle.
+B14-30	France road sign B14 (30).svg	Vitesse limitée à 30 km/h	Speed limit 30 km/h	Vitesse maximale autorisée : 30 km/h.	Maximum speed: 30 km/h.
+B14-50	France road sign B14 (50).svg	Vitesse limitée à 50 km/h	Speed limit 50 km/h	Vitesse maximale autorisée : 50 km/h.	Maximum speed: 50 km/h.
+B14-70	France road sign B14 (70).svg	Vitesse limitée à 70 km/h	Speed limit 70 km/h	Vitesse maximale autorisée : 70 km/h.	Maximum speed: 70 km/h.
+B14-80	France road sign B14 (80).svg	Vitesse limitée à 80 km/h	Speed limit 80 km/h	Vitesse maximale autorisée : 80 km/h.	Maximum speed: 80 km/h.
+B14-90	France road sign B14 (90).svg	Vitesse limitée à 90 km/h	Speed limit 90 km/h	Vitesse maximale autorisée : 90 km/h.	Maximum speed: 90 km/h.
+B14-110	France road sign B14 (110).svg	Vitesse limitée à 110 km/h	Speed limit 110 km/h	Vitesse maximale autorisée : 110 km/h.	Maximum speed: 110 km/h.
+B14-130	France road sign B14 (130).svg	Vitesse limitée à 130 km/h	Speed limit 130 km/h	Vitesse maximale autorisée : 130 km/h.	Maximum speed: 130 km/h.
+B15	France road sign B15.svg	Cédez le passage à la circulation en sens inverse	Give way to oncoming traffic	Dans un passage étroit, laissez passer d'abord les véhicules venant en face.	In a narrow section, let oncoming vehicles through first.
+B16	France road sign B16.svg	Signaux sonores interdits	No horn	L'usage de l'avertisseur sonore est interdit, sauf danger immédiat.	Do not use the horn, except in immediate danger.
+B17	France road sign B17.svg	Intervalle minimal de 70 m	Minimum gap 70 m	Les véhicules concernés doivent garder au moins 70 m entre eux.	The vehicles concerned must keep at least 70 m between them.
+B18c	France road sign B18c.svg	Accès interdit aux marchandises dangereuses	No dangerous goods	Accès interdit aux véhicules transportant des marchandises dangereuses signalées comme telles (plaque orange).	No vehicles carrying dangerous goods marked as such (orange plate).
+B19	France road sign B19.svg	Autres interdictions	Other prohibition	Interdiction dont la nature est écrite sur le panneau.	A prohibition described by the words on the sign.
+B21-1	France road sign B21-1.svg	Obligation de tourner à droite avant le panneau	Turn right before the sign	Vous devez tourner à droite avant le panneau.	You must turn right before the sign.
+B21-2	France road sign B21-2.svg	Obligation de tourner à gauche avant le panneau	Turn left before the sign	Vous devez tourner à gauche avant le panneau.	You must turn left before the sign.
+B21a1	France road sign B21a1.svg	Contournement obligatoire par la droite	Keep right	Vous devez passer à droite de l'obstacle ou du panneau.	You must pass to the right of the obstacle or the sign.
+B21a2	France road sign B21a2.svg	Contournement obligatoire par la gauche	Keep left	Vous devez passer à gauche de l'obstacle ou du panneau.	You must pass to the left of the obstacle or the sign.
+B21b	France road sign B21b.svg	Direction obligatoire tout droit	Ahead only	À la prochaine intersection, vous devez aller tout droit.	At the next junction you must go straight on.
+B21c1	France road sign B21c1.svg	Direction obligatoire à droite	Turn right ahead	À la prochaine intersection, vous devez tourner à droite.	At the next junction you must turn right.
+B21c2	France road sign B21c2.svg	Direction obligatoire à gauche	Turn left ahead	À la prochaine intersection, vous devez tourner à gauche.	At the next junction you must turn left.
+B21d1	France road sign B21d1.svg	Directions obligatoires tout droit ou à droite	Ahead or right only	À la prochaine intersection, allez tout droit ou tournez à droite.	At the next junction go straight on or turn right.
+B21d2	France road sign B21d2.svg	Directions obligatoires tout droit ou à gauche	Ahead or left only	À la prochaine intersection, allez tout droit ou tournez à gauche.	At the next junction go straight on or turn left.
+B21e	France road sign B21e.svg	Directions obligatoires à droite ou à gauche	Right or left only	À la prochaine intersection, tournez à droite ou à gauche.	At the next junction turn right or left.
+B22a	France road sign B22a.svg	Piste ou bande cyclable obligatoire	Compulsory cycle track	Piste ou bande obligatoire pour les cycles sans side-car ni remorque.	A cycle track or lane that cycles without a sidecar or trailer must use.
+B22b	France road sign B22b.svg	Chemin obligatoire pour piétons	Compulsory footpath	Chemin réservé aux piétons, qu'ils doivent emprunter.	A path for pedestrians, which they must use.
+B22c	France road sign B22c.svg	Chemin obligatoire pour cavaliers	Compulsory bridleway	Chemin réservé aux cavaliers, qu'ils doivent emprunter.	A path for horse riders, which they must use.
+B25	France road sign B25 (30).svg	Vitesse minimale obligatoire	Minimum speed	Vous devez rouler au moins à la vitesse indiquée, sauf si les conditions l'empêchent.	You must drive at least at the speed shown, unless conditions prevent it.
+B26	France road sign B26.svg	Chaînes à neige obligatoires	Snow chains compulsory	Chaînes à neige obligatoires sur au moins deux roues motrices.	Snow chains compulsory on at least two driving wheels.
+B27a	France road sign B27a.svg	Voie réservée aux transports en commun	Bus lane	Voie réservée aux véhicules des services réguliers de transport en commun.	A lane reserved for regular public-transport vehicles.
+B27b	France road sign B27b.svg	Voie réservée aux tramways	Tram lane	Voie réservée aux tramways.	A lane reserved for trams.
+B29	France road sign B29.svg	Autres obligations	Other obligation	Obligation dont la nature est écrite sur le panneau.	An obligation described by the words on the sign.
+B30	France road sign B30 (30).svg	Zone 30	30 zone	Entrée d'une zone où la vitesse est limitée à 30 km/h.	Start of a zone where the speed limit is 30 km/h.
+B31	France road sign B31.svg	Fin de toutes les interdictions	End of all prohibitions	Fin de toutes les interdictions signalées auparavant pour les véhicules en mouvement.	End of all prohibitions signed earlier for moving vehicles.
+B33-70	France road sign B33 (70).svg	Fin de limitation de vitesse	End of speed limit	Fin de la limitation à 70 km/h : la limite générale s'applique de nouveau.	End of the 70 km/h limit: the general limit applies again.
+B34	France road sign B34.svg	Fin d'interdiction de dépasser	End of no overtaking	Fin de l'interdiction de dépasser.	End of the no-overtaking rule.
+B34a	France road sign B34a.svg	Fin d'interdiction de dépasser pour les poids lourds	End of no overtaking for lorries	Fin de l'interdiction de dépasser pour les véhicules de marchandises de plus de 3,5 t.	End of the no-overtaking rule for goods vehicles over 3.5 t.
+B35	France road sign B35.svg	Fin d'interdiction des signaux sonores	End of no horn	Fin de l'interdiction d'utiliser l'avertisseur sonore.	End of the ban on using the horn.
+B39	France road sign B39.svg	Fin d'une autre interdiction	End of another prohibition	Fin de l'interdiction écrite sur le panneau.	End of the prohibition written on the sign.
+B40	France road sign B40.svg	Fin de piste ou bande cyclable obligatoire	End of compulsory cycle track	Fin de la piste ou bande cyclable obligatoire.	End of the compulsory cycle track or lane.
+B41	France road sign B41.svg	Fin de chemin obligatoire pour piétons	End of compulsory footpath	Fin du chemin obligatoire pour piétons.	End of the compulsory footpath.
+B43	France road sign B43 (30).svg	Fin de vitesse minimale obligatoire	End of minimum speed	Fin de l'obligation de rouler au moins à la vitesse indiquée.	End of the minimum speed.
+B44	France road sign B44.svg	Fin d'obligation des chaînes à neige	End of snow chains	Fin de l'obligation d'utiliser des chaînes à neige.	End of the snow-chain requirement.
+B45a	France road sign B45a.svg	Fin de voie réservée aux transports en commun	End of bus lane	Fin de la voie réservée aux véhicules de transport en commun.	End of the lane reserved for public transport.
+B49	France road sign B49.svg	Fin d'une autre obligation	End of another obligation	Fin de l'obligation écrite sur le panneau.	End of the obligation written on the sign.
+B51	France road sign B51 (30).svg	Sortie de zone 30	End of 30 zone	Sortie de la zone à vitesse limitée à 30 km/h.	End of the 30 km/h zone.
+B52	France road sign B52.svg	Zone de rencontre	Shared zone	Entrée d'une zone de rencontre : 20 km/h, et les piétons sont prioritaires sur la chaussée.	Start of a shared zone: 20 km/h, and pedestrians have priority on the roadway.
+B53	France road sign B53.svg	Sortie de zone de rencontre	End of shared zone	Sortie de la zone de rencontre.	End of the shared zone.
+B54	France road sign B54.svg	Aire piétonne	Pedestrian zone	Entrée d'une aire piétonne : seuls certains véhicules y entrent, au pas, et les piétons sont prioritaires.	Start of a pedestrian zone: only some vehicles may enter, at walking pace, and pedestrians have priority.
+B55	France road sign B55.svg	Sortie d'aire piétonne	End of pedestrian zone	Sortie de l'aire piétonne.	End of the pedestrian zone.
+C1a	France road sign C1a.svg	Lieu aménagé pour le stationnement	Parking	Lieu où le stationnement est autorisé et aménagé.	A place set up where you may park.
+C1b	France road sign C1b.svg	Stationnement à durée limitée avec disque	Parking with a parking disc	Stationnement gratuit à durée limitée, avec contrôle par disque.	Free parking for a limited time, checked by a parking disc.
+C1c	France road sign C1c.svg	Stationnement payant	Paid parking	Lieu aménagé pour le stationnement payant.	A place set up for paid parking.
+C3	France road sign C3.svg	Risque d'incendie	Fire risk	Zone où le risque d'incendie est important : pas de feu, pas de mégot.	An area with a high fire risk: no fires, no cigarette ends.
+C4a	France road sign C4a (50).svg	Vitesse conseillée	Recommended speed	Vitesse conseillée si les conditions sont bonnes ; ce n'est pas une obligation.	Recommended speed in good conditions; it is not a legal limit.
+C4b	France road sign C4b (50).svg	Fin de vitesse conseillée	End of recommended speed	Fin de la vitesse conseillée.	End of the recommended speed.
+C5	France road sign C5.svg	Station de taxis	Taxi rank	Emplacement réservé aux taxis.	A place reserved for taxis.
+C6	France road sign C6.svg	Arrêt d'autobus	Bus stop	Emplacement d'arrêt des autobus.	A stopping place for buses.
+C8	France road sign C8.svg	Emplacement d'arrêt d'urgence	Emergency stopping place	Emplacement pour s'arrêter en cas d'urgence, par exemple dans un tunnel.	A place to stop in an emergency, for example in a tunnel.
+C12	France road sign C12.svg	Circulation à sens unique	One-way traffic	La route est à sens unique dans le sens de la flèche.	The road is one-way in the direction of the arrow.
+C13a	France road sign C13a.svg	Impasse	Dead end	Route sans issue.	A road with no way through.
+C13b	France road sign C13b.svg	Annonce d'impasse	Dead end ahead	La route à prendre ici est une impasse.	The road you would turn into is a dead end.
+C18	France road sign C18.svg	Priorité sur la circulation en sens inverse	Priority over oncoming traffic	Dans un passage étroit, vous passez avant les véhicules venant en face.	In a narrow section, you go before oncoming vehicles.
+C20a	France road sign C20a.svg	Passage pour piétons	Pedestrian crossing	Indique l'emplacement d'un passage pour piétons.	Marks the place of a pedestrian crossing.
+C20c	France road sign C20c.svg	Traversée de voies de tramway	Tram crossing	Indique l'endroit où la route croise des voies de tramway.	Marks where the road crosses tram tracks.
+C25a	France road sign C25a.svg	Limitations générales de vitesse	General speed limits	Rappelle les vitesses maximales en France selon la route et la météo.	Reminds you of France's speed limits by type of road and weather.
+C26a	France road sign C26a.svg	Voie de détresse à droite	Emergency escape lane on the right	Voie de détresse à droite, pour arrêter un véhicule dont les freins lâchent.	An escape lane on the right, to stop a vehicle whose brakes fail.
+C27	France road sign C27.svg	Surélévation de chaussée	Raised section of road	Indique un ralentisseur de type plateau, coussin ou surélévation.	Marks a raised table, cushion or raised section of road.
+C107	France road sign C107.svg	Route à accès réglementé	Expressway	Début d'une route à accès réglementé : vitesse et usagers limités.	Start of an expressway: speed and road users are restricted.
+C108	France road sign C108.svg	Fin de route à accès réglementé	End of expressway	Fin de la route à accès réglementé.	End of the expressway.
+C111	France road sign C111.svg	Tunnel	Tunnel	Indique l'entrée d'un tunnel.	Marks the entrance to a tunnel.
+C113	France road sign C113.svg	Piste ou bande cyclable conseillée	Recommended cycle track	Piste ou bande cyclable conseillée et réservée aux cycles.	A cycle track or lane recommended and reserved for cycles.
+C114	France road sign C114.svg	Fin de piste ou bande cyclable conseillée	End of recommended cycle track	Fin de la piste ou bande cyclable conseillée.	End of the recommended cycle track or lane.
+C115	France road sign C115.svg	Voie verte	Greenway	Voie réservée aux piétons, aux véhicules non motorisés et aux cavaliers.	A path reserved for pedestrians, non-motorised vehicles and horse riders.
+C116	France road sign C116.svg	Fin de voie verte	End of greenway	Fin de la voie verte.	End of the greenway.
+C207	France road sign C207.svg	Autoroute	Motorway	Début d'une section d'autoroute.	Start of a motorway section.
+C208	France road sign C208.svg	Fin d'autoroute	End of motorway	Fin de la section d'autoroute.	End of the motorway section.
+EB10	France road sign EB10.svg	Entrée d'agglomération	Entering a built-up area	Entrée d'agglomération : la vitesse est limitée à 50 km/h, sauf autre panneau.	Entering a built-up area: the limit is 50 km/h unless another sign says otherwise.
+EB20	France road sign EB20.svg	Sortie d'agglomération	Leaving a built-up area	Sortie d'agglomération : fin des règles propres à l'agglomération.	Leaving a built-up area: the rules for built-up areas end.
+G1	France road sign G1.svg	Croix de Saint-André	St Andrew's cross	Signale un passage à niveau à une voie sans barrière ; arrêtez-vous si un train approche.	Marks a single-track level crossing without barriers; stop if a train is coming.
+AK3	France road sign AK3.svg	Chaussée rétrécie (temporaire)	Road narrows (temporary)	Signal temporaire : la chaussée se rétrécit, par exemple à cause de travaux.	Temporary sign: the road narrows, for example because of works.
+AK5	France road sign AK5.svg	Travaux	Road works	Signal temporaire : travaux sur la route.	Temporary sign: road works ahead.
+AK14	France road sign AK14.svg	Autres dangers (temporaire)	Other danger (temporary)	Signal temporaire : un danger, souvent précisé par un panonceau.	Temporary sign: a danger, often described by a plate below.
+AK22	France road sign AK22.svg	Projection de gravillons	Loose chippings	Signal temporaire : des gravillons peuvent être projetés ; ralentir et garder ses distances.	Temporary sign: loose chippings may be thrown up; slow down and keep your distance.

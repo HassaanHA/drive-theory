@@ -1,27 +1,24 @@
 package com.drivetheory.app.ui.settings
 
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.Event
-import androidx.compose.material.icons.rounded.RestartAlt
+import androidx.compose.material.icons.rounded.Flag
+import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.Public
+import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SelectableDates
 import androidx.compose.material3.Text
@@ -33,7 +30,6 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
@@ -50,10 +46,8 @@ import com.drivetheory.app.domain.usecase.settings.SetLanguageUseCase
 import com.drivetheory.app.domain.usecase.settings.SetTestDateUseCase
 import com.drivetheory.app.domain.usecase.settings.SetThemeUseCase
 import com.drivetheory.app.ui.common.AppTopBar
-import com.drivetheory.app.ui.common.PressableSurface
 import com.drivetheory.app.ui.common.VSpace
-import com.drivetheory.app.ui.common.staggeredEntrance
-import com.drivetheory.app.ui.country.flagOf
+import com.drivetheory.app.ui.common.dropInEntrance
 import com.drivetheory.app.ui.strings.LocalStrings
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -105,70 +99,49 @@ fun SettingsScreen(viewModel: SettingsViewModel, onBack: () -> Unit) {
     val strings = LocalStrings.current
     var confirmReset by rememberSaveable { mutableStateOf(false) }
     var pickDate by rememberSaveable { mutableStateOf(false) }
-    Scaffold(topBar = { AppTopBar(title = strings.settings, onBack = onBack) }) { padding ->
+    Scaffold(topBar = { AppTopBar(title = strings.settings, onBack = onBack, showLanguageToggle = false) }) { padding ->
         val current = settings ?: return@Scaffold
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .padding(padding)
                 .verticalScroll(rememberScrollState())
-                .padding(20.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp),
+                .padding(start = 20.dp, end = 20.dp, bottom = 32.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp),
         ) {
-            Text(strings.country, style = MaterialTheme.typography.titleMedium, modifier = Modifier.staggeredEntrance(0))
-            Country.entries.forEachIndexed { index, country ->
-                ChoiceRow(
-                    label = "${flagOf(country)}  ${strings.countryName(country)}",
-                    selected = current.country == country,
-                    onClick = { viewModel.onCountry(country) },
-                    modifier = Modifier.staggeredEntrance(index + 1),
+            SettingsHeader(country = current.country, language = current.language, modifier = Modifier.dropInEntrance(0))
+            SettingsSection(title = strings.country, icon = Icons.Rounded.Public, index = 1) {
+                CountryTiles(selected = current.country, onSelect = viewModel::onCountry)
+            }
+            SettingsSection(title = strings.language, icon = Icons.Rounded.Translate, index = 2) {
+                val codes = current.country?.languages ?: listOf(Country.ENGLISH)
+                SlidingSelector(
+                    options = codes.map { it to strings.languageName(it) },
+                    selected = current.language,
+                    onSelect = viewModel::onLanguage,
                 )
             }
-            VSpace(8.dp)
-            Text(strings.language, style = MaterialTheme.typography.titleMedium, modifier = Modifier.staggeredEntrance(3))
-            (current.country?.languages ?: listOf(Country.ENGLISH)).forEachIndexed { index, code ->
-                ChoiceRow(
-                    label = strings.languageName(code),
-                    selected = current.language == code,
-                    onClick = { viewModel.onLanguage(code) },
-                    modifier = Modifier.staggeredEntrance(index + 4),
+            SettingsSection(title = strings.appearance, icon = Icons.Rounded.Palette, index = 3) {
+                ThemeTiles(selected = current.theme, onSelect = viewModel::onTheme)
+            }
+            SettingsSection(title = strings.testDate, icon = Icons.Rounded.Flag, index = 4) {
+                TestDateCard(
+                    date = current.testDate,
+                    today = viewModel.today(),
+                    onPick = { pickDate = true },
+                    onRemove = { viewModel.onTestDate(null) },
                 )
             }
-            VSpace(8.dp)
-            Text(strings.appearance, style = MaterialTheme.typography.titleMedium, modifier = Modifier.staggeredEntrance(6))
-            ThemeMode.entries.forEachIndexed { index, theme ->
-                ChoiceRow(
-                    label = strings.themeName(theme),
-                    selected = current.theme == theme,
-                    onClick = { viewModel.onTheme(theme) },
-                    modifier = Modifier.staggeredEntrance(index + 7),
+            ResetCard(onClick = { confirmReset = true }, modifier = Modifier.dropInEntrance(5))
+            SettingsSection(title = strings.about, icon = Icons.Rounded.Info, index = 6) {
+                Text(strings.aboutBody, style = MaterialTheme.typography.bodyMedium)
+                VSpace(8.dp)
+                Text(
+                    strings.imageCredits,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }
-            VSpace(8.dp)
-            Text(strings.testDate, style = MaterialTheme.typography.titleMedium, modifier = Modifier.staggeredEntrance(10))
-            TestDateRow(
-                date = current.testDate,
-                onPick = { pickDate = true },
-                onRemove = { viewModel.onTestDate(null) },
-                modifier = Modifier.staggeredEntrance(11),
-            )
-            VSpace(12.dp)
-            OutlinedButton(
-                onClick = { confirmReset = true },
-                colors = ButtonDefaults.outlinedButtonColors(contentColor = MaterialTheme.colorScheme.error),
-                modifier = Modifier.fillMaxWidth().staggeredEntrance(12),
-            ) {
-                Icon(Icons.Rounded.RestartAlt, contentDescription = null)
-                Text(strings.resetProgress, modifier = Modifier.padding(start = 8.dp))
-            }
-            VSpace(16.dp)
-            Text(strings.about, style = MaterialTheme.typography.titleMedium)
-            Text(strings.aboutBody, style = MaterialTheme.typography.bodyMedium)
-            Text(
-                strings.imageCredits,
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
         }
     }
     if (pickDate) {
@@ -198,46 +171,6 @@ fun SettingsScreen(viewModel: SettingsViewModel, onBack: () -> Unit) {
             },
             dismissButton = { TextButton(onClick = { confirmReset = false }) { Text(strings.cancel) } },
         )
-    }
-}
-
-@Composable
-private fun ChoiceRow(label: String, selected: Boolean, onClick: () -> Unit, modifier: Modifier = Modifier) {
-    PressableSurface(
-        onClick = onClick,
-        color = if (selected) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLow,
-        shape = MaterialTheme.shapes.medium,
-        modifier = modifier.fillMaxWidth(),
-    ) {
-        Row(modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-            RadioButton(selected = selected, onClick = onClick)
-            Box(modifier = Modifier.padding(start = 4.dp)) {
-                Text(label, style = MaterialTheme.typography.bodyLarge)
-            }
-        }
-    }
-}
-
-@Composable
-private fun TestDateRow(date: LocalDate?, onPick: () -> Unit, onRemove: () -> Unit, modifier: Modifier = Modifier) {
-    val strings = LocalStrings.current
-    PressableSurface(
-        onClick = onPick,
-        color = if (date != null) MaterialTheme.colorScheme.primaryContainer else MaterialTheme.colorScheme.surfaceContainerLow,
-        shape = MaterialTheme.shapes.medium,
-        modifier = modifier.fillMaxWidth(),
-    ) {
-        Row(modifier = Modifier.padding(start = 16.dp, end = 8.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
-            Icon(Icons.Rounded.Event, contentDescription = null)
-            Text(
-                text = if (date == null) strings.testDateNotSet else strings.formatDate(date),
-                style = MaterialTheme.typography.bodyLarge,
-                modifier = Modifier.weight(1f).padding(horizontal = 12.dp, vertical = 10.dp),
-            )
-            if (date != null) {
-                TextButton(onClick = onRemove) { Text(strings.removeTestDate) }
-            }
-        }
     }
 }
 

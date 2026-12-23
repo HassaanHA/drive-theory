@@ -8,13 +8,18 @@ enum class Country(
 ) {
     SE(code = "se", nativeLanguage = "sv"),
     DK(code = "dk", nativeLanguage = "da"),
-    NO(code = "no", nativeLanguage = "no"),
+
+    /** Norway: the bank is in Bokmål ("nb"), the written standard most learners use, and English. */
+    NO(code = "no", nativeLanguage = "nb"),
 
     /** Finland has two national languages, and the theory test is offered in both (and in English). */
     FI(code = "fi", nativeLanguage = "fi", otherNationalLanguages = listOf("sv")),
 
     /** Germany scores its test in error points (Fahrerlaubnis-Verordnung, Anlage 7), see [ExamRules.maxErrorPoints]. */
     DE(code = "de", nativeLanguage = "de"),
+
+    /** France: the bank is in French and English; the ETG has 40 questions, 35 right to pass. */
+    FR(code = "fr", nativeLanguage = "fr"),
     ;
 
     /** The languages offered for this country: the national language(s) first, then English. */

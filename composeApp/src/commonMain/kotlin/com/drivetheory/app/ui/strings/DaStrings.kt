@@ -15,8 +15,18 @@ object DaStrings : UiStrings {
         Country.DK -> "Danmark"
         Country.FI -> "Finland"
         Country.DE -> "Tyskland"
+        Country.NO -> "Norge"
+        Country.FR -> "Frankrig"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Svensk", da = "Dansk", fi = "Finsk", de = "Tysk", en = "Engelsk")
+    override fun upcomingCountryName(code: String) = when (code) {
+        "pl" -> "Polen"
+        "nl" -> "Nederlandene"
+        "es" -> "Spanien"
+        "it" -> "Italien"
+        else -> code.uppercase()
+    }
+    override val comingSoon = "Kommer snart"
+    override fun languageName(code: String) = languageNameIn(code, sv = "Svensk", da = "Dansk", fi = "Finsk", de = "Tysk", nb = "Norsk", fr = "Fransk", en = "Engelsk")
     override val language = "Sprog"
     override val country = "Land"
 
@@ -116,7 +126,8 @@ object DaStrings : UiStrings {
     override val about = "Om appen"
     override val aboutBody = "Spørgsmålene er skrevet ud fra færdselsloven og bekendtgørelsen om vejsignaler. " +
         "Appen har ingen tilknytning til nogen myndighed. Tjek altid de officielle kilder."
-    override val imageCredits = "Billeder af færdselstavler: Wikimedia Commons (public domain)."
+    override val imageCredits =
+        "Billeder af færdselstavler: Wikimedia Commons. Svenske, danske, finske, tyske og norske tavler: offentligt domæne. Franske tavler: CC BY-SA 3.0 eller 4.0 (creativecommons.org/licenses/by-sa/4.0), af Roulex 45, Bertrand Grondin, Kilyann Le Hen, Gigillo83, Ryse93, Mathgb og Jcrovetti, lavet om til PNG; hele listen i content/fr/IMAGE_CREDITS.md i kildekoden. Skrifttyper: Baloo 2 og Nunito (SIL Open Font License)."
 
     override val loading = "Indlæser…"
     override val contentMissing = "Spørgsmålene for dette land er ikke klar endnu."

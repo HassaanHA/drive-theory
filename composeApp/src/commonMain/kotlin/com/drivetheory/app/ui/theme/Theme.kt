@@ -11,9 +11,21 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.Immutable
 import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.drivetheory.app.resources.Res
+import com.drivetheory.app.resources.baloo2_bold
+import com.drivetheory.app.resources.baloo2_extrabold
+import com.drivetheory.app.resources.baloo2_semibold
+import com.drivetheory.app.resources.nunito_bold
+import com.drivetheory.app.resources.nunito_extrabold
+import com.drivetheory.app.resources.nunito_medium
+import com.drivetheory.app.resources.nunito_regular
+import com.drivetheory.app.resources.nunito_semibold
+import org.jetbrains.compose.resources.Font
 
 // Road palette: sign blue, warning amber, go green.
 private val SignBlue = Color(0xFF1652A8)
@@ -91,14 +103,7 @@ private val AppShapes = Shapes(
 
 @Composable
 fun DriveTheoryTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    val base = Typography()
-    val typography = base.copy(
-        displaySmall = base.displaySmall.copy(fontWeight = FontWeight.Black),
-        headlineMedium = base.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
-        headlineSmall = base.headlineSmall.copy(fontWeight = FontWeight.Bold),
-        titleLarge = base.titleLarge.copy(fontWeight = FontWeight.Bold),
-        titleMedium = base.titleMedium.copy(fontWeight = FontWeight.SemiBold, fontSize = 17.sp),
-    )
+    val typography = appTypography()
     val quiz = if (dark) {
         QuizColors(GoLight, Color(0xFF003916), Color(0xFF005323), StopLight, Color(0xFF93000A), Amber)
     } else {
@@ -113,3 +118,56 @@ fun DriveTheoryTheme(dark: Boolean = isSystemInDarkTheme(), content: @Composable
         )
     }
 }
+
+/**
+ * Baloo 2 (rounded, playful) for display, headline and large titles; Nunito (rounded, easy to read) for everything
+ * else. Both are SIL Open Font License fonts, cut to fixed weights and Latin characters (Nordic, German, French and
+ * Polish letters included); licences in files/licenses. Baloo's capitals are smaller than Nunito's at the same size,
+ * so its styles are scaled up to look the same size.
+ */
+@Composable
+private fun appTypography(): Typography {
+    val heading = FontFamily(
+        Font(Res.font.baloo2_semibold, FontWeight.Medium),
+        Font(Res.font.baloo2_semibold, FontWeight.SemiBold),
+        Font(Res.font.baloo2_bold, FontWeight.Bold),
+        Font(Res.font.baloo2_extrabold, FontWeight.ExtraBold),
+        Font(Res.font.baloo2_extrabold, FontWeight.Black),
+    )
+    val body = FontFamily(
+        Font(Res.font.nunito_regular, FontWeight.Normal),
+        Font(Res.font.nunito_medium, FontWeight.Medium),
+        Font(Res.font.nunito_semibold, FontWeight.SemiBold),
+        Font(Res.font.nunito_bold, FontWeight.Bold),
+        Font(Res.font.nunito_extrabold, FontWeight.ExtraBold),
+        Font(Res.font.nunito_extrabold, FontWeight.Black),
+    )
+    val base = Typography()
+    fun TextStyle.heading(weight: FontWeight) = copy(
+        fontFamily = heading,
+        fontWeight = weight,
+        fontSize = fontSize * HEADING_SCALE,
+        lineHeight = lineHeight * HEADING_LINE_SCALE,
+    )
+    fun TextStyle.body(weight: FontWeight? = null) = copy(fontFamily = body, fontWeight = weight ?: fontWeight)
+    return base.copy(
+        displayLarge = base.displayLarge.heading(FontWeight.ExtraBold),
+        displayMedium = base.displayMedium.heading(FontWeight.ExtraBold),
+        displaySmall = base.displaySmall.heading(FontWeight.ExtraBold),
+        headlineLarge = base.headlineLarge.heading(FontWeight.ExtraBold),
+        headlineMedium = base.headlineMedium.heading(FontWeight.ExtraBold),
+        headlineSmall = base.headlineSmall.heading(FontWeight.Bold),
+        titleLarge = base.titleLarge.heading(FontWeight.Bold),
+        titleMedium = base.titleMedium.body(FontWeight.Bold).copy(fontSize = 17.sp),
+        titleSmall = base.titleSmall.body(FontWeight.Bold),
+        bodyLarge = base.bodyLarge.body(),
+        bodyMedium = base.bodyMedium.body(),
+        bodySmall = base.bodySmall.body(),
+        labelLarge = base.labelLarge.body(FontWeight.Bold),
+        labelMedium = base.labelMedium.body(FontWeight.Bold),
+        labelSmall = base.labelSmall.body(FontWeight.Bold),
+    )
+}
+
+private const val HEADING_SCALE = 1.12f
+private const val HEADING_LINE_SCALE = 1.08f

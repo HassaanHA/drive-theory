@@ -6,7 +6,7 @@ import com.drivetheory.app.domain.model.Weather
 
 /** What makes a drive look like its country: line colours, houses, forest or open fields, trains. */
 data class CountryLook(
-    /** The line between the two directions of traffic: yellow in Finland, white in Sweden, Denmark and Germany. */
+    /** The line between the two directions of traffic: yellow in Finland and Norway, white in Sweden, Denmark, Germany and France. */
     val centreLine: Color,
     val facades: List<Color>,
     val houseWall: Color,
@@ -47,6 +47,20 @@ data class CountryLook(
                 houseWall = Color(0xFFF3EFE6), houseTrim = Color(0xFF6B4A33), houseRoof = Color(0xFF9B3A2A),
                 forest = false, birches = false,
                 train = Color(0xFFD8131E), trainStripe = Color(0xFFEDEDED),
+            )
+            Country.NO -> CountryLook(
+                centreLine = Color(0xFFF2C230),
+                facades = listOf(Color(0xFFF1EEE6), Color(0xFFB0472F), Color(0xFFE6D8B0), Color(0xFF8DA3B0), Color(0xFFD9A15E)),
+                houseWall = Color(0xFF9E2F22), houseTrim = Color(0xFFF7F5EF), houseRoof = Color(0xFF2F3033),
+                forest = true, birches = true,
+                train = Color(0xFFD8D9DB), trainStripe = Color(0xFFB3202A),
+            )
+            Country.FR -> CountryLook(
+                centreLine = Color(0xFFF4F4F0),
+                facades = listOf(Color(0xFFEDE4D3), Color(0xFFD9C7A6), Color(0xFFF2EEE6), Color(0xFFC9B593), Color(0xFFE4D2B5)),
+                houseWall = Color(0xFFEFE6D6), houseTrim = Color(0xFF5B6F86), houseRoof = Color(0xFFB4573A),
+                forest = false, birches = false,
+                train = Color(0xFFE4E5E8), trainStripe = Color(0xFF0B3D91),
             )
         }
     }

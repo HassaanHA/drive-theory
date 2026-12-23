@@ -66,7 +66,6 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.drivetheory.app.resources.Res
@@ -93,9 +92,12 @@ fun AppTopBar(
     title: String,
     onBack: (() -> Unit)?,
     actions: @Composable () -> Unit = {},
+    showLanguageToggle: Boolean = true,
+    titleContent: (@Composable () -> Unit)? = null,
 ) {
     TopAppBar(
-        title = { Text(title, maxLines = 1, overflow = TextOverflow.Ellipsis) },
+        // Every screen shows the driving car instead of a text title; the title stays as the screen-reader label.
+        title = { titleContent?.invoke() ?: DrivingCarTitle(description = title) },
         navigationIcon = {
             if (onBack != null) {
                 IconButton(onClick = onBack) {
@@ -105,7 +107,7 @@ fun AppTopBar(
         },
         actions = {
             actions()
-            LanguageToggle(modifier = Modifier.padding(end = 8.dp))
+            if (showLanguageToggle) LanguageToggle(modifier = Modifier.padding(end = 8.dp))
         },
         colors = TopAppBarDefaults.topAppBarColors(containerColor = MaterialTheme.colorScheme.background),
     )

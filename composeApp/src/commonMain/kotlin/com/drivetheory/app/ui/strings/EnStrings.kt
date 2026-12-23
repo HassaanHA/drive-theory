@@ -15,8 +15,18 @@ object EnStrings : UiStrings {
         Country.DK -> "Denmark"
         Country.FI -> "Finland"
         Country.DE -> "Germany"
+        Country.NO -> "Norway"
+        Country.FR -> "France"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Swedish", da = "Danish", fi = "Finnish", de = "German", en = "English")
+    override fun upcomingCountryName(code: String) = when (code) {
+        "pl" -> "Poland"
+        "nl" -> "Netherlands"
+        "es" -> "Spain"
+        "it" -> "Italy"
+        else -> code.uppercase()
+    }
+    override val comingSoon = "Coming soon"
+    override fun languageName(code: String) = languageNameIn(code, sv = "Swedish", da = "Danish", fi = "Finnish", de = "German", nb = "Norwegian", fr = "French", en = "English")
     override val language = "Language"
     override val country = "Country"
 
@@ -116,7 +126,8 @@ object EnStrings : UiStrings {
     override val about = "About"
     override val aboutBody = "Questions are written from the traffic laws and the official road-sign regulations. " +
         "This app is not affiliated with any authority. Always check the official sources."
-    override val imageCredits = "Road-sign images: Wikimedia Commons (public domain)."
+    override val imageCredits =
+        "Road-sign images: Wikimedia Commons. Swedish, Danish, Finnish, German and Norwegian signs: public domain. French sign drawings: CC BY-SA 3.0 or 4.0 (creativecommons.org/licenses/by-sa/4.0), by Roulex 45, Bertrand Grondin, Kilyann Le Hen, Gigillo83, Ryse93, Mathgb and Jcrovetti, converted to PNG; full list in content/fr/IMAGE_CREDITS.md of the source code. Fonts: Baloo 2 and Nunito (SIL Open Font License)."
 
     override val loading = "Loading…"
     override val contentMissing = "The questions for this country are not available yet."
@@ -166,10 +177,12 @@ object EnStrings : UiStrings {
     override val driveScene = "The road ahead"
 }
 
-internal fun languageNameIn(code: String, sv: String, da: String, fi: String, de: String, en: String) = when (code) {
+internal fun languageNameIn(code: String, sv: String, da: String, fi: String, de: String, nb: String, fr: String, en: String) = when (code) {
     "sv" -> sv
     "da" -> da
     "fi" -> fi
     "de" -> de
+    "nb" -> nb
+    "fr" -> fr
     else -> en
 }

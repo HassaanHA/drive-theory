@@ -16,6 +16,10 @@ interface UiStrings {
     val chooseCountryTitle: String
     val chooseCountryBody: String
     fun countryName(country: Country): String
+
+    /** A country that is not in the app yet, shown as "coming soon" on the first screen; by code: pl, nl, es, it. */
+    fun upcomingCountryName(code: String): String
+    val comingSoon: String
     fun languageName(code: String): String
     val language: String
     val country: String
@@ -154,5 +158,7 @@ fun stringsFor(language: String): UiStrings = when (language) {
     "da" -> DaStrings
     "fi" -> FiStrings
     "de" -> DeStrings
+    "nb" -> NbStrings
+    "fr" -> FrStrings
     else -> EnStrings
 }

@@ -15,9 +15,19 @@ object DeStrings : UiStrings {
         Country.DK -> "Dänemark"
         Country.FI -> "Finnland"
         Country.DE -> "Deutschland"
+        Country.NO -> "Norwegen"
+        Country.FR -> "Frankreich"
     }
+    override fun upcomingCountryName(code: String) = when (code) {
+        "pl" -> "Polen"
+        "nl" -> "Niederlande"
+        "es" -> "Spanien"
+        "it" -> "Italien"
+        else -> code.uppercase()
+    }
+    override val comingSoon = "Bald verfügbar"
     override fun languageName(code: String) =
-        languageNameIn(code, sv = "Schwedisch", da = "Dänisch", fi = "Finnisch", de = "Deutsch", en = "Englisch")
+        languageNameIn(code, sv = "Schwedisch", da = "Dänisch", fi = "Finnisch", de = "Deutsch", nb = "Norwegisch", fr = "Französisch", en = "Englisch")
     override val language = "Sprache"
     override val country = "Land"
 
@@ -117,7 +127,8 @@ object DeStrings : UiStrings {
     override val about = "Über die App"
     override val aboutBody = "Die Fragen sind nach den Verkehrsgesetzen und den amtlichen Vorschriften zu Verkehrszeichen geschrieben. " +
         "Es sind nicht die Fragen des amtlichen Fragenkatalogs. Die App gehört zu keiner Behörde. Prüfe immer die offiziellen Quellen."
-    override val imageCredits = "Bilder der Verkehrszeichen: Wikimedia Commons (gemeinfrei)."
+    override val imageCredits =
+        "Bilder der Verkehrszeichen: Wikimedia Commons. Schwedische, dänische, finnische, deutsche und norwegische Zeichen: gemeinfrei. Französische Zeichen: CC BY-SA 3.0 oder 4.0 (creativecommons.org/licenses/by-sa/4.0), von Roulex 45, Bertrand Grondin, Kilyann Le Hen, Gigillo83, Ryse93, Mathgb und Jcrovetti, in PNG umgewandelt; vollständige Liste in content/fr/IMAGE_CREDITS.md im Quellcode. Schriften: Baloo 2 und Nunito (SIL Open Font License)."
 
     override val loading = "Wird geladen…"
     override val contentMissing = "Die Fragen für dieses Land sind noch nicht verfügbar."

@@ -15,8 +15,18 @@ object FiStrings : UiStrings {
         Country.DK -> "Tanska"
         Country.FI -> "Suomi"
         Country.DE -> "Saksa"
+        Country.NO -> "Norja"
+        Country.FR -> "Ranska"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Ruotsi", da = "Tanska", fi = "Suomi", de = "Saksa", en = "Englanti")
+    override fun upcomingCountryName(code: String) = when (code) {
+        "pl" -> "Puola"
+        "nl" -> "Alankomaat"
+        "es" -> "Espanja"
+        "it" -> "Italia"
+        else -> code.uppercase()
+    }
+    override val comingSoon = "Tulossa pian"
+    override fun languageName(code: String) = languageNameIn(code, sv = "Ruotsi", da = "Tanska", fi = "Suomi", de = "Saksa", nb = "Norja", fr = "Ranska", en = "Englanti")
     override val language = "Kieli"
     override val country = "Maa"
 
@@ -116,7 +126,8 @@ object FiStrings : UiStrings {
     override val about = "Tietoa"
     override val aboutBody = "Kysymykset on laadittu liikennelakien ja virallisten liikennemerkkisäännösten pohjalta. " +
         "Sovellus ei ole minkään viranomaisen tekemä. Tarkista aina viralliset lähteet."
-    override val imageCredits = "Liikennemerkkien kuvat: Wikimedia Commons (public domain)."
+    override val imageCredits =
+        "Liikennemerkkien kuvat: Wikimedia Commons. Ruotsin, Tanskan, Suomen, Saksan ja Norjan merkit: vapaasti käytettäviä (public domain). Ranskan merkit: CC BY-SA 3.0 tai 4.0 (creativecommons.org/licenses/by-sa/4.0), tekijät Roulex 45, Bertrand Grondin, Kilyann Le Hen, Gigillo83, Ryse93, Mathgb ja Jcrovetti, muunnettu PNG-muotoon; koko luettelo lähdekoodin tiedostossa content/fr/IMAGE_CREDITS.md. Fontit: Baloo 2 ja Nunito (SIL Open Font License)."
 
     override val loading = "Ladataan…"
     override val contentMissing = "Tämän maan kysymykset eivät ole vielä saatavilla."

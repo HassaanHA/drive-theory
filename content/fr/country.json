@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "languages": [
+    "fr",
+    "en"
+  ],
+  "exam": {
+    "questions": 40,
+    "minutes": 30,
+    "passMark": 35,
+    "maxSignQuestions": 8
+  },
+  "categories": [
+    {
+      "key": "signs",
+      "name": {
+        "fr": "Panneaux de signalisation",
+        "en": "Road signs"
+      }
+    },
+    {
+      "key": "right_of_way",
+      "name": {
+        "fr": "Priorités et intersections",
+        "en": "Right of way and junctions"
+      }
+    },
+    {
+      "key": "vulnerable",
+      "name": {
+        "fr": "Piétons, cyclistes et autres usagers",
+        "en": "Pedestrians, cyclists and other road users"
+      }
+    },
+    {
+      "key": "speed",
+      "name": {
+        "fr": "Vitesse et distances",
+        "en": "Speed and distances"
+      }
+    },
+    {
+      "key": "placement",
+      "name": {
+        "fr": "Position sur la route et dépassement",
+        "en": "Road position and overtaking"
+      }
+    },
+    {
+      "key": "parking",
+      "name": {
+        "fr": "Arrêt et stationnement",
+        "en": "Stopping and parking"
+      }
+    },
+    {
+      "key": "motorway",
+      "name": {
+        "fr": "Autoroutes et voies rapides",
+        "en": "Motorways and expressways"
+      }
+    },
+    {
+      "key": "lights",
+      "name": {
+        "fr": "Feux et visibilité",
+        "en": "Lights and visibility"
+      }
+    },
+    {
+      "key": "rail",
+      "name": {
+        "fr": "Passages à niveau et tramways",
+        "en": "Level crossings and trams"
+      }
+    },
+    {
+      "key": "alcohol",
+      "name": {
+        "fr": "Alcool, drogues, fatigue et téléphone",
+        "en": "Alcohol, drugs, tiredness and phones"
+      }
+    },
+    {
+      "key": "vehicle",
+      "name": {
+        "fr": "Le véhicule et ses équipements",
+        "en": "The vehicle and its equipment"
+      }
+    },
+    {
+      "key": "safety",
+      "name": {
+        "fr": "Sécurité des passagers",
+        "en": "Passenger safety"
+      }
+    },
+    {
+      "key": "winter",
+      "name": {
+        "fr": "Météo et conditions difficiles",
+        "en": "Weather and difficult conditions"
+      }
+    },
+    {
+      "key": "tunnel",
+      "name": {
+        "fr": "Tunnels",
+        "en": "Tunnels"
+      }
+    },
+    {
+      "key": "hazard",
+      "name": {
+        "fr": "Perception des risques",
+        "en": "Hazard awareness and anticipation"
+      }
+    },
+    {
+      "key": "environment",
+      "name": {
+        "fr": "Environnement et éco-conduite",
+        "en": "Environment and eco-driving"
+      }
+    },
+    {
+      "key": "licence",
+      "name": {
+        "fr": "Permis, apprentissage et points",
+        "en": "Licence, learning and points"
+      }
+    },
+    {
+      "key": "accidents",
+      "name": {
+        "fr": "Accidents et premiers secours",
+        "en": "Accidents and first aid"
+      }
+    },
+    {
+      "key": "markings",
+      "name": {
+        "fr": "Marquages au sol et feux de circulation",
+        "en": "Road markings and traffic lights"
+      }
+    }
+  ]
+}

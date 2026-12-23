@@ -1,0 +1,148 @@
+# Norwegian road signs used in the question bank.
+# Source of names and meanings: Skiltforskriften (FOR-2005-10-07-1219), as published on Lovdata in December 2026 (regulation text, free to reuse under åndsverkloven § 14).
+# Images: Wikimedia Commons, public domain or CC0 only (see IMAGE_CREDITS.md). Column 2 is the full Commons file name.
+# The code is the sign number in the regulation; a variant (for example 146.1 elk) keeps its sub-number.
+# code	commons file	name_nb	name_en	meaning_nb	meaning_en
+100	NO road sign 100.1.svg	Farlig sving	Dangerous bend	Varsler om en farlig sving. Symbolet viser hvilken vei svingen går.	Warns of a dangerous bend. The symbol shows which way it turns.
+102	NO road sign 102.1.svg	Farlige svinger	Dangerous bends	Varsler om flere farlige svinger etter hverandre. Symbolet viser retningen på den første.	Warns of several dangerous bends in a row. The symbol shows the direction of the first one.
+104	NO road sign 104.1.svg	Bratt bakke	Steep hill	Varsler om en bratt bakke.	Warns of a steep hill.
+106	NO road sign 106.1.svg	Smalere veg	Road narrows	Varsler om at vegen blir smalere.	Warns that the road becomes narrower.
+108	NO road sign 108.svg	Ujevn veg	Uneven road	Varsler om ujevn vegbane, for eksempel hull, telehiv eller dumper.	Warns of an uneven road surface, for example potholes, frost heave or dips.
+109	NO road sign 109.svg	Fartshump	Speed hump	Varsler om fartshump i kjørebanen.	Warns of a speed hump in the carriageway.
+110	NO road sign 110.svg	Vegarbeid	Road works	Varsler om vegarbeid på eller ved vegen.	Warns of road works on or next to the road.
+112	NO road sign 112.svg	Steinsprut	Loose chippings	Varsler om løs stein på vegbanen som kan slynges opp av hjulene.	Warns of loose stones on the road surface that wheels can throw up.
+114	NO road sign 114.1.svg	Rasfare	Falling rocks	Varsler om fare for ras av stein, jord eller snø, og at rasmasser kan ligge på kjørebanen.	Warns of a risk of falling stones, earth or snow, and that debris may lie on the carriageway.
+116	NO road sign 116.svg	Glatt kjørebane	Slippery road	Varsler om fare for glatt kjørebane på grunn av særlige forhold.	Warns of a risk of a slippery carriageway because of special conditions.
+117	NO road sign 117.svg	Farlig vegskulder	Dangerous verge	Varsler om at vegskulderen er myk eller farlig å kjøre ut på.	Warns that the verge is soft or dangerous to drive onto.
+118	NO road sign 118.svg	Bevegelig bru	Movable bridge	Varsler om en bru som kan åpnes eller heves.	Warns of a bridge that can be opened or raised.
+120	NO road sign 120.svg	Kai, strand eller ferjeleie	Quay, shore or ferry berth	Varsler om at vegen ender ved kai, strand eller ferjeleie.	Warns that the road ends at a quay, a shore or a ferry berth.
+122	NO road sign 122.svg	Tunnel	Tunnel	Varsler om tunnel.	Warns of a tunnel ahead.
+124	NO road sign 124.svg	Farlig vegkryss	Dangerous junction	Varsler om farlig vegkryss der vanlig vikeplikt for kjørende fra høyre gjelder.	Warns of a dangerous junction where the normal duty to give way to traffic from the right applies.
+126	NO road sign 126.svg	Rundkjøring	Roundabout ahead	Varsler om rundkjøring.	Warns of a roundabout ahead.
+132	NO road sign 132.svg	Trafikklyssignal	Traffic lights	Varsler om trafikklys som du kanskje ikke ser i tide.	Warns of traffic lights you may not see in time.
+134	NO road sign 134.svg	Planovergang med bom	Level crossing with barriers	Varsler om planovergang med bom.	Warns of a level crossing with barriers.
+135	NO road sign 135.svg	Planovergang uten bom	Level crossing without barriers	Varsler om planovergang uten bom.	Warns of a level crossing without barriers.
+136	NO road sign 136.1.svg	Avstandsskilt	Countdown marker	Gir forvarsel om planovergang varslet med skilt 134 eller 135. De røde stripene viser hvor nær overgangen du er.	Gives advance warning of a level crossing signed with 134 or 135. The red stripes show how close the crossing is.
+138.1	NO road sign 138.1.svg	Jernbanespor, enkeltsporet	Railway, single track	Står der et jernbanespor krysser vegen i plan.	Stands where a single railway track crosses the road at the same level.
+138.2	NO road sign 138.2.svg	Jernbanespor, flersporet	Railway, several tracks	Står der flere jernbanespor krysser vegen i plan.	Stands where several railway tracks cross the road at the same level.
+139	NO road sign 139.svg	Sporvogn	Trams	Varsler om sporvogn som krysser eller kjører i vegen.	Warns of trams crossing or running in the road.
+140	NO road sign 140.svg	Avstand til gangfelt	Pedestrian crossing ahead	Varsler om gangfelt som kan være vanskelig å se.	Warns of a pedestrian crossing that may be hard to see.
+142	NO road sign 142.svg	Barn	Children	Varsler om sted der barn ofte ferdes, for eksempel ved skole, barnehage eller lekeplass.	Warns of a place where children are often about, for example near a school, nursery or playground.
+144	NO road sign 144.svg	Syklende	Cyclists	Varsler om sted der syklende ofte krysser eller kjører ut på vegen, eller syklende i tunnel.	Warns of a place where cyclists often cross or ride onto the road, or of cyclists in a tunnel.
+146.1	NO road sign 146.1.svg	Elg	Elk (moose)	Varsler at elg ofte ferdes over eller langs vegen.	Warns that elk often cross or walk along the road.
+146.2	NO road sign 146.2.svg	Rein	Reindeer	Varsler at rein ofte ferdes over eller langs vegen.	Warns that reindeer often cross or walk along the road.
+146.3	NO road sign 146.3.svg	Hjort	Deer	Varsler at hjort ofte ferdes over eller langs vegen.	Warns that deer often cross or walk along the road.
+146.4	NO road sign 146.4.svg	Storfe	Cattle	Varsler at storfe ofte ferdes over eller langs vegen.	Warns that cattle often cross or walk along the road.
+146.5	NO road sign 146.5.svg	Sau	Sheep	Varsler at sau ofte ferdes over eller langs vegen.	Warns that sheep often cross or walk along the road.
+148	NO road sign 148.svg	Møtende trafikk	Two-way traffic	Varsler at kjørebanen har trafikk i begge retninger, for eksempel etter en strekning med envegskjøring.	Warns that the carriageway has traffic in both directions, for example after a one-way stretch.
+149	NO road sign 149.svg	Kø	Queues likely	Varsler om kø.	Warns of queuing traffic.
+150	NO road sign 150.svg	Fly	Low-flying aircraft	Varsler at fly kan fly lavt over eller nær vegen.	Warns that aircraft may fly low over or near the road.
+151	NO road sign 151.svg	Militær aktivitet	Military activity	Varsler om militær aktivitet ved vegen.	Warns of military activity near the road.
+152	NO road sign 152.svg	Sidevind	Crosswind	Varsler om sted der det ofte er sterk sidevind.	Warns of a place where strong crosswinds are common.
+153	NO road sign 153.svg	Trafikkulykke	Traffic accident	Varsler om en trafikkulykke på vegen.	Warns of a traffic accident on the road.
+154	NO road sign 154.svg	Skiløpere	Skiers	Varsler om sted der skiløpere ofte krysser vegen.	Warns of a place where skiers often cross the road.
+155	NO road sign 155.svg	Ridende	Horse riders	Varsler om sted der ridende ofte krysser eller rir ut i vegen.	Warns of a place where horse riders often cross or ride onto the road.
+156	NO road sign 156.svg	Annen fare	Other danger	Varsler om en fare som er beskrevet på et underskilt.	Warns of a danger that is described on an additional panel.
+202	NO road sign 202.svg	Vikeplikt	Give way	Du har vikeplikt for kjørende trafikk i begge retninger på den kryssende vegen.	You must give way to traffic in both directions on the crossing road.
+204	NO road sign 204.svg	Stopp	Stop	Du skal stanse helt ved stopplinjen, eller så nær den kryssende vegen som mulig, og har vikeplikt for trafikken der.	You must stop completely at the stop line, or as close to the crossing road as possible, and give way to the traffic there.
+206	NO road sign 206.svg	Forkjørsveg	Priority road	Kjørende som kommer fra sideveger eller kryssende veger, har vikeplikt for deg.	Drivers coming from side roads or crossing roads must give way to you.
+208	NO road sign 208.svg	Slutt på forkjørsveg	End of priority road	Forkjørsvegen slutter. Vanlige vikepliktregler gjelder igjen.	The priority road ends. The normal give-way rules apply again.
+210	NO road sign 210.svg	Forkjørskryss	Priority at junction	Varsler om et vegkryss der kjørende fra sidevegen eller den kryssende vegen har vikeplikt for deg.	Warns of a junction where drivers on the side road or crossing road must give way to you.
+212	NO road sign 212.svg	Vikeplikt overfor møtende kjørende	Give way to oncoming traffic	Du må ikke kjøre inn på den smale strekningen hvis det hindrer møtende kjørende.	You must not drive onto the narrow stretch if that would hinder oncoming drivers.
+214	NO road sign 214.svg	Møtende kjørende har vikeplikt	Oncoming traffic must give way	Møtende kjørende har vikeplikt for deg på den smale strekningen.	Oncoming drivers must give way to you on the narrow stretch.
+302	NO road sign 302.svg	Innkjøring forbudt	No entry	Forbud mot å kjøre forbi skiltet.	You must not drive past the sign.
+306.0	NO road sign 306.0.svg	Forbudt for alle kjøretøy	No vehicles	Forbud mot all trafikk med kjøretøy.	All vehicles are prohibited.
+306.1	NO road sign 306.1.svg	Forbudt for motorvogn	No motor vehicles	Forbud mot motorvogn, unntatt liten elektrisk motorvogn.	Motor vehicles are prohibited, except small electric vehicles such as e-scooters.
+306.4	NO road sign 306.4.svg	Forbudt for motorsykkel og moped	No motorcycles or mopeds	Forbud mot motorsykkel og moped.	Motorcycles and mopeds are prohibited.
+306.5	NO road sign 306.5.svg	Forbudt for lastebil og trekkbil	No lorries or tractor units	Forbud mot lastebil og trekkbil.	Lorries and tractor units are prohibited.
+306.6	NO road sign 306.6.svg	Forbudt for syklende	No cycling	Forbud mot syklende og fører av liten elektrisk motorvogn.	Cyclists and riders of small electric vehicles are prohibited.
+306.7	NO road sign 306.7.svg	Forbudt for gående	No pedestrians	Forbud mot gående.	Pedestrians are prohibited.
+306.8	NO road sign 306.8.svg	Forbudt for gående og syklende	No pedestrians or cyclists	Forbud mot gående, syklende og fører av liten elektrisk motorvogn.	Pedestrians, cyclists and riders of small electric vehicles are prohibited.
+306.9	NO road sign 306.9.svg	Forbudt for ridende	No horse riders	Forbud mot ridende.	Horse riders are prohibited.
+306.10	NO road sign 306.10.svg	Forbudt for liten elektrisk motorvogn	No e-scooters	Forbud mot å kjøre liten elektrisk motorvogn på veg og fortau.	Small electric vehicles such as e-scooters are prohibited on the road and the pavement.
+308	NO road sign 308.svg	Forbudt for transport av farlig gods	No dangerous goods	Forbud mot kjøretøy med farlig gods som skal være merket med oransje skilt.	Vehicles carrying dangerous goods that must show orange plates are prohibited.
+312	NO road sign 312.svg	Breddegrense	Width limit	Forbud mot kjøretøy, medregnet last, som er bredere enn angitt.	Vehicles, including their load, wider than shown are prohibited.
+314	NO road sign 314.svg	Høydegrense	Height limit	Forbud mot kjøretøy, medregnet last, som er høyere enn angitt.	Vehicles, including their load, higher than shown are prohibited.
+316	NO road sign 316.svg	Lengdegrense	Length limit	Forbud mot kjøretøy eller vogntog, medregnet last, som er lengre enn angitt.	Vehicles or combinations, including their load, longer than shown are prohibited.
+318.1	NO road sign 318.1.svg	Totalvektgrense for kjøretøy	Weight limit per vehicle	Forbud mot kjøretøy med høyere aktuell totalvekt enn angitt. I et vogntog gjelder grensen hvert kjøretøy.	Vehicles whose actual total weight is higher than shown are prohibited. In a combination the limit applies to each vehicle.
+318.2	NO road sign 318.2.svg	Totalvektgrense for vogntog	Weight limit for combinations	Forbud mot vogntog med høyere samlet aktuell totalvekt enn angitt, og mot enkeltkjøretøy som er tyngre enn angitt.	Combinations heavier in total than shown, and single vehicles heavier than shown, are prohibited.
+320	NO road sign 320.svg	Aksellastgrense	Axle load limit	Forbud mot kjøretøy med høyere aksellast enn angitt.	Vehicles with a higher axle load than shown are prohibited.
+322	NO road sign 322.svg	Boggilastgrense	Bogie load limit	Forbud mot kjøretøy med høyere boggilast enn angitt.	Vehicles with a higher bogie load than shown are prohibited.
+326	NO road sign 326.svg	Stopp for toll	Stop for customs	Plikt til å stanse for tollklarering.	You must stop for customs clearance.
+330.1	NO road sign 330.1.svg	Svingeforbud til høyre	No right turn	Forbud mot å svinge til høyre i krysset ved skiltet, eller i første kryss etter skiltet.	You must not turn right at the junction at the sign, or at the first junction after it.
+330.2	NO road sign 330.2.svg	Svingeforbud til venstre	No left turn	Forbud mot å svinge til venstre i krysset ved skiltet, eller i første kryss etter skiltet.	You must not turn left at the junction at the sign, or at the first junction after it.
+332	NO road sign 332.svg	Vendingsforbud	No U-turns	Forbud mot å vende. Forbudet gjelder til og med første vegkryss.	You must not make a U-turn. The ban applies up to and including the first junction.
+334	NO road sign 334.svg	Forbikjøringsforbud	No overtaking	Forbud mot å kjøre forbi motorvogn med flere enn to hjul, fram til skilt 336 eller så langt underskiltet viser.	You must not overtake motor vehicles with more than two wheels, until sign 336 or as far as the additional panel shows.
+335	NO road sign 335.svg	Forbikjøringsforbud for lastebil	No overtaking for lorries	Lastebil over 3500 kg må ikke kjøre forbi motorvogn med flere enn to hjul.	Lorries over 3,500 kg must not overtake motor vehicles with more than two wheels.
+336	NO road sign 336.svg	Slutt på forbikjøringsforbud	End of no overtaking	Forbikjøringsforbudet slutter.	The overtaking ban ends.
+337	NO road sign 337.svg	Slutt på forbikjøringsforbud for lastebil	End of no overtaking for lorries	Forbikjøringsforbudet for lastebil slutter.	The overtaking ban for lorries ends.
+362	NO road sign 362.50.svg	Fartsgrense	Speed limit	Forbud mot å kjøre fortere enn angitt antall km/t, fram til en ny fartsgrense er skiltet.	You must not drive faster than the number of km/h shown, until a new limit is signed.
+364	NO road sign 364.50.svg	Slutt på særskilt fartsgrense	End of special speed limit	Den særskilte fartsgrensen slutter. Den generelle fartsgrensen gjelder igjen: 50 km/t i tettbygd strøk og 80 km/t utenfor.	The special speed limit ends. The general limit applies again: 50 km/h in built-up areas and 80 km/h outside them.
+366	NO road sign 366.svg	Fartsgrensesone	Speed limit zone	Angir et område med den fartsgrensen som er vist, til skilt 368. Det kan være fartsdempende tiltak i kjørebanen.	Marks an area with the speed limit shown, until sign 368. There may be traffic-calming features in the carriageway.
+368	NO road sign 368.svg	Slutt på fartsgrensesone	End of speed limit zone	Fartsgrensesonen slutter.	The speed limit zone ends.
+370	NO road sign 370.svg	Stans forbudt	No stopping	Forbud mot å stanse på den siden av vegen der skiltet står, fram til nærmeste vegkryss eller nytt skilt.	You must not stop on the side of the road where the sign stands, until the next junction or a new sign.
+372	NO road sign 372.svg	Parkering forbudt	No parking	Forbud mot å parkere på den siden av vegen der skiltet står, fram til nærmeste vegkryss eller nytt skilt.	You must not park on the side of the road where the sign stands, until the next junction or a new sign.
+376	NO road sign 376.2.1.svg	Parkeringssone	Parking zone	Angir et område der særlige regler for parkering eller stans gjelder, slik symbolene og teksten viser. Gjelder til skilt 378.	Marks an area where special parking or stopping rules apply, as the symbols and text show. Applies until sign 378.
+378	NO road sign 378.1.svg	Slutt på parkeringssone	End of parking zone	Parkeringssonen slutter.	The parking zone ends.
+402.1	NO road sign 402.1.svg	Påbudt kjøreretning høyre	Turn right only	Du skal forlate vegkrysset i den retningen pilen viser: til høyre.	You must leave the junction in the direction of the arrow: to the right.
+402.2	NO road sign 402.2.svg	Påbudt kjøreretning venstre	Turn left only	Du skal forlate vegkrysset i den retningen pilen viser: til venstre.	You must leave the junction in the direction of the arrow: to the left.
+402.3	NO road sign 402.3.svg	Påbudt kjøreretning rett fram	Straight on only	Du skal kjøre rett fram gjennom vegkrysset.	You must go straight on through the junction.
+402.4	NO road sign 402.4.svg	Påbudt kjøreretning, sving til høyre	Turn right ahead only	Du skal svinge til høyre i vegkrysset.	You must turn right at the junction.
+404.1	NO road sign 404.1.svg	Påbudt kjørefelt, høyre side	Keep right	Du skal passere skiltet på høyre side.	You must pass the sign on the right.
+404.2	NO road sign 404.2.svg	Påbudt kjørefelt, venstre side	Keep left	Du skal passere skiltet på venstre side.	You must pass the sign on the left.
+406	NO road sign 406.svg	Påbudt rundkjøring	Roundabout	Angir rundkjøring der du skal kjøre rundt i pilenes retning.	Marks a roundabout where you must drive round in the direction of the arrows.
+408	NO road sign 408.svg	Påbudt kjøreretning i rundkjøring	Direction in the roundabout	Står i rundkjøringen og viser at du skal kjøre i pilens retning.	Stands in the roundabout and shows that you must drive in the direction of the arrow.
+502	NO road sign 502.svg	Motorveg	Motorway	Reglene for motorveg gjelder fra skiltet til skilt 504 eller til kryss med veg som ikke er motorveg.	The motorway rules apply from the sign until sign 504 or a junction with a road that is not a motorway.
+503	NO road sign 503.svg	Motortrafikkveg	Motor road	Reglene for motortrafikkveg gjelder fra skiltet til skilt 505.	The motor road rules apply from the sign until sign 505.
+504	NO road sign 504.svg	Slutt på motorveg	End of motorway	Motorvegen slutter.	The motorway ends.
+505	NO road sign 505.svg	Slutt på motortrafikkveg	End of motor road	Motortrafikkvegen slutter.	The motor road ends.
+508.1	NO road sign 508.1.svg	Kollektivfelt for buss	Bus lane	Kollektivfelt for buss begynner. Elbiler, motorsykler, mopeder, sykler og utrykningskjøretøy kan likevel bruke feltet, unntatt der det er skiltet annet.	A bus lane begins. Electric cars, motorcycles, mopeds, bicycles and emergency vehicles may still use it, unless signs say otherwise.
+508.2	NO road sign 508.2.svg	Kollektivfelt for buss og drosje	Bus and taxi lane	Kollektivfelt for buss og drosje begynner.	A lane for buses and taxis begins.
+509	NO road sign 509.svg	Sambruksfelt	High-occupancy lane	Sambruksfelt begynner. Feltet kan brukes av buss, drosje og motorvogn med minst så mange personer som tallet viser.	A high-occupancy lane begins. Buses, taxis and motor vehicles carrying at least the number of people shown may use it.
+510	NO road sign 510.1.svg	Slutt på kollektivfelt	End of bus lane	Kollektivfeltet slutter.	The bus lane ends.
+512	NO road sign 512.svg	Holdeplass for buss	Bus stop	Angir holdeplass for buss.	Marks a bus stop.
+513	NO road sign 513.svg	Holdeplass for sporvogn	Tram stop	Angir holdeplass for sporvogn.	Marks a tram stop.
+514	NO road sign 514.svg	Holdeplass for drosje	Taxi rank	Angir holdeplass for drosje.	Marks a taxi rank.
+516	NO road sign 516.H.svg	Gangfelt	Pedestrian crossing	Angir et kryssingssted for gående der reglene om gangfelt gjelder.	Marks a crossing place for pedestrians where the pedestrian crossing rules apply.
+518	NO road sign 518.svg	Gangveg	Footpath	Angir veg anlagt for gående.	Marks a path built for pedestrians.
+520	NO road sign 520.svg	Sykkelveg	Cycle path	Angir veg anlagt for syklende og fører av liten elektrisk motorvogn.	Marks a path built for cyclists and riders of small electric vehicles.
+521	NO road sign 521.1.svg	Sykkelfelt	Cycle lane	Angir at kjørebanen har et eget kjørefelt for syklende og fører av liten elektrisk motorvogn.	Shows that the carriageway has its own lane for cyclists and riders of small electric vehicles.
+522	NO road sign 522.svg	Gang- og sykkelveg	Shared footpath and cycle path	Angir veg anlagt for gående, syklende og fører av liten elektrisk motorvogn.	Marks a path built for pedestrians, cyclists and riders of small electric vehicles.
+524	NO road sign 524.svg	Møteplass	Passing place	Angir en møteplass der reglene om møteplass gjelder. Det er forbudt å parkere der.	Marks a passing place where the passing-place rules apply. Parking there is prohibited.
+526	NO road sign 526.1.svg	Envegskjøring	One-way traffic	Kjøring er bare tillatt i pilens retning fram til første vegkryss.	Driving is allowed only in the direction of the arrow, up to the first junction.
+527.1	NO road sign 527.1.svg	Blindveg	Dead end	Vegen er stengt lenger fram.	The road is closed further on.
+527.3	NO road sign 527.3.svg	Blindveg, åpen for gående og syklende	Dead end except for pedestrians and cyclists	Vegen er stengt for biltrafikk, men åpen for gående og syklende.	The road is closed to cars but open to pedestrians and cyclists.
+528	NO road sign 528.svg	Valgfritt kjørefelt	Choice of lane	Viser kjørefelt der du kan velge felt etter hvor du skal.	Shows lanes where you may choose the lane according to where you are going.
+530	NO road sign 530.01.svg	Sammenfletting	Lanes merge	To kjørefelt blir til ett. Kjørende tilpasser farten og fletter vekselvis.	Two lanes become one. Drivers adjust their speed and merge in turn.
+540	NO road sign 540.svg	Gatetun	Home zone	Reglene om gatetun gjelder: kjør i gangfart, og vik for gående. Parkering bare på anviste plasser.	The home zone rules apply: drive at walking pace and give way to pedestrians. Parking only in marked places.
+542	NO road sign 542.svg	Slutt på gatetun	End of home zone	Gatetunet slutter.	The home zone ends.
+548	NO road sign 548.svg	Gågate	Pedestrian street	Forbudt å kjøre motorvogn, unntatt liten elektrisk motorvogn, der ikke annet er skiltet. Tillatt kjøring skjer i gangfart.	Driving a motor vehicle is prohibited, except small electric vehicles, unless signs say otherwise. Any permitted driving is at walking pace.
+550	NO road sign 550.svg	Slutt på gågate	End of pedestrian street	Gågaten slutter.	The pedestrian street ends.
+552	NO road sign 552.svg	Parkering	Parking	Parkering er tillatt, så lenge den ikke bryter trafikkreglene om stans og parkering.	Parking is allowed, as long as it does not break the traffic rules on stopping and parking.
+555	NO road sign 555.svg	Havarilomme	Emergency lay-by	Angir en havarilomme for kjøretøy som må stanse i nødstilfeller.	Marks an emergency lay-by for vehicles that must stop in an emergency.
+556.1	NO road sign 556.1.svg	Automatisk trafikkontroll – punktmåling	Speed camera	Varsler at farten måles automatisk på stedet.	Warns that speed is measured automatically at this point.
+556.2	NO road sign 556.2.svg	Automatisk trafikkontroll – strekningsmåling	Average speed check	Varsler at gjennomsnittsfarten måles over en strekning.	Warns that the average speed is measured over a stretch of road.
+558	NO road sign 558.svg	Videokontroll/-overvåking	Video surveillance	Varsler om videokontroll eller videoovervåking.	Warns of video checks or video surveillance.
+565	NO road sign 565.svg	Feil kjøreretning	Wrong way	Du kjører i feil retning. Stans og snu på en trygg måte.	You are driving the wrong way. Stop and turn round safely.
+570	NO road sign 570.1H.svg	Nødutgang	Emergency exit	Viser nødutgang i tunnel.	Shows an emergency exit in a tunnel.
+602	NO road sign 602.svg	Førstehjelp	First aid	Viser hvor det er førstehjelp.	Shows where first aid is available.
+605	NO road sign 605.svg	Nødtelefon	Emergency telephone	Viser hvor det er nødtelefon.	Shows where an emergency telephone is.
+606	NO road sign 606.svg	Brannslokningsapparat	Fire extinguisher	Viser hvor det er brannslokningsapparat, for eksempel i tunnel.	Shows where a fire extinguisher is, for example in a tunnel.
+608	NO road sign 608.svg	Kjøretøyverksted	Vehicle repair	Viser vei til verksted for kjøretøy.	Shows the way to a vehicle repair shop.
+610	NO road sign 610.1.svg	Drivstoff	Fuel	Viser vei til fyllestasjon.	Shows the way to a filling station.
+612	NO road sign 612.svg	Toalett	Toilet	Viser hvor det er toalett.	Shows where there is a toilet.
+613	NO road sign 613.1.svg	Rasteplass	Rest area	Viser vei til rasteplass.	Shows the way to a rest area.
+616	NO road sign 616.svg	Spisested	Restaurant	Viser vei til spisested.	Shows the way to a place to eat.
+618	NO road sign 618.svg	Campingplass	Campsite	Viser vei til campingplass.	Shows the way to a campsite.
+635	NO road sign 635.svg	Informasjon	Information	Viser hvor du får turistinformasjon eller annen informasjon.	Shows where you can get tourist or other information.
+802	Norwegian-road-sign-802.0.svg	Avstand	Distance	Underskilt som viser avstanden til stedet der hovedskiltet gjelder.	Additional panel showing the distance to the place where the main sign applies.
+804	Norwegian-road-sign-804.0.svg	Utstrekning	Length of stretch	Underskilt som viser at hovedskiltet gjelder over en bestemt strekning.	Additional panel showing that the main sign applies over a set stretch of road.
+806	Norwegian-road-sign-806.0.svg	Tid	Times	Underskilt som viser når hovedskiltet gjelder: sorte tall hverdager unntatt lørdag, sorte tall i parentes lørdag, røde tall søn- og helligdager.	Additional panel showing when the main sign applies: black figures on weekdays except Saturday, black figures in brackets on Saturday, red figures on Sundays and public holidays.
+807	NO road sign 807.1.svg	Symbol for personbil	Car symbol	Underskilt som viser at hovedskiltet gjelder personbiler.	Additional panel showing that the main sign applies to cars.
+812	NO road sign 812.40.svg	Anbefalt fart	Recommended speed	Underskilt til fareskilt som viser høyeste fart faren tilsier under normale forhold.	Additional panel to a warning sign showing the highest speed the danger allows in normal conditions.
+813	NO road sign 813.1.svg	Stigningsgrad	Gradient	Underskilt som viser hvor bratt bakken er.	Additional panel showing how steep the hill is.
+816	NO road sign 816.svg	Kryssende tømmertransport	Crossing timber transport	Underskilt som varsler om tømmerbiler som krysser vegen.	Additional panel warning of timber lorries crossing the road.
+826	NO road sign 826.svg	Sykkeltrafikk i begge retninger	Cyclists in both directions	Underskilt som viser at det kommer syklende fra begge retninger på den kryssende sykkelvegen.	Additional panel showing that cyclists come from both directions on the crossing cycle path.
+828.1	NO road sign 828.1.svg	Gjelder i begge retninger	Applies in both directions	Underskilt som viser at stans- eller parkeringsreguleringen gjelder både foran og bak skiltet.	Additional panel showing that the stopping or parking rule applies both before and after the sign.
+828.3	NO road sign 828.3.svg	Gjelder i kjøreretningen	Applies ahead	Underskilt som viser at stans- eller parkeringsreguleringen gjelder fra skiltet og framover.	Additional panel showing that the stopping or parking rule applies from the sign onwards.
+831	Norwegian-road-sign-831.0.svg	Parkeringsskive/gratisbillett	Parking disc or free ticket	Underskilt: parkering bare med parkeringsskive eller gratisbillett godt synlig bak frontruten.	Additional panel: parking only with a parking disc or free ticket clearly visible behind the windscreen.

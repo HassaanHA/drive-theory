@@ -15,8 +15,18 @@ object SvStrings : UiStrings {
         Country.DK -> "Danmark"
         Country.FI -> "Finland"
         Country.DE -> "Tyskland"
+        Country.NO -> "Norge"
+        Country.FR -> "Frankrike"
     }
-    override fun languageName(code: String) = languageNameIn(code, sv = "Svenska", da = "Danska", fi = "Finska", de = "Tyska", en = "Engelska")
+    override fun upcomingCountryName(code: String) = when (code) {
+        "pl" -> "Polen"
+        "nl" -> "Nederländerna"
+        "es" -> "Spanien"
+        "it" -> "Italien"
+        else -> code.uppercase()
+    }
+    override val comingSoon = "Kommer snart"
+    override fun languageName(code: String) = languageNameIn(code, sv = "Svenska", da = "Danska", fi = "Finska", de = "Tyska", nb = "Norska", fr = "Franska", en = "Engelska")
     override val language = "Språk"
     override val country = "Land"
 
@@ -117,7 +127,8 @@ object SvStrings : UiStrings {
     // Shared by Sweden and Finland (Swedish is used in both), so no country's own law is named here.
     override val aboutBody = "Frågorna är skrivna utifrån trafiklagstiftningen och de officiella reglerna för vägmärken. " +
         "Appen har ingen koppling till någon myndighet. Kontrollera alltid de officiella källorna."
-    override val imageCredits = "Bilder på vägmärken: Wikimedia Commons (allmän egendom)."
+    override val imageCredits =
+        "Bilder på vägmärken: Wikimedia Commons. Svenska, danska, finska, tyska och norska märken: allmän egendom. Franska märken: CC BY-SA 3.0 eller 4.0 (creativecommons.org/licenses/by-sa/4.0), av Roulex 45, Bertrand Grondin, Kilyann Le Hen, Gigillo83, Ryse93, Mathgb och Jcrovetti, omgjorda till PNG; hela listan i content/fr/IMAGE_CREDITS.md i källkoden. Typsnitt: Baloo 2 och Nunito (SIL Open Font License)."
 
     override val loading = "Laddar…"
     override val contentMissing = "Frågorna för det här landet finns inte ännu."

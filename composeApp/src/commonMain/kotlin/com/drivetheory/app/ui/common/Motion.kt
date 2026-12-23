@@ -1,6 +1,7 @@
 package com.drivetheory.app.ui.common
 
 import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.keyframes
@@ -26,6 +27,7 @@ import io.github.vinceglb.confettikit.core.Spread
 import io.github.vinceglb.confettikit.core.emitter.Emitter
 import kotlinx.collections.immutable.persistentListOf
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 import kotlin.time.Duration.Companion.milliseconds
 import kotlin.time.Duration.Companion.seconds
 
@@ -137,5 +139,31 @@ fun Modifier.staggeredEntrance(index: Int, stepMillis: Long = 55L): Modifier = c
     graphicsLayer {
         alpha = progress.value.coerceIn(0f, 1f)
         translationY = (1f - progress.value) * 48f * density
+    }
+}
+
+/**
+ * Drops an item in from above while it fades in: it starts invisible and higher up, fades in over [fadeMillis]
+ * and falls into place with a bounce. Items start one after another based on their [index].
+ */
+fun Modifier.dropInEntrance(
+    index: Int,
+    stepMillis: Long = 90L,
+    dropDp: Float = 90f,
+    fadeMillis: Int = 1_000,
+): Modifier = composed {
+    val drop = remember { Animatable(0f) }
+    val fade = remember { Animatable(0f) }
+    LaunchedEffect(Unit) {
+        delay(index * stepMillis)
+        launch { fade.animateTo(1f, tween(fadeMillis, easing = LinearEasing)) }
+        drop.animateTo(1f, spring(dampingRatio = 0.5f, stiffness = Spring.StiffnessLow))
+    }
+    graphicsLayer {
+        alpha = fade.value
+        translationY = (1f - drop.value) * -dropDp * density
+        val scale = 0.9f + 0.1f * drop.value
+        scaleX = scale
+        scaleY = scale
     }
 }

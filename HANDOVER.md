@@ -173,9 +173,54 @@ KMP app (Android + iOS, Compose Multiplatform) for practising the category B the
      - `check_content.py de` exits 0.
      - The se/dk/fi `bank.json` files are not changed by this work.
      - 55 unit tests pass (`BundledBankContentTest` checks the 1,000 minimum and the points) and the iOS test binary links. Both were run in a scratch copy without the `Country.NO` lines (see the build note).
-   - **Build note:** at 10:12 on 2026-12-21 a `Country.NO` entry (`Bank.kt`) and a 🇳🇴 flag (`CountryScreen.kt`) appeared in the working tree. They are not part of this work. While they are there the build fails, because the `when (country)` in `SceneLook.kt` and in the five `*Strings.kt` files has no `NO` branch.
+   - **Build note (resolved 2026-12-22):** the `Country.NO` entry and 🇳🇴 flag that appeared on 2026-12-21 broke the build. They are now part of item 10, with the native language `nb` and every `when (country)` branch, and the build is green again.
    - Open: a native speaker and a driving instructor must review it. The review list is under "Open before any store release".
    - The user commits and pushes this work themselves. Don't commit or push it.
+
+10. 🚧 **Norway, Poland, France** (Norway and France done, Poland deferred; started 2026-12-22, UNCOMMITTED, on `feature/adding_german_language_and_videos`). The user: "add normway and poland and france... all three at once with same things". Decided with the user: Norwegian Bokmål + English, Polish + English, French + English; Poland gets a per-question timer like the real test; written without helper agents, one country after another (Norway, then France, then Poland). The user commits.
+   - A country's `Country` enum entry is added only once its content is complete, because the tests loop over `Country.entries` (1,000-question minimum, drives).
+   - ✅ **Norway** (language code `nb`, country code `no`), done 2026-12-22:
+     - Sources downloaded from Lovdata (December 2026): trafikkreglene, skiltforskriften, vegtrafikkloven, førerkortforskriften, trafikkopplæringsforskriften, forskrift om bruk av kjøretøy, verneutstyrforskriften, prikkforskriften, the handheld-phone regulation (FOR-1999-12-17-1309). Laws are free to reuse under åndsverkloven § 14. Never copy Statens vegvesen's question bank.
+     - Exam: 45 questions, 90 minutes, pass with 38 right (at most 7 wrong). At most 8 sign questions per exam.
+     - Content:
+       - `content/no/country.json`: 19 topics. `hazard` was added after `tunnel`.
+       - `signs.tsv`: 143 signs, all images PD/CC0.
+       - 22 rule files (`01_right_of_way.md` … `22_speed_more.md`): 803 written questions. `check_content.py no` reports 0 errors, LONG, SHORT or REPEAT, and the right answer is the longest in 24% of them.
+       - Generated sign questions bring the bank to **1,005**.
+       - `guide.md`: 7 steps, linking Lovdata.
+     - 9 drives in `content/no/drives/`: town, junctions, country (moose, level crossing, motorway merge), motorway (tunnel, queue, ambulance), night, fog, rain, roadworks, tunnel (emergency phone/exit, standing queue). They are adapted from the de/fi drives with Norwegian signs and questions. `drive_sim.py no` exits 0, with 62 stops and 70 questions.
+     - Tools: `fetch_sign_images.py` and `build_content.py` (REVERSE/SIGN_Q/SIGN_SOURCE/SIGN_LAW for `no`). `build_content.py` also gained a second fallback for sign distractors in numbered sign groups. Rebuilding se/dk/fi/de with it changes no bytes.
+     - App:
+       - `Country.NO("no", "nb")` with the 🇳🇴 flag.
+       - `NbStrings.kt` (Bokmål UI) and `stringsFor("nb")`.
+       - `languageNameIn(..., nb = ...)` and `countryName(NO)` in every strings file.
+       - `SceneLook` NO: yellow centre line, red houses, forest with birches.
+     - Checks: 55 unit tests pass (`testDebugUnitTest --rerun`, with Norway in every `Country.entries` loop) and `compileKotlinIosSimulatorArm64` passes.
+     - Open: a native speaker and a driving instructor must review it.
+   - ✅ **France** (language and country code `fr`), done 2026-12-23:
+     - Sources: the Code de la route (Légifrance XML, edition of 26 November 2026), the arrêté of 24 November 1967 and the IISR (parts 2-5 and 8) for signs. Official texts are free to reuse. Never copy an ETG question bank.
+     - Exam: 40 questions, pass with 35 right; the app gives 30 minutes. At most 8 sign questions per exam.
+     - Content:
+       - `content/fr/country.json`: 19 topics.
+       - `signs.tsv`: 145 signs. Most drawings on Commons are CC BY-SA 3.0/4.0, used under that licence: author and licence per sign in `content/fr/IMAGE_CREDITS.md`, and the authors are named in every language's `imageCredits` (Settings > About).
+       - 24 rule files (`01_right_of_way.md` … `24_journey.md`): 809 written questions. `check_content.py fr` reports 0 errors, LONG, SHORT or REPEAT, and the right answer is the longest in 29% of them.
+       - Generated sign questions bring the bank to **1,018**.
+       - `guide.md`: 7 steps (ASSR2/ASR, learning from 15/16, accompanied driving, the code, the driving test from 17, the probationary licence and points, the new-driver rules), linking Légifrance.
+     - 9 drives in `content/fr/drives/`: town, junctions, country (deer, level crossing with barriers, motorway merge), autoroute (tunnel, queue, ambulance), night, fog, rain, roadworks, city (trams, roundabout). They are the German drives with French signs and questions; the traffic lights have no red+amber phase, and the junctions scene has a junction with no sign at all (priorité à droite). `drive_sim.py fr` exits 0, with 61 stops and 69 questions. Five questions were added or reworded to fit a scene: pr-20, pr-21, jo-37 (new), jo-12 (now a deer), ra-19 (passengers crossing between a tram and the pavement).
+     - App:
+       - `Country.FR("fr", "fr")` with the 🇫🇷 flag.
+       - `FrStrings.kt` (French UI, "vous") and `stringsFor("fr")`.
+       - `languageNameIn(..., fr = ...)` and `countryName(FR)` in every strings file.
+       - `SceneLook` FR: white centre line, stone façades, terracotta roofs, open fields.
+     - Checks: 55 unit tests pass (`testDebugUnitTest --rerun`, with France in every `Country.entries` loop) and `compileKotlinIosSimulatorArm64` passes.
+     - Open: a native speaker and a driving instructor must review it. The `imageCredits` text points to `content/fr/IMAGE_CREDITS.md` "of the source code"; a link to the repository would make that list easier to find.
+   - ⏸️ **Poland**: deferred until the user asks ("whne this country is odne we will stop ... and we will add next country later").
+   - 🎨 **UI revamp, 2026-12-23** (same branch, uncommitted):
+     - Home: a two-column staggered grid of tiles, each dropping and fading in (`Modifier.dropInEntrance` in `ui/common/Motion.kt`), with a gradient settings badge and no language toggle.
+     - Every top bar shows a colour-changing car driving across it (`ui/common/DrivingCarTitle.kt`); the screen title is its screen-reader label.
+     - Settings redesigned in `ui/settings/SettingsComponents.kt`: header, section cards, country tiles, a sliding language selector, theme tiles, a test-date card and a reset card.
+     - First screen (country picker): it scrolls; cards fly in one by one and shatter when one is picked; Poland, the Netherlands, Spain and Italy show as faded "coming soon" cards (`UpcomingCountries` in `CountryScreen.kt`, names via `upcomingCountryName`, label `comingSoon`).
+     - Fonts: Baloo 2 for headings and Nunito for the rest (`ui/theme/Theme.kt`), static weights cut to Latin (Nordic, German, French and Polish letters) in `composeResources/font/`, SIL OFL licences in `composeResources/files/licenses/`.
 
 ## Open before any store release
 

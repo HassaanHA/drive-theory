@@ -1,10 +1,15 @@
 package com.drivetheory.app.ui.home
 
+import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.animateFloat
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -12,9 +17,13 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.staggeredgrid.LazyVerticalStaggeredGrid
+import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridCells
+import androidx.compose.foundation.lazy.staggeredgrid.StaggeredGridItemSpan
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
@@ -22,23 +31,27 @@ import androidx.compose.material.icons.rounded.Bolt
 import androidx.compose.material.icons.rounded.DirectionsCar
 import androidx.compose.material.icons.rounded.Replay
 import androidx.compose.material.icons.rounded.School
-import androidx.compose.material.icons.rounded.Settings
+import androidx.compose.material.icons.rounded.Tune
 import androidx.compose.material.icons.rounded.Timer
 import androidx.compose.material.icons.rounded.Traffic
 import androidx.compose.material3.Icon
-import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.drivetheory.app.domain.model.ProgressOverview
@@ -51,7 +64,8 @@ import com.drivetheory.app.ui.common.MessageBox
 import com.drivetheory.app.ui.common.PressableSurface
 import com.drivetheory.app.ui.common.ProgressRing
 import com.drivetheory.app.ui.common.VSpace
-import com.drivetheory.app.ui.common.staggeredEntrance
+import com.drivetheory.app.ui.common.dropInEntrance
+import com.drivetheory.app.ui.common.pressScale
 import com.drivetheory.app.ui.strings.LocalStrings
 import com.drivetheory.app.ui.theme.LocalQuizColors
 
@@ -79,11 +93,8 @@ fun HomeScreen(
             AppTopBar(
                 title = strings.appName,
                 onBack = null,
-                actions = {
-                    IconButton(onClick = actions.onSettings) {
-                        Icon(Icons.Rounded.Settings, contentDescription = strings.settings)
-                    }
-                },
+                actions = { SettingsBadge(onClick = actions.onSettings, contentDescription = strings.settings) },
+                showLanguageToggle = false,
             )
         },
     ) { padding ->
@@ -106,25 +117,31 @@ private fun HomeBody(overview: ResultState<ProgressOverview>, daysToTest: Int?, 
 private fun HomeContent(data: ProgressOverview, daysToTest: Int?, actions: HomeActions) {
     val strings = LocalStrings.current
     val scheme = MaterialTheme.colorScheme
-    val cards = listOf(
-        HomeCard(strings.practiceByTopic, strings.practiceByTopicBody, Icons.AutoMirrored.Rounded.MenuBook, scheme.primaryContainer, scheme.onPrimaryContainer, actions.onTopics),
-        HomeCard(strings.drives, strings.drivesBody, Icons.Rounded.DirectionsCar, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onDrives),
-        HomeCard(strings.mockExam, data.exam.maxErrorPoints?.let { strings.mockExamBodyPoints(data.exam.questions, it) } ?: strings.mockExamBody(data.exam.questions, data.exam.minutes, data.exam.passMark), Icons.Rounded.Timer, scheme.secondaryContainer, scheme.onSecondaryContainer, actions.onExam),
-        HomeCard(strings.quickPractice, strings.quickPracticeBody(GetPracticeQuestionsUseCase.QUICK_SIZE), Icons.Rounded.Bolt, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onQuick),
-        HomeCard(strings.myMistakes, strings.myMistakesBody(data.mistakes), Icons.Rounded.Replay, scheme.errorContainer, scheme.onErrorContainer, actions.onMistakes),
-        HomeCard(strings.roadSigns, strings.roadSignsBody, Icons.Rounded.Traffic, scheme.surfaceContainerHigh, scheme.onSurface, actions.onSigns),
-        HomeCard(strings.licenceSteps, strings.licenceStepsBody, Icons.Rounded.School, scheme.surfaceContainerHigh, scheme.onSurface, actions.onGuide),
+    // Tile sizes are chosen so the two columns interleave (tall, short, tall…) instead of lining up.
+    val tiles = listOf(
+        HomeCard(strings.practiceByTopic, strings.practiceByTopicBody, Icons.AutoMirrored.Rounded.MenuBook, scheme.primaryContainer, scheme.onPrimaryContainer, actions.onTopics, TileSize.Tall),
+        HomeCard(strings.drives, strings.drivesBody, Icons.Rounded.DirectionsCar, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onDrives, TileSize.Short),
+        HomeCard(strings.mockExam, data.exam.maxErrorPoints?.let { strings.mockExamBodyPoints(data.exam.questions, it) } ?: strings.mockExamBody(data.exam.questions, data.exam.minutes, data.exam.passMark), Icons.Rounded.Timer, scheme.secondaryContainer, scheme.onSecondaryContainer, actions.onExam, TileSize.Tall),
+        HomeCard(strings.quickPractice, strings.quickPracticeBody(GetPracticeQuestionsUseCase.QUICK_SIZE), Icons.Rounded.Bolt, scheme.tertiaryContainer, scheme.onTertiaryContainer, actions.onQuick, TileSize.Short),
+        HomeCard(strings.myMistakes, strings.myMistakesBody(data.mistakes), Icons.Rounded.Replay, scheme.errorContainer, scheme.onErrorContainer, actions.onMistakes, TileSize.Short),
+        HomeCard(strings.roadSigns, strings.roadSignsBody, Icons.Rounded.Traffic, scheme.surfaceContainerHigh, scheme.onSurface, actions.onSigns, TileSize.Tall),
     )
-    LazyColumn(
+    val guide = HomeCard(strings.licenceSteps, strings.licenceStepsBody, Icons.Rounded.School, scheme.surfaceContainerHigh, scheme.onSurface, actions.onGuide, TileSize.Short)
+    LazyVerticalStaggeredGrid(
+        columns = StaggeredGridCells.Fixed(2),
         contentPadding = PaddingValues(start = 20.dp, end = 20.dp, bottom = 32.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp),
+        verticalItemSpacing = 12.dp,
+        horizontalArrangement = Arrangement.spacedBy(12.dp),
     ) {
-        item(key = "hero") { ProgressHero(data, daysToTest, Modifier.staggeredEntrance(0)) }
-        cards.forEachIndexed { index, card ->
-            item(key = card.title) { ActionCard(card, Modifier.staggeredEntrance(index + 1)) }
+        item(key = "hero", span = StaggeredGridItemSpan.FullLine) { ProgressHero(data, daysToTest, Modifier.dropInEntrance(0)) }
+        tiles.forEachIndexed { index, card ->
+            item(key = card.title) { TileCard(card, Modifier.dropInEntrance(index + 1)) }
         }
+        item(key = guide.title, span = StaggeredGridItemSpan.FullLine) { ActionCard(guide, Modifier.dropInEntrance(tiles.size + 1)) }
     }
 }
+
+private enum class TileSize(val minHeight: Dp) { Tall(196.dp), Short(136.dp) }
 
 private data class HomeCard(
     val title: String,
@@ -133,6 +150,7 @@ private data class HomeCard(
     val container: Color,
     val content: Color,
     val onClick: () -> Unit,
+    val size: TileSize = TileSize.Short,
 )
 
 @Composable
@@ -236,6 +254,99 @@ private fun ActionCard(card: HomeCard, modifier: Modifier = Modifier) {
                 Text(card.title, style = MaterialTheme.typography.titleMedium, color = card.content, fontWeight = FontWeight.Bold)
                 Text(card.body, style = MaterialTheme.typography.bodyMedium, color = card.content.copy(alpha = 0.85f))
             }
+        }
+    }
+}
+
+/** A grid tile: icon on top, title and text at the bottom; tall tiles carry a large faded icon as decoration. */
+@Composable
+private fun TileCard(card: HomeCard, modifier: Modifier = Modifier) {
+    val wiggle = rememberInfiniteTransition(label = "tileWiggle")
+    val rotation by wiggle.animateFloat(
+        initialValue = -4f,
+        targetValue = 4f,
+        animationSpec = infiniteRepeatable(tween(1600), RepeatMode.Reverse),
+        label = "tileRotation",
+    )
+    val tall = card.size == TileSize.Tall
+    PressableSurface(
+        onClick = card.onClick,
+        color = card.container,
+        shape = MaterialTheme.shapes.extraLarge,
+        modifier = modifier.fillMaxWidth(),
+    ) {
+        Box {
+            if (tall) {
+                Icon(
+                    imageVector = card.icon,
+                    contentDescription = null,
+                    tint = card.content.copy(alpha = 0.07f),
+                    modifier = Modifier.align(Alignment.BottomEnd).offset(x = 18.dp, y = 18.dp).size(112.dp),
+                )
+            }
+            Column(
+                modifier = Modifier.fillMaxWidth().heightIn(min = card.size.minHeight).padding(16.dp),
+                verticalArrangement = Arrangement.SpaceBetween,
+            ) {
+                Surface(shape = CircleShape, color = card.content.copy(alpha = 0.1f), modifier = Modifier.size(if (tall) 52.dp else 44.dp)) {
+                    Box(contentAlignment = Alignment.Center) {
+                        Icon(
+                            imageVector = card.icon,
+                            contentDescription = null,
+                            tint = card.content,
+                            modifier = Modifier.size(if (tall) 28.dp else 24.dp).graphicsLayer { rotationZ = rotation },
+                        )
+                    }
+                }
+                Column(modifier = Modifier.padding(top = 14.dp)) {
+                    Text(
+                        text = card.title,
+                        style = if (tall) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium,
+                        color = card.content,
+                        fontWeight = FontWeight.Bold,
+                    )
+                    VSpace(4.dp)
+                    Text(
+                        text = card.body,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = card.content.copy(alpha = 0.85f),
+                    )
+                }
+            }
+        }
+    }
+}
+
+/** The settings button: a gradient badge with a sliders icon that spins in when Home opens and squeezes when pressed. */
+@Composable
+private fun SettingsBadge(onClick: () -> Unit, contentDescription: String) {
+    val scheme = MaterialTheme.colorScheme
+    val entrance = remember { Animatable(0f) }
+    LaunchedEffect(Unit) {
+        entrance.animateTo(1f, spring(dampingRatio = Spring.DampingRatioMediumBouncy, stiffness = Spring.StiffnessLow))
+    }
+    val interaction = remember { MutableInteractionSource() }
+    Surface(
+        onClick = onClick,
+        shape = CircleShape,
+        color = Color.Transparent,
+        interactionSource = interaction,
+        modifier = Modifier
+            .padding(end = 12.dp)
+            .size(42.dp)
+            .pressScale(interaction)
+            .graphicsLayer {
+                val p = entrance.value
+                scaleX = p
+                scaleY = p
+                rotationZ = (1f - p) * -180f
+            },
+    ) {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier = Modifier.clip(CircleShape).background(Brush.linearGradient(listOf(scheme.primary, scheme.tertiary))),
+        ) {
+            Icon(Icons.Rounded.Tune, contentDescription = contentDescription, tint = scheme.onPrimary, modifier = Modifier.size(22.dp))
         }
     }
 }

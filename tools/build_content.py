@@ -54,6 +54,16 @@ REVERSE = {
            "250", "251", "253", "254", "260", "267", "268", "270.1", "272", "274.1", "275-30", "276", "277", "277.1",
            "282", "283", "286", "290.1", "301", "306", "307", "308", "310", "311", "314", "325.1", "327", "330.1",
            "331.1", "350", "357", "600", "605", "610", "625"],
+    "no": ["100", "104", "106", "110", "114", "116", "122", "124", "126", "134", "135", "140", "142", "146.1",
+           "149", "202", "204", "206", "208", "210", "212", "214", "302", "306.0", "306.1", "306.7", "330.1", "332",
+           "334", "336", "362", "364", "366", "370", "372", "402.3", "404.1", "406", "502", "503", "508.1", "509",
+           "516", "520", "522", "524", "526", "527.1", "530", "540", "548", "552", "556.1", "565", "570", "806",
+           "812", "828.3", "831"],
+    "fr": ["A1a", "A2b", "A3", "A4", "A7", "A8", "A13a", "A13b", "A14", "A15b", "A17", "A18", "A19", "A21", "A24",
+           "AB1", "AB2", "AB3a", "AB4", "AB6", "AB7", "AB25", "B0", "B1", "B2a", "B2c", "B3", "B6a1", "B6d", "B7b",
+           "B9b", "B9i", "B12", "B14-50", "B15", "B16", "B21-1", "B21a1", "B21b", "B22a", "B25", "B26", "B27a", "B30",
+           "B31", "B33-70", "B34", "B52", "B54", "C1a", "C4a", "C8", "C12", "C13a", "C18", "C20a", "C26a", "C107",
+           "C111", "C115", "C207", "EB10", "EB20", "AK5"],
 }
 
 SIGN_Q = {
@@ -62,6 +72,8 @@ SIGN_Q = {
     "fi": {"fi": "Mitä tämä liikennemerkki tarkoittaa?", "sv": "Vad betyder det här vägmärket?",
            "en": "What does this road sign mean?"},
     "de": {"de": "Was bedeutet dieses Verkehrszeichen?", "en": "What does this road sign mean?"},
+    "no": {"nb": "Hva betyr dette trafikkskiltet?", "en": "What does this road sign mean?"},
+    "fr": {"fr": "Que signifie ce panneau ?", "en": "What does this road sign mean?"},
 }
 REVERSE_Q = {
     "se": {"sv": "Vilket vägmärke betyder: {name}?", "en": "Which road sign means: {name}?"},
@@ -69,6 +81,8 @@ REVERSE_Q = {
     "fi": {"fi": "Mikä liikennemerkki tarkoittaa: {name}?", "sv": "Vilket vägmärke betyder: {name}?",
            "en": "Which road sign means: {name}?"},
     "de": {"de": "Welches Verkehrszeichen bedeutet: {name}?", "en": "Which road sign means: {name}?"},
+    "no": {"nb": "Hvilket trafikkskilt betyr: {name}?", "en": "Which road sign means: {name}?"},
+    "fr": {"fr": "Quel panneau signifie : {name} ?", "en": "Which road sign means: {name}?"},
 }
 SIGN_SOURCE = {
     "se": {"A": "2 kap. 5 §", "B": "2 kap. 6 §", "C": "2 kap. 8 §", "D": "2 kap. 10 §", "E": "2 kap. 12 §",
@@ -79,9 +93,16 @@ SIGN_SOURCE = {
     # Germany: the annex of the StVO the sign is in ("M" = road markings, see sign_class).
     "de": {"1": "Anlage 1", "2": "Anlage 2", "3": "Anlage 3", "4": "Anlage 3", "6": "Anlage 4",
            "Z": "§ 39 Abs. 3 (Zusatzzeichen, Verkehrszeichenkatalog)"},
+    # Norway: the section of skiltforskriften that lists the sign group (first digit of the sign number).
+    "no": {"1": "§ 4", "2": "§ 6", "3": "§ 8", "4": "§ 10", "5": "§ 12", "6": "§ 14", "8": "§ 18", "9": "§ 20"},
+    # France: the part of the IISR that deals with the sign's family (see sign_class).
+    "fr": {"A": "2e partie", "G": "2e partie", "AB": "3e partie", "B": "4e partie", "C": "5e partie", "E": "5e partie",
+           "AK": "8e partie"},
 }
 SIGN_LAW = {"se": "Vägmärkesförordningen (2007:90)", "dk": "Bekendtgørelse om vejafmærkning (BEK nr. 425 af 13/04/2023)",
-            "fi": "Tieliikennelaki (729/2018)", "de": "Straßenverkehrs-Ordnung (StVO)"}
+            "fi": "Tieliikennelaki (729/2018)", "de": "Straßenverkehrs-Ordnung (StVO)",
+            "no": "Skiltforskriften (FOR-2005-10-07-1219)",
+            "fr": "Instruction interministérielle sur la signalisation routière (IISR)"}
 
 # German signs that settle who goes first: a wrong answer costs 5 error points, as in the real test.
 DE_PRIORITY_SIGNS = {"102", "201", "205", "206", "208", "215", "301", "306", "307", "308", "342", "350", "101-11"}
@@ -119,7 +140,8 @@ def load_signs(country, langs):
         img = f"signs/{country}/{code}.png"
         if not (RES / img).exists():
             raise BuildError(f"signs.tsv:{n}: image {img} missing - run tools/fetch_sign_images.py {country}")
-        base = code if country == "de" else re.sub(r"[a-z]$", "", code)
+        # Germany and France: a letter or number suffix is a different sign (A1a right bend, A1b left bend).
+        base = code if country in ("de", "fr") else re.sub(r"[a-z]$", "", code)
         signs.append({"code": code, "base": base, "cls": sign_class(country, code),
                       "label": code[1:] if country == "de" and code.startswith("Z") else base,
                       "names": names, "meanings": meanings, "image": img})
@@ -129,6 +151,8 @@ def load_signs(country, langs):
 def sign_class(country, code):
     if country == "de" and code in DE_MARKINGS:
         return "M"
+    if country == "fr" and code[:2] in ("AB", "AK"):  # priority signs and temporary signs are their own families
+        return code[:2]
     return code[0]
 
 
@@ -154,6 +178,8 @@ def sign_questions(country, signs, langs):
         pool = [s for s in signs if s["cls"] == sign["cls"] and s["base"] != sign["base"]]
         if len(pool) < 3:  # small classes borrow from neighbouring information classes
             pool = [s for s in signs if s["base"] != sign["base"] and s["cls"] in "EFGHIJTX"]
+        if len(pool) < 3:  # numbered sign groups (Norway) have no letter classes to borrow from: any other sign
+            pool = [s for s in signs if s["base"] != sign["base"]]
         rng = seeded(f"{country}-{salt}-{sign['code']}")
         return rng.sample(pool, 3)
 

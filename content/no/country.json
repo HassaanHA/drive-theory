@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "languages": [
+    "nb",
+    "en"
+  ],
+  "exam": {
+    "questions": 45,
+    "minutes": 90,
+    "passMark": 38,
+    "maxSignQuestions": 8
+  },
+  "categories": [
+    {
+      "key": "signs",
+      "name": {
+        "nb": "Trafikkskilt",
+        "en": "Road signs"
+      }
+    },
+    {
+      "key": "right_of_way",
+      "name": {
+        "nb": "Vikeplikt og vegkryss",
+        "en": "Right of way and junctions"
+      }
+    },
+    {
+      "key": "vulnerable",
+      "name": {
+        "nb": "Gående, syklende og barn",
+        "en": "Pedestrians, cyclists and children"
+      }
+    },
+    {
+      "key": "speed",
+      "name": {
+        "nb": "Fart og avstand",
+        "en": "Speed and distance"
+      }
+    },
+    {
+      "key": "placement",
+      "name": {
+        "nb": "Plassering, feltskifte og forbikjøring",
+        "en": "Lane position, lane changes and overtaking"
+      }
+    },
+    {
+      "key": "parking",
+      "name": {
+        "nb": "Stans og parkering",
+        "en": "Stopping and parking"
+      }
+    },
+    {
+      "key": "motorway",
+      "name": {
+        "nb": "Motorveg og motortrafikkveg",
+        "en": "Motorways and motor roads"
+      }
+    },
+    {
+      "key": "lights",
+      "name": {
+        "nb": "Lys og signaler",
+        "en": "Lights and signals"
+      }
+    },
+    {
+      "key": "rail",
+      "name": {
+        "nb": "Planovergang og sporvogn",
+        "en": "Level crossings and trams"
+      }
+    },
+    {
+      "key": "alcohol",
+      "name": {
+        "nb": "Rus, trøtthet og helse",
+        "en": "Alcohol, drugs, tiredness and health"
+      }
+    },
+    {
+      "key": "vehicle",
+      "name": {
+        "nb": "Kjøretøy, dekk og last",
+        "en": "Vehicle, tyres and load"
+      }
+    },
+    {
+      "key": "safety",
+      "name": {
+        "nb": "Bilbelte, barn og mobil",
+        "en": "Seat belts, children and phones"
+      }
+    },
+    {
+      "key": "winter",
+      "name": {
+        "nb": "Vinter, mørke og vilt",
+        "en": "Winter, darkness and wildlife"
+      }
+    },
+    {
+      "key": "tunnel",
+      "name": {
+        "nb": "Tunnel, ferje og fjellveg",
+        "en": "Tunnels, ferries and mountain roads"
+      }
+    },
+    {
+      "key": "hazard",
+      "name": {
+        "nb": "Risiko og å se farer i tide",
+        "en": "Hazard awareness and anticipation"
+      }
+    },
+    {
+      "key": "environment",
+      "name": {
+        "nb": "Miljø og økonomisk kjøring",
+        "en": "Environment and economical driving"
+      }
+    },
+    {
+      "key": "licence",
+      "name": {
+        "nb": "Førerkort, prøvetid og prikker",
+        "en": "Licence, probation and penalty points"
+      }
+    },
+    {
+      "key": "accidents",
+      "name": {
+        "nb": "Trafikkuhell og førstehjelp",
+        "en": "Accidents and first aid"
+      }
+    },
+    {
+      "key": "markings",
+      "name": {
+        "nb": "Vegoppmerking og trafikklys",
+        "en": "Road markings and traffic lights"
+      }
+    }
+  ]
+}
